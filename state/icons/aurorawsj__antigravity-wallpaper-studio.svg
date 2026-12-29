@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="52%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0D3B4C"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="50%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="mtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="14" y="14" width="100" height="100" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="14" y="14" width="100" height="100" fill="url(#bg)"/>
+    <path d="M12 58 C34 26, 62 72, 86 38 C100 22, 110 34, 118 28 L118 68 C94 84, 66 48, 42 74 C28 88, 18 78, 12 72 Z" fill="url(#aurora)" opacity="0.88"/>
+    <circle cx="88" cy="36" r="8" fill="#FDE68A" opacity="0.92"/>
+    <circle cx="40" cy="34" r="2.2" fill="#E0F2FE" opacity="0.9"/>
+    <circle cx="56" cy="27" r="1.6" fill="#E0F2FE" opacity="0.75"/>
+    <path d="M12 92 L46 60 L68 80 L88 64 L118 92 L118 116 L12 116 Z" fill="url(#mtn)"/>
+    <path d="M46 60 L54 68 L48 70 L42 66 Z" fill="#94A3B8" opacity="0.45"/>
+    <path d="M88 64 L96 72 L90 74 L84 69 Z" fill="#94A3B8" opacity="0.38"/>
+  </g>
+  <rect x="15" y="15" width="98" height="98" rx="21" fill="none" stroke="url(#ring)" stroke-width="3.5"/>
+</svg>

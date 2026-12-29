@@ -1,0 +1,68 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 240 240"
+  width="240"
+  height="240"
+  data-mode="static"
+  role="img"
+  aria-labelledby="t-kosmos-logo d-kosmos-logo"
+>
+  <title id="t-kosmos-logo">Kosmos plugin logo</title>
+  <desc id="d-kosmos-logo">
+    Static organic-figure squircle emblem showing a 2x2 PARA matrix where three rounded squares sit
+    in aligned order while the fourth wireframe inbox square gently rotates into place.
+  </desc>
+  <style>
+  :root {
+    --fig-ink: #141413;
+    --fig-ink-secondary: #141413;
+    --fig-ink-subtle: #8e7bbf;
+    --fig-mass-primary: #141413;
+    --fig-mass-secondary: #e0e0e0;
+    --fig-cutout: #141413;
+    --fig-accent: #8e7bbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fig-ink: #e0e0e0;
+      --fig-ink-secondary: #e0e0e0;
+      --fig-ink-subtle: #8e7bbf;
+      --fig-mass-primary: #141413;
+      --fig-mass-secondary: #e0e0e0;
+      --fig-cutout: #141413;
+      --fig-accent: #8e7bbf;
+    }
+  }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- L1/L2: Self-contained dark squircle tile -->
+    <g class="layer-tile">
+      <path
+        fill="var(--fig-mass-primary)"
+        stroke="var(--fig-ink)"
+        stroke-width="2.8"
+        d="M84 36 C108 35 132 35 156 36 C189 37 203 51 204 84 C205 108 205 132 204 156 C203 189 189 203 156 204 C132 205 108 205 84 204 C51 203 37 189 36 156 C35 132 35 108 36 84 C37 51 51 37 84 36 Z"
+      />
+    </g>
+    <!-- L6/L3: Three aligned PARA squares (74..114, 126..166; w=40, gap=12) -->
+    <g class="layer-para">
+      <rect x="74" y="74" width="40" height="40" rx="10" fill="var(--fig-accent)" />
+      <rect x="74" y="126" width="40" height="40" rx="10" fill="var(--fig-mass-secondary)" />
+      <rect x="126" y="126" width="40" height="40" rx="10" fill="var(--fig-mass-secondary)" />
+    </g>
+    <!-- L4: Incoming Inbox wireframe square gently tilting into order -->
+    <g class="layer-inbox">
+      <rect
+        x="129"
+        y="77"
+        width="34"
+        height="34"
+        rx="8"
+        transform="rotate(16 146 94)"
+        fill="var(--fig-cutout)"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="5"
+      />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bgOrb" cx="48%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#272659"/>
+      <stop offset="58%" stop-color="#14152E"/>
+      <stop offset="100%" stop-color="#0A0B18"/>
+    </radialGradient>
+    <linearGradient id="earGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8FA2FF"/>
+      <stop offset="55%" stop-color="#9A7BFF"/>
+      <stop offset="100%" stop-color="#D98BFF"/>
+    </linearGradient>
+    <linearGradient id="earInner" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFD0EA"/>
+      <stop offset="100%" stop-color="#D87AC0"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0C4"/>
+      <stop offset="45%" stop-color="#E5C47C"/>
+      <stop offset="100%" stop-color="#A88446"/>
+    </linearGradient>
+    <linearGradient id="geminiStar" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#7DF2FF"/>
+      <stop offset="38%" stop-color="#8A96FF"/>
+      <stop offset="72%" stop-color="#C882FF"/>
+      <stop offset="100%" stop-color="#FFA6F6"/>
+    </linearGradient>
+    <radialGradient id="starHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9BA8FF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#B97BFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B97BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rubyEye" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FF9CC4"/>
+      <stop offset="55%" stop-color="#F24685"/>
+      <stop offset="100%" stop-color="#9E1A4E"/>
+    </radialGradient>
+    <radialGradient id="goldEye" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF3B8"/>
+      <stop offset="55%" stop-color="#FFB938"/>
+      <stop offset="100%" stop-color="#B56E10"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cat Ears rising from medallion (10%+ margin kept inside 26..230) -->
+  <g stroke="url(#goldRing)" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M58 108 L49 42 C49 36 55 34 60 37 L106 72 Z" fill="url(#earGrad)"/>
+    <path d="M198 108 L207 42 C207 36 201 34 196 37 L150 72 Z" fill="url(#earGrad)"/>
+  </g>
+  <path d="M64 96 L59 53 L95 79 Z" fill="url(#earInner)" opacity="0.92"/>
+  <path d="M192 96 L197 53 L161 79 Z" fill="url(#earInner)" opacity="0.92"/>
+
+  <!-- Main Cosmic Medallion -->
+  <circle cx="128" cy="140" r="84" fill="url(#bgOrb)" stroke="url(#goldRing)" stroke-width="4.5"/>
+  <circle cx="128" cy="140" r="74" fill="none" stroke="url(#goldRing)" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="4 5"/>
+
+  <!-- Soft cosmic glow behind star -->
+  <circle cx="128" cy="140" r="56" fill="url(#starHalo)"/>
+
+  <!-- Subtle diagonal orbital ring -->
+  <ellipse cx="128" cy="140" rx="64" ry="22" transform="rotate(-22 128 140)" fill="none" stroke="url(#goldRing)" stroke-width="1.5" stroke-opacity="0.72"/>
+
+  <!-- Signature 4-Point Iridescent Gemini Star -->
+  <path d="M128 84 C132 119 149 136 184 140 C149 144 132 161 128 196 C124 161 107 144 72 140 C107 136 124 119 128 84 Z"
+        fill="url(#geminiStar)" stroke="#FFF2CC" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Inner white core highlight -->
+  <path d="M128 112 C130 129 139 138 156 140 C139 142 130 151 128 168 C126 151 117 142 100 140 C117 138 126 129 128 112 Z"
+        fill="#FFFFFF" opacity="0.78"/>
+
+  <!-- Twin Heterochromia Resonance Gems: Left Ruby, Right Amber Gold -->
+  <circle cx="80" cy="166" r="7.5" fill="url(#rubyEye)" stroke="#FFE0EE" stroke-width="1.5"/>
+  <circle cx="176" cy="114" r="7.5" fill="url(#goldEye)" stroke="#FFF4CC" stroke-width="1.5"/>
+
+  <!-- Tiny accent starlets -->
+  <path d="M174 167 L177 175 L185 178 L177 181 L174 189 L171 181 L163 178 L171 175 Z" fill="#9AF2FF" opacity="0.92"/>
+  <path d="M84 104 L86 109 L91 111 L86 113 L84 118 L82 113 L77 111 L82 109 Z" fill="#F9B4FF" opacity="0.9"/>
+</svg>

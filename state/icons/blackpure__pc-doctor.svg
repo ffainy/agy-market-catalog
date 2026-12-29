@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="PC Doctor Logo">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+  </defs>
+  <!-- Content fits strictly inside 28..228 (>10% margin on all sides) -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="#0F172A" stroke="#38BDF8" stroke-width="6"/>
+  <!-- Diagnostic Shield -->
+  <path d="M128 52 L192 76 V128 C192 169 164 198 128 210 C92 198 64 169 64 128 V76 Z"
+        fill="url(#shieldGrad)" fill-opacity="0.24" stroke="url(#shieldGrad)" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Telemetry Pulse / Heartbeat Line -->
+  <polyline points="72,134 98,134 112,98 128,164 144,114 156,134 184,134"
+            fill="none" stroke="url(#pulseGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Corner Hardware Pins -->
+  <circle cx="128" cy="74" r="5" fill="#E0F2FE"/>
+  <circle cx="128" cy="186" r="5" fill="#34D399"/>
+</svg>

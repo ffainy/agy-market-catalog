@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Compact Guard Logo">
+  <defs>
+    <linearGradient id="cgLeft" x1="22" y1="20" x2="58" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="cgRight" x1="106" y1="20" x2="70" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="cgCoreL" x1="48" y1="44" x2="64" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="cgCoreR" x1="64" y1="44" x2="80" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <path d="M 59 14 L 20 31 C 18.8 31.5 18 32.7 18 34 L 18 71 C 18 89.5 34.5 104.5 59 114 L 59 94.5 C 44.5 87.5 36 78.2 36 68 L 36 44.5 L 59 34.5 Z" fill="url(#cgLeft)"/>
+  <path d="M 69 14 L 108 31 C 109.2 31.5 110 32.7 110 34 L 110 71 C 110 89.5 93.5 104.5 69 114 L 69 94.5 C 83.5 87.5 92 78.2 92 68 L 92 44.5 L 69 34.5 Z" fill="url(#cgRight)"/>
+  <path d="M 64 41 L 47 62 L 64 83 Z" fill="url(#cgCoreL)"/>
+  <path d="M 64 41 L 81 62 L 64 83 Z" fill="url(#cgCoreR)"/>
+</svg>

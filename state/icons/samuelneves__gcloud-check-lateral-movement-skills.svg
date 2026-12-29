@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Outer badge with ~10% margin (26px) -->
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="#0F172A" stroke="#38BDF8" stroke-width="8"/>
+  <!-- Shield / Cloud telemetry frame -->
+  <path d="M128 58L182 80V128C182 162 159 189 128 200C97 189 74 162 74 128V80L128 58Z" fill="#1E293B" stroke="#60A5FA" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Lateral pivot graph nodes & directed path -->
+  <line x1="100" y1="142" x2="128" y2="110" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+  <line x1="128" y1="110" x2="158" y2="134" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="100" cy="142" r="10" fill="#38BDF8"/>
+  <circle cx="128" cy="110" r="11" fill="#F59E0B"/>
+  <circle cx="158" cy="134" r="10" fill="#F43F5E"/>
+</svg>

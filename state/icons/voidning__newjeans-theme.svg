@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b72eb"/>
+      <stop offset="55%" stop-color="#6a98ff"/>
+      <stop offset="100%" stop-color="#ff99cc"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Y2K denim badge with ~10% margin -->
+  <rect x="12" y="12" width="104" height="104" rx="28" fill="url(#bg)"/>
+  <rect x="17" y="17" width="94" height="94" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="5 4"/>
+  <ellipse cx="64" cy="34" rx="34" ry="16" fill="url(#shine)"/>
+
+  <!-- Crisp 8-bit pixel bunny centered -->
+  <g transform="translate(37, 29) scale(6)" fill="#ffffff">
+    <rect x="2" y="0" width="1" height="4"/>
+    <rect x="6" y="0" width="1" height="4"/>
+    <rect x="2" y="4" width="5" height="1"/>
+    <rect x="1" y="5" width="7" height="1"/>
+    <rect x="1" y="6" width="1" height="1"/>
+    <rect x="3" y="6" width="3" height="1"/>
+    <rect x="7" y="6" width="1" height="1"/>
+    <rect x="1" y="7" width="7" height="1"/>
+    <rect x="2" y="8" width="5" height="1"/>
+  </g>
+  <!-- Cute pixel blush -->
+  <g transform="translate(37, 29) scale(6)" fill="#ff8ec4" fill-opacity="0.85">
+    <rect x="1" y="7" width="1" height="1"/>
+    <rect x="7" y="7" width="1" height="1"/>
+  </g>
+
+  <!-- Y2K 4-point sparkles -->
+  <path d="M95 29 L97.5 34.5 L103 37 L97.5 39.5 L95 45 L92.5 39.5 L87 37 L92.5 34.5 Z" fill="#fff1a8"/>
+  <path d="M31 86 L32.6 89.4 L36 91 L32.6 92.6 L31 96 L29.4 92.6 L26 91 L29.4 89.4 Z" fill="#a8f5db"/>
+</svg>

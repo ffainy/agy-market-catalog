@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <filter id="cb-sticker-halo" x="-16%" y="-16%" width="132%" height="132%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4" result="expanded"/>
+      <feFlood flood-color="#FFFBF5" result="haloColor"/>
+      <feComposite in="haloColor" in2="expanded" operator="in" result="whiteRim"/>
+      <feMerge>
+        <feMergeNode in="whiteRim"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#cb-sticker-halo)">
+    <!-- Left 3-lobe fluffy angel wing -->
+    <g>
+      <path d="M 41 56
+               C 34.5 43, 25.5 30, 19.5 25.5
+               C 15 22.5, 12 27.5, 14 37.5
+               C 16 47.5, 20.5 54, 25.5 57
+               C 17.5 55, 13 58.5, 14.5 64.5
+               C 16 69, 21 71, 26.5 70.5
+               C 19.5 70.5, 16 74.5, 18.5 79.5
+               C 21 83.5, 28 84.5, 39 82 Z"
+        fill="#FFFBF5" stroke="#4A355E" stroke-width="5.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 25.5 57 Q 30.5 60.5, 35.5 64" stroke="#4A355E" stroke-width="4.4" stroke-linecap="round"/>
+      <path d="M 26.5 70.5 Q 31 72.5, 35.5 73.5" stroke="#4A355E" stroke-width="4.4" stroke-linecap="round"/>
+    </g>
+    <!-- Right 3-lobe fluffy angel wing (mirrored) -->
+    <g transform="translate(128, 0) scale(-1, 1)">
+      <path d="M 41 56
+               C 34.5 43, 25.5 30, 19.5 25.5
+               C 15 22.5, 12 27.5, 14 37.5
+               C 16 47.5, 20.5 54, 25.5 57
+               C 17.5 55, 13 58.5, 14.5 64.5
+               C 16 69, 21 71, 26.5 70.5
+               C 19.5 70.5, 16 74.5, 18.5 79.5
+               C 21 83.5, 28 84.5, 39 82 Z"
+        fill="#FFFBF5" stroke="#4A355E" stroke-width="5.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 25.5 57 Q 30.5 60.5, 35.5 64" stroke="#4A355E" stroke-width="4.4" stroke-linecap="round"/>
+      <path d="M 26.5 70.5 Q 31 72.5, 35.5 73.5" stroke="#4A355E" stroke-width="4.4" stroke-linecap="round"/>
+    </g>
+    <!-- Floating golden angel halo -->
+    <ellipse cx="64" cy="29.5" rx="18.5" ry="5.5" fill="none" stroke="#4A355E" stroke-width="8.4"/>
+    <ellipse cx="64" cy="29.5" rx="18.5" ry="5.5" fill="none" stroke="#FEF08A" stroke-width="4.4"/>
+    <!-- Happy =^.^= Cream Cat head -->
+    <path d="M 41.5 63.5 L 39.5 43.5 L 55.5 52.5 C 60.5 51, 67.5 51, 72.5 52.5 L 88.5 43.5 L 86.5 63.5 C 89.5 68, 91 73.5, 91 79.5 C 91 95.5, 79 105.5, 64 105.5 C 49 105.5, 37 95.5, 37 79.5 C 37 73.5, 38.5 68, 41.5 63.5 Z"
+      fill="#FFFBF5" stroke="#4A355E" stroke-width="5.2" stroke-linejoin="round"/>
+    <!-- Pink inner ears -->
+    <path d="M 44 60 L 43 49.5 L 52 54.5 Z" fill="#FDA4AF"/>
+    <path d="M 84 60 L 85 49.5 L 76 54.5 Z" fill="#FDA4AF"/>
+    <!-- Happy curved ^ ^ eyes -->
+    <path d="M 47.5 79 Q 53 69 58.5 79" stroke="#4A355E" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 69.5 79 Q 75 69 80.5 79" stroke="#4A355E" stroke-width="4.4" stroke-linecap="round"/>
+    <!-- Rosy cheeks, pink dot nose, happy :3 smile -->
+    <ellipse cx="46.5" cy="87.5" rx="5" ry="3.1" fill="#FDA4AF" opacity="0.92"/>
+    <ellipse cx="81.5" cy="87.5" rx="5" ry="3.1" fill="#FDA4AF" opacity="0.92"/>
+    <circle cx="64" cy="84" r="3.2" fill="#FDA4AF"/>
+    <path d="M 56.5 90.5 Q 60.2 96 64 90.5 Q 67.8 96 71.5 90.5" stroke="#4A355E" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Crisp cream knockout behind = whiskers -->
+    <g stroke="#FFFBF5" stroke-width="8.2" stroke-linecap="round">
+      <line x1="23.5" y1="81.5" x2="40" y2="83.5"/>
+      <line x1="23.5" y1="90.5" x2="40" y2="89.5"/>
+      <line x1="88" y1="83.5" x2="104.5" y2="81.5"/>
+      <line x1="88" y1="89.5" x2="104.5" y2="90.5"/>
+    </g>
+    <!-- Prominent = whiskers -->
+    <g stroke="#4A355E" stroke-width="4.4" stroke-linecap="round">
+      <line x1="23.5" y1="81.5" x2="40" y2="83.5"/>
+      <line x1="23.5" y1="90.5" x2="40" y2="89.5"/>
+      <line x1="88" y1="83.5" x2="104.5" y2="81.5"/>
+      <line x1="88" y1="89.5" x2="104.5" y2="90.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 240 240"
+  width="240"
+  height="240"
+  data-mode="static"
+  role="img"
+  aria-labelledby="t-morpho-logo d-morpho-logo"
+>
+  <title id="t-morpho-logo">Morpho plugin logo</title>
+  <desc id="d-morpho-logo">
+    Static organic-figure squircle emblem containing a flared four-wing geometric butterfly aligned
+    to a clean vertical spine: solid light upper wings, wireframe lower-left lobe, and muted violet
+    lower-right lobe.
+  </desc>
+  <style>
+  :root {
+    --fig-ink: #141413;
+    --fig-ink-secondary: #141413;
+    --fig-ink-subtle: #8e7bbf;
+    --fig-mass-primary: #141413;
+    --fig-mass-secondary: #e0e0e0;
+    --fig-cutout: #141413;
+    --fig-accent: #8e7bbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fig-ink: #e0e0e0;
+      --fig-ink-secondary: #e0e0e0;
+      --fig-ink-subtle: #8e7bbf;
+      --fig-mass-primary: #141413;
+      --fig-mass-secondary: #e0e0e0;
+      --fig-cutout: #141413;
+      --fig-accent: #8e7bbf;
+    }
+  }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- L1/L2: Self-contained dark squircle tile -->
+    <g class="layer-tile">
+      <path
+        fill="var(--fig-mass-primary)"
+        stroke="var(--fig-ink)"
+        stroke-width="2.8"
+        d="M84 36 C108 35 132 35 156 36 C189 37 203 51 204 84 C205 108 205 132 204 156 C203 189 189 203 156 204 C132 205 108 205 84 204 C51 203 37 189 36 156 C35 132 35 108 36 84 C37 51 51 37 84 36 Z"
+      />
+    </g>
+    <!-- L3: Swept butterfly upper wings (wider wingspan, lifted outer tips) -->
+    <g class="layer-upper-wings" fill="var(--fig-mass-secondary)">
+      <path
+        d="M114 96 C104 80 86 68 71 70 C62 71 60 81 64 93 C70 109 86 118 106 118 C111 118 114 115 114 110 Z"
+      />
+      <path
+        d="M126 96 C136 80 154 68 169 70 C178 71 180 81 176 93 C170 109 154 118 134 118 C129 118 126 115 126 110 Z"
+      />
+    </g>
+    <!-- L4: Tucked lower-left wireframe hindwing -->
+    <g class="layer-lower-left">
+      <path
+        fill="var(--fig-cutout)"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="5.2"
+        d="M112 132 C98 132 86 138 83 149 C81 159 87 167 97 167 C107 167 112 159 112 146 Z"
+      />
+    </g>
+    <!-- L6: Tucked lower-right focal hindwing in muted violet -->
+    <g class="layer-lower-right">
+      <path
+        fill="var(--fig-accent)"
+        d="M126 130 C142 130 155 137 159 149 C161 160 154 169 143 169 C132 169 126 160 126 146 Z"
+      />
+    </g>
+  </g>
+</svg>

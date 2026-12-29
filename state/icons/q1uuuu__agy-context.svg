@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    .q-mark { stroke: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      .q-mark { stroke: #f4f4f5; }
+    }
+  </style>
+  <g class="q-mark" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 18.56 18.14 L 13.3 21.18 Q 12 21.93 10.7 21.18 L 4.7 17.72 Q 3.4 16.97 3.4 15.47 L 3.4 8.53 Q 3.4 7.03 4.7 6.28 L 10.7 2.82 Q 12 2.07 13.3 2.82 L 19.3 6.28 Q 20.6 7.03 20.6 8.53 L 20.6 15.69 Q 20.6 16.97 19.5 16.33 L 12.17 12.1" />
+    <path d="M 14.95 15.55 L 12.78 16.8 Q 12 17.25 11.22 16.8 L 8.23 15.08 Q 7.45 14.63 7.45 13.73 L 7.45 10.27 Q 7.45 9.37 8.23 8.92 L 11.22 7.2 Q 12 6.75 12.78 7.2 L 15.77 8.92 Q 16.55 9.37 16.55 10.27 L 16.55 14.63" />
+  </g>
+</svg>

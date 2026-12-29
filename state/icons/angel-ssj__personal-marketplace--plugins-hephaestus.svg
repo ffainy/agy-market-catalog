@@ -1,0 +1,83 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 240 240"
+  width="240"
+  height="240"
+  data-mode="static"
+  role="img"
+  aria-labelledby="t-hephaestus-logo d-hephaestus-logo"
+>
+  <title id="t-hephaestus-logo">Hephaestus plugin logo</title>
+  <desc id="d-hephaestus-logo">
+    Static organic-figure squircle emblem showing four ordered quadrant segments forming a complete
+    forge cycle around a crucible center: wireframe idea, molded plane, forged arc, and muted violet
+    temper stage.
+  </desc>
+  <style>
+  :root {
+    --fig-ink: #141413;
+    --fig-ink-secondary: #141413;
+    --fig-ink-subtle: #8e7bbf;
+    --fig-mass-primary: #141413;
+    --fig-mass-secondary: #e0e0e0;
+    --fig-cutout: #141413;
+    --fig-accent: #8e7bbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fig-ink: #e0e0e0;
+      --fig-ink-secondary: #e0e0e0;
+      --fig-ink-subtle: #8e7bbf;
+      --fig-mass-primary: #141413;
+      --fig-mass-secondary: #e0e0e0;
+      --fig-cutout: #141413;
+      --fig-accent: #8e7bbf;
+    }
+  }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- L1/L2: Self-contained dark squircle tile -->
+    <g class="layer-tile">
+      <path
+        fill="var(--fig-mass-primary)"
+        stroke="var(--fig-ink)"
+        stroke-width="2.8"
+        d="M84 36 C108 35 132 35 156 36 C189 37 203 51 204 84 C205 108 205 132 204 156 C203 189 189 203 156 204 C132 205 108 205 84 204 C51 203 37 189 36 156 C35 132 35 108 36 84 C37 51 51 37 84 36 Z"
+      />
+    </g>
+    <!-- L4: Stage 1 (top-left) — raw idea / wireframe draft arc -->
+    <g class="layer-stage-idea">
+      <path
+        fill="var(--fig-cutout)"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="5"
+        d="M74 114 C72 114 70 112 70 109 C71 88 88 71 109 70 C112 70 114 72 114 74 L114 88 C114 91 112 92 109 93 C100 94 94 100 93 109 C92 112 91 114 88 114 Z"
+      />
+    </g>
+    <!-- L3: Stage 2 (top-right) — planned mold (solid light quadrant) -->
+    <g class="layer-stage-mold">
+      <path
+        fill="var(--fig-mass-secondary)"
+        d="M126 74 C126 72 128 70 131 70 C152 71 169 88 170 109 C170 112 168 114 166 114 L152 114 C149 114 148 112 147 109 C146 100 140 94 131 93 C128 92 126 91 126 88 Z"
+      />
+    </g>
+    <!-- L3b: Stage 3 (bottom-right) — forged structure (solid light quadrant) -->
+    <g class="layer-stage-forge">
+      <path
+        fill="var(--fig-mass-secondary)"
+        d="M166 126 C168 126 170 128 170 131 C169 152 152 169 131 170 C128 170 126 168 126 166 L126 152 C126 149 128 148 131 147 C140 146 146 140 147 131 C148 128 149 126 152 126 Z"
+      />
+    </g>
+    <!-- L6: Stage 4 (bottom-left) — tempered review result (muted violet focal segment) -->
+    <g class="layer-stage-temper">
+      <path
+        fill="var(--fig-accent)"
+        d="M114 166 C114 168 112 170 109 170 C88 169 71 152 70 131 C70 128 72 126 74 126 L88 126 C91 126 92 128 93 131 C94 140 100 146 109 147 C112 148 114 149 114 152 Z"
+      />
+    </g>
+    <!-- L5: Quiet center crucible point -->
+    <g class="layer-core">
+      <circle cx="120" cy="120" r="8" fill="var(--fig-mass-secondary)" />
+    </g>
+  </g>
+</svg>

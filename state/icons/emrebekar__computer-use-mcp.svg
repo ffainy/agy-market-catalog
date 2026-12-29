@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Square icon with ~10% margin, high contrast on both light and dark themes -->
+  <rect x="14" y="20" width="100" height="68" rx="12" fill="#18181B" stroke="#22C55E" stroke-width="6"/>
+  <!-- Active screen indicator dot -->
+  <circle cx="30" cy="36" r="5" fill="#22C55E"/>
+  <!-- Cursor arrow -->
+  <path d="M62 42 L62 76 L72 67 L81 82 L88 78 L79 63 L92 61 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Stand -->
+  <rect x="52" y="92" width="24" height="8" rx="3" fill="#22C55E"/>
+  <rect x="38" y="102" width="52" height="8" rx="4" fill="#18181B" stroke="#22C55E" stroke-width="3"/>
+</svg>
