@@ -1196,7 +1196,7 @@
       "ownerId": 106419984,
       "repoFullName": "Bzdhyp/agy-thought-zh",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "DEPRECATED_GONE",
       "claimedSkills": [
         "thought-zh"
       ],
@@ -1204,9 +1204,9 @@
       "claimedMcpServers": [],
       "registeredAt": "2026-12-23T05:20:06.609Z",
       "nodeId": "R_kgDOWajavw",
-      "missCount": 16,
+      "missCount": 17,
       "firstMissedAt": "2026-12-26T16:08:52.217Z",
-      "lastCheckedAt": "2026-12-29T09:48:32.868Z"
+      "lastCheckedAt": "2026-12-29T17:37:48.438Z"
     },
     "ssh-vault": {
       "entrySlug": "iilloo__antigravity-ssh-vault",

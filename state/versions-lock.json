@@ -6377,7 +6377,7 @@
       }
     },
     "a16nights__antigravity-lanxi-memory": {
-      "latest": "2.16.0",
+      "latest": "2.16.1",
       "versions": {
         "1.5.3": {
           "gitTag": "v1.5.3",
@@ -8591,6 +8591,61 @@
             "name": "lanxi-memory",
             "displayName": "蓝汐——认知图谱长期记忆",
             "version": "2.16.0",
+            "description": "蓝汐——认知图谱长期记忆（Lanxi Memory）：主要为 Google Antigravity 打造、同时为 DeepSeek Harness（DSH）提供专门独立适配支持的纯本地零依赖长期记忆与认知图谱插件，融合五层 Markdown 真源文档与幂律潮汐遗忘曲线，内置 CJK FTS5 + 4 路 RRF 检索、双时态冲突演化、可原子回滚的批次事务日志、本机资源活地图（Local Atlas）、硬保护防失忆与「潮汐星海 2.0」可视化治理工作台。",
+            "logo": "assets/logo.svg",
+            "suggestedPrompts": [
+              "从蓝汐记忆库中检索之前记录的架构决策和偏好约定",
+              "把刚才定下的关键技术结论写入 knowledge 层并开启硬保护",
+              "查看当前蓝汐的待裁决冲突、事务时光机与活跃目标"
+            ],
+            "author": {
+              "name": "A16Nights",
+              "url": "https://github.com/A16Nights"
+            },
+            "homepage": "https://github.com/A16Nights/antigravity-lanxi-memory",
+            "repository": "https://github.com/A16Nights/antigravity-lanxi-memory"
+          },
+          "companion": null,
+          "capabilities": {
+            "badges": [
+              "global-rules",
+              "sidecar-ui",
+              "mcp-stdio",
+              "mcp-app",
+              "lifecycle-hooks"
+            ],
+            "rulesEstimatedTokens": 537,
+            "mcpServers": [
+              "lanxi-memory_lanxi-memory"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PreInvocation",
+              "SessionStart",
+              "Stop"
+            ],
+            "hostEnhancementKind": [],
+            "themesPreview": [],
+            "reviewReasons": [
+              "local-hooks"
+            ]
+          },
+          "capabilitySchemaVersion": 2,
+          "stars": 7,
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
+        },
+        "2.16.1": {
+          "gitTag": "v2.16.1",
+          "commitSha": "a6d2c91cab6edcafb3c38917e9d39157ddc26bbe",
+          "tarballUrl": "https://github.com/A16Nights/antigravity-lanxi-memory/archive/a6d2c91cab6edcafb3c38917e9d39157ddc26bbe.tar.gz",
+          "sha256": "5dfde7f0957a72f57431c580b6ee4ff7515185cbd37285aa663bbd1f881f17ab",
+          "sizeBytes": 1101314,
+          "publishedAt": "2026-12-29T10:34:05Z",
+          "manifest": {
+            "name": "lanxi-memory",
+            "displayName": "蓝汐——认知图谱长期记忆",
+            "version": "2.16.1",
             "description": "蓝汐——认知图谱长期记忆（Lanxi Memory）：主要为 Google Antigravity 打造、同时为 DeepSeek Harness（DSH）提供专门独立适配支持的纯本地零依赖长期记忆与认知图谱插件，融合五层 Markdown 真源文档与幂律潮汐遗忘曲线，内置 CJK FTS5 + 4 路 RRF 检索、双时态冲突演化、可原子回滚的批次事务日志、本机资源活地图（Local Atlas）、硬保护防失忆与「潮汐星海 2.0」可视化治理工作台。",
             "logo": "assets/logo.svg",
             "suggestedPrompts": [
@@ -34301,7 +34356,7 @@
       }
     },
     "vort3x-k__agy-stickers": {
-      "latest": "1.3.0",
+      "latest": "1.4.0",
       "versions": {
         "1.2.1": {
           "gitTag": "v1.2.1",
@@ -34460,11 +34515,179 @@
             ]
           },
           "stars": 4,
-          "readmeMarkdown": "# AGY Stickers\n\nLocal-first **bidirectional meme & GIF chat plugin** for **Google Antigravity** (MIT · pure Node.js `20+` · 100% local storage). AI replies automatically with your personal memes via a silent hook at **0 image tokens and 0 tool cards**, while you manage your library in Sticker Studio and fire back full-speed animated GIFs via `Alt+E` or semantic type-to-suggest.\n\n## What's Included\n\n| Component | Highlights |\n| :--- | :--- |\n| **Sticker Studio (Sidebar)** | Drag & drop images, entire folders, or ZIP packs (4-stage pixel dedup), default **Newest** sort (+ 4 other sorts), desktop-style marquee box selection, right-click detail card, and double-click inline editing |\n| **Sticker Sheet Splitter** | Pure-Node auto-detection for light, transparent, and dark-mode sticker panels (with clipped half-row trimming), freely draggable cut lines & crop borders, and click-to-skip individual cells |\n| **0-Token AI Meme Replies** | Silent hook tracks recent sends and rotates across moods to avoid repeats, with 4 AI frequency policies, optional context notes, and balanced safety tiers — zero extra tool cards or image tokens |\n| **Dual-Mode Vision Tagging** | 16-in-1 filmstrip contact sheets for low-quota no-key tagging in **Fast** (1-shot pure vision) or **Precision** mode (optimized for specific people, anime/game characters, VTubers, and film/esports scenes with full-res GIF keyframes, controlled 2-round verification, and an optional one-time topic hint), plus zero-disk BYOK external Vision API and manual queue |\n| **Optional Desktop Overlay** | WeChat-style EN/ZH semantic type-to-suggest, `Alt+E` popup picker, and full-speed GIF user bubbles via zero-patch Sidecar + CDP or SHA-256 reversible ASAR (core plugin itself stays 100% unmodified) |\n\n## Quick Reference\n\n- **Open Studio**: Launch **AGY Stickers** from the Antigravity sidebar `+` menu, or ask *\"Open the AGY Stickers studio\"*.\n- **Import & Split Sheets**: Drag files, folders, or ZIP packs straight into Studio. Click the topbar **✂** button, single-select bulk bar, or right-click a card to slice sticker sheets — drag any orange line/border freely to align uneven rows, or click cells to skip them.\n- **Organize Fast**: Press and drag inside the gallery (even right over cards or from the top blank area) to **box-select multiple stickers**; click any empty gap or press `Esc` to clear selection; use the centered bulk dock, `Delete` key, or multi-select right-click menu to batch-delete; **right-click** for full tags & quick actions; **double-click** to edit keywords, lore, and AI reply policy.\n- **Fast Send** *(with Desktop Overlay)*: Type mood words to trigger inline suggestions (`↓` pick, `Enter` append, `Shift+Enter` replace & send), press `Alt+E` for the full picker, or type `:cue_name:` for an exact match.\n\n## Example Prompts\n\n- *\"Open the AGY Stickers studio\"*\n- *\"Import my local meme folder into agy-stickers and batch-tag it\"*\n- *\"Update the meaning of this meme and set its AI frequency to dampen or manual only\"*\n- *\"Export my personal sticker library as a ZIP backup\"*\n\n## Local Storage & CLI Tools\n\nAll media, index files, and usage stats stay strictly local under `~/.gemini/antigravity/plugin_data/agy-stickers/`. For diagnostics, desktop channel management, or clean uninstall, run inside the plugin folder:\n\n```bash\nnode dist/cli.mjs doctor --repair         # Audit and backup-first repair\nnode dist/cli.mjs desktop status          # Inspect optional desktop overlay status\nnode dist/cli.mjs desktop sidecar-enable  # Enable zero-patch Sidecar + CDP mode\n```\n\nRun `uninstall.bat` (Windows) or `./uninstall.sh` (macOS / Linux) for a clean uninstall (defaults to keeping your personal meme library).\n\n## Resources\n\n- [GitHub Repository & Full Documentation](https://github.com/Vort3x-k/agy-stickers)\n- [Download Latest Release](https://github.com/Vort3x-k/agy-stickers/releases/latest)\n- [中文文档 (Simplified Chinese)](https://github.com/Vort3x-k/agy-stickers/blob/main/README.zh-CN.md)\n",
-          "readmeZhMarkdown": "# AGY Stickers\n\nLocal-first **bidirectional meme & GIF chat plugin** for **Google Antigravity** (MIT · pure Node.js `20+` · 100% local storage). AI replies automatically with your personal memes via a silent hook at **0 image tokens and 0 tool cards**, while you manage your library in Sticker Studio and fire back full-speed animated GIFs via `Alt+E` or semantic type-to-suggest.\n\n## What's Included\n\n| Component | Highlights |\n| :--- | :--- |\n| **Sticker Studio (Sidebar)** | Drag & drop images, entire folders, or ZIP packs (4-stage pixel dedup), default **Newest** sort (+ 4 other sorts), desktop-style marquee box selection, right-click detail card, and double-click inline editing |\n| **Sticker Sheet Splitter** | Pure-Node auto-detection for light, transparent, and dark-mode sticker panels (with clipped half-row trimming), freely draggable cut lines & crop borders, and click-to-skip individual cells |\n| **0-Token AI Meme Replies** | Silent hook tracks recent sends and rotates across moods to avoid repeats, with 4 AI frequency policies, optional context notes, and balanced safety tiers — zero extra tool cards or image tokens |\n| **Dual-Mode Vision Tagging** | 16-in-1 filmstrip contact sheets for low-quota no-key tagging in **Fast** (1-shot pure vision) or **Precision** mode (optimized for specific people, anime/game characters, VTubers, and film/esports scenes with full-res GIF keyframes, controlled 2-round verification, and an optional one-time topic hint), plus zero-disk BYOK external Vision API and manual queue |\n| **Optional Desktop Overlay** | WeChat-style EN/ZH semantic type-to-suggest, `Alt+E` popup picker, and full-speed GIF user bubbles via zero-patch Sidecar + CDP or SHA-256 reversible ASAR (core plugin itself stays 100% unmodified) |\n\n## Quick Reference\n\n- **Open Studio**: Launch **AGY Stickers** from the Antigravity sidebar `+` menu, or ask *\"Open the AGY Stickers studio\"*.\n- **Import & Split Sheets**: Drag files, folders, or ZIP packs straight into Studio. Click the topbar **✂** button, single-select bulk bar, or right-click a card to slice sticker sheets — drag any orange line/border freely to align uneven rows, or click cells to skip them.\n- **Organize Fast**: Press and drag inside the gallery (even right over cards or from the top blank area) to **box-select multiple stickers**; click any empty gap or press `Esc` to clear selection; use the centered bulk dock, `Delete` key, or multi-select right-click menu to batch-delete; **right-click** for full tags & quick actions; **double-click** to edit keywords, lore, and AI reply policy.\n- **Fast Send** *(with Desktop Overlay)*: Type mood words to trigger inline suggestions (`↓` pick, `Enter` append, `Shift+Enter` replace & send), press `Alt+E` for the full picker, or type `:cue_name:` for an exact match.\n\n## Example Prompts\n\n- *\"Open the AGY Stickers studio\"*\n- *\"Import my local meme folder into agy-stickers and batch-tag it\"*\n- *\"Update the meaning of this meme and set its AI frequency to dampen or manual only\"*\n- *\"Export my personal sticker library as a ZIP backup\"*\n\n## Local Storage & CLI Tools\n\nAll media, index files, and usage stats stay strictly local under `~/.gemini/antigravity/plugin_data/agy-stickers/`. For diagnostics, desktop channel management, or clean uninstall, run inside the plugin folder:\n\n```bash\nnode dist/cli.mjs doctor --repair         # Audit and backup-first repair\nnode dist/cli.mjs desktop status          # Inspect optional desktop overlay status\nnode dist/cli.mjs desktop sidecar-enable  # Enable zero-patch Sidecar + CDP mode\n```\n\nRun `uninstall.bat` (Windows) or `./uninstall.sh` (macOS / Linux) for a clean uninstall (defaults to keeping your personal meme library).\n\n## Resources\n\n- [GitHub Repository & Full Documentation](https://github.com/Vort3x-k/agy-stickers)\n- [Download Latest Release](https://github.com/Vort3x-k/agy-stickers/releases/latest)\n- [中文文档 (Simplified Chinese)](https://github.com/Vort3x-k/agy-stickers/blob/main/README.zh-CN.md)\n",
-          "readmeEnMarkdown": "",
           "iconExt": ".svg",
           "capabilitySchemaVersion": 2
+        },
+        "1.3.1": {
+          "gitTag": "v1.3.1",
+          "commitSha": "1981bb6f1e10f146a0f54a64cfe204e761d63097",
+          "tarballUrl": "https://github.com/Vort3x-k/agy-stickers/releases/download/v1.3.1/agy-stickers.tar.gz",
+          "sha256": "742ef44ec4e898a3c55616118727a119f37cc79ad85928e5fa160c145ec92406",
+          "sizeBytes": 689547,
+          "publishedAt": "2026-12-29T13:15:55Z",
+          "manifest": {
+            "name": "agy-stickers",
+            "displayName": "AGY Stickers",
+            "version": "1.3.1",
+            "description": "Local-first bidirectional meme & GIF chat MCP App (EN/ZH) for Google Antigravity: zero-token AI meme replies with anti-repeat rotation, Studio sidebar with sheet splitting, 4-stage dedup, Fast/Precision 16-in-1 vision tagging, and optional Alt+E / semantic suggest.",
+            "logo": "assets/logo.svg",
+            "author": {
+              "name": "Vort3x",
+              "url": "https://github.com/Vort3x-k"
+            },
+            "homepage": "https://github.com/Vort3x-k/agy-stickers",
+            "repository": "https://github.com/Vort3x-k/agy-stickers",
+            "license": "MIT",
+            "suggestedPrompts": [
+              "Open the AGY Stickers studio",
+              "Import my local meme folder into agy-stickers and batch-tag it",
+              "Find a confused or shocked reaction meme"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "creative-media",
+              "ui-themes"
+            ],
+            "tags": [
+              "meme",
+              "sticker",
+              "gif",
+              "meme-picker",
+              "sticker-picker",
+              "mcp-app",
+              "vision",
+              "local-first"
+            ],
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "agy-stickers.tar.gz",
+            "preservePaths": [
+              "sidecars"
+            ]
+          },
+          "capabilities": {
+            "badges": [
+              "global-rules",
+              "mcp-stdio",
+              "mcp-app",
+              "lifecycle-hooks",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 542,
+            "mcpServers": [
+              "agy-stickers_agy_stickers"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PreInvocation",
+              "SessionStart"
+            ],
+            "hostEnhancementKind": [
+              "app-asar",
+              "cdp"
+            ],
+            "themesPreview": [],
+            "reviewReasons": [
+              "local-hooks"
+            ]
+          },
+          "capabilitySchemaVersion": 2,
+          "stars": 4,
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
+        },
+        "1.4.0": {
+          "gitTag": "v1.4.0",
+          "commitSha": "4b1dc8eb141f998063d91f7b4e3d80befc42bea0",
+          "tarballUrl": "https://github.com/Vort3x-k/agy-stickers/releases/download/v1.4.0/agy-stickers.tar.gz",
+          "sha256": "07bee89132e774936a6a90b11b53615f07bdb02f4d6234751a87a6fc99a14563",
+          "sizeBytes": 1370247,
+          "publishedAt": "2026-12-29T17:17:54Z",
+          "manifest": {
+            "name": "agy-stickers",
+            "displayName": "AGY Stickers",
+            "version": "1.4.0",
+            "description": "Local-first bidirectional meme & GIF chat MCP App (EN/ZH) for Google Antigravity: zero-token AI meme replies with anti-repeat rotation, Studio sidebar with sheet splitting, 4-stage dedup, Fast/Precision 16-in-1 vision tagging, and optional Alt+E / semantic suggest.",
+            "logo": "assets/logo.svg",
+            "author": {
+              "name": "Vort3x",
+              "url": "https://github.com/Vort3x-k"
+            },
+            "homepage": "https://github.com/Vort3x-k/agy-stickers",
+            "repository": "https://github.com/Vort3x-k/agy-stickers",
+            "license": "MIT",
+            "suggestedPrompts": [
+              "Open the AGY Stickers studio",
+              "Import my local meme folder into agy-stickers and batch-tag it",
+              "Find a confused or shocked reaction meme"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "creative-media",
+              "ui-themes"
+            ],
+            "tags": [
+              "meme",
+              "sticker",
+              "gif",
+              "meme-picker",
+              "sticker-picker",
+              "mcp-app",
+              "vision",
+              "local-first"
+            ],
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "agy-stickers.tar.gz",
+            "preservePaths": [
+              "sidecars"
+            ]
+          },
+          "capabilities": {
+            "badges": [
+              "global-rules",
+              "mcp-stdio",
+              "mcp-app",
+              "lifecycle-hooks",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 542,
+            "mcpServers": [
+              "agy-stickers_agy_stickers"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PreInvocation",
+              "SessionStart"
+            ],
+            "hostEnhancementKind": [
+              "app-asar",
+              "cdp"
+            ],
+            "themesPreview": [],
+            "reviewReasons": [
+              "local-hooks"
+            ]
+          },
+          "capabilitySchemaVersion": 2,
+          "stars": 4,
+          "readmeMarkdown": "# AGY Stickers\n\nLocal-first **bidirectional meme & GIF chat plugin** for **Google Antigravity** (MIT · pure Node.js `20+` · 100% local storage). AI replies automatically with your personal memes via a silent hook at **0 image tokens and 0 tool cards**, while you manage your library in Sticker Studio and fire back full-speed animated GIFs via `Alt+E` or semantic type-to-suggest.\n\n## What's Included\n\n| Component | Highlights |\n| :--- | :--- |\n| **Sticker Studio (Sidebar)** | Drag & drop or `Ctrl+V` paste images, entire folders, extensionless caches, or ZIP packs (4-stage pixel dedup), 16 pre-installed bilingual animated CC0 ice-cube GIFs with 1-click removal (leaves personal memes untouched), Small / Medium / Large chat sticker sizing, default **Newest** sort (+ 4 other sorts), desktop-style marquee box selection, right-click detail card, and double-click inline editing |\n| **Sticker Sheet Splitter** | Pure-Node auto-detection for light, transparent, and dark-mode sticker panels (with clipped half-row trimming), freely draggable cut lines & crop borders, and click-to-skip individual cells |\n| **0-Token AI Meme Replies** | Silent hook tracks recent sends and rotates across moods to avoid repeats, with 4 AI frequency policies, optional context notes, and balanced safety tiers — zero extra tool cards or image tokens |\n| **Dual-Mode Vision Tagging** | 16-in-1 filmstrip contact sheets for low-quota no-key tagging in **Fast** (1-shot pure vision) or **Precision** mode (optimized for specific people, anime/game characters, VTubers, and film/esports scenes with full-res GIF keyframes, controlled 2-round verification, and an optional one-time topic hint), plus zero-disk BYOK external Vision API and manual queue |\n| **Optional Desktop Overlay** | WeChat-style EN/ZH semantic type-to-suggest, `Alt+E` popup picker, and full-speed GIF user bubbles via zero-patch Sidecar + CDP or SHA-256 reversible ASAR (core plugin itself stays 100% unmodified) |\n\n## Quick Reference\n\n- **Open Studio**: Launch **AGY Stickers** from the Antigravity sidebar `+` menu, or ask *\"Open the AGY Stickers studio\"*.\n- **Import & Split Sheets**: Drag files, folders, or ZIP packs straight into Studio, or press `Ctrl+V` to paste screenshots and clipboard images. Click the topbar **✂** button, single-select bulk bar, or right-click a card to slice sticker sheets — drag any orange line/border freely to align uneven rows, or click cells to skip them.\n- **Organize Fast**: Press and drag inside the gallery (even right over cards or from the top blank area) to **box-select multiple stickers**; click any empty gap or press `Esc` to clear selection; use the centered bulk dock, `Delete` key, or multi-select right-click menu to batch-delete; **right-click** for full tags & quick actions; **double-click** to edit keywords, lore, and AI reply policy.\n- **Fast Send** *(with Desktop Overlay)*: Type mood words to trigger inline suggestions (`↓` pick, `Enter` append, `Shift+Enter` replace & send), press `Alt+E` for the full picker, or type `:cue_name:` for an exact match.\n\n## Example Prompts\n\n- *\"Open the AGY Stickers studio\"*\n- *\"Import my local meme folder into agy-stickers and batch-tag it\"*\n- *\"Update the meaning of this meme and set its AI frequency to dampen or manual only\"*\n- *\"Export my personal sticker library as a ZIP backup\"*\n\n## Local Storage & CLI Tools\n\nAll media, index files, and usage stats stay strictly local under `~/.gemini/antigravity/plugin_data/agy-stickers/`. For diagnostics, desktop channel management, or clean uninstall, run inside the plugin folder:\n\n```bash\nnode dist/cli.mjs doctor --repair         # Audit and backup-first repair\nnode dist/cli.mjs doctor --recover        # Recover unindexed orphan images in media/ (or rebuild a damaged index)\nnode dist/cli.mjs desktop status          # Inspect optional desktop overlay status\nnode dist/cli.mjs desktop sidecar-enable  # Enable zero-patch Sidecar + CDP mode\n```\n\nRun `uninstall.bat` (Windows) or `./uninstall.sh` (macOS / Linux) for a clean uninstall (defaults to keeping your personal meme library).\n\n## Resources\n\n- [GitHub Repository & Full Documentation](https://github.com/Vort3x-k/agy-stickers)\n- [Download Latest Release](https://github.com/Vort3x-k/agy-stickers/releases/latest)\n- [中文文档 (Simplified Chinese)](https://github.com/Vort3x-k/agy-stickers/blob/main/README.zh-CN.md)\n",
+          "readmeZhMarkdown": "# AGY Stickers\n\nLocal-first **bidirectional meme & GIF chat plugin** for **Google Antigravity** (MIT · pure Node.js `20+` · 100% local storage). AI replies automatically with your personal memes via a silent hook at **0 image tokens and 0 tool cards**, while you manage your library in Sticker Studio and fire back full-speed animated GIFs via `Alt+E` or semantic type-to-suggest.\n\n## What's Included\n\n| Component | Highlights |\n| :--- | :--- |\n| **Sticker Studio (Sidebar)** | Drag & drop or `Ctrl+V` paste images, entire folders, extensionless caches, or ZIP packs (4-stage pixel dedup), 16 pre-installed bilingual animated CC0 ice-cube GIFs with 1-click removal (leaves personal memes untouched), Small / Medium / Large chat sticker sizing, default **Newest** sort (+ 4 other sorts), desktop-style marquee box selection, right-click detail card, and double-click inline editing |\n| **Sticker Sheet Splitter** | Pure-Node auto-detection for light, transparent, and dark-mode sticker panels (with clipped half-row trimming), freely draggable cut lines & crop borders, and click-to-skip individual cells |\n| **0-Token AI Meme Replies** | Silent hook tracks recent sends and rotates across moods to avoid repeats, with 4 AI frequency policies, optional context notes, and balanced safety tiers — zero extra tool cards or image tokens |\n| **Dual-Mode Vision Tagging** | 16-in-1 filmstrip contact sheets for low-quota no-key tagging in **Fast** (1-shot pure vision) or **Precision** mode (optimized for specific people, anime/game characters, VTubers, and film/esports scenes with full-res GIF keyframes, controlled 2-round verification, and an optional one-time topic hint), plus zero-disk BYOK external Vision API and manual queue |\n| **Optional Desktop Overlay** | WeChat-style EN/ZH semantic type-to-suggest, `Alt+E` popup picker, and full-speed GIF user bubbles via zero-patch Sidecar + CDP or SHA-256 reversible ASAR (core plugin itself stays 100% unmodified) |\n\n## Quick Reference\n\n- **Open Studio**: Launch **AGY Stickers** from the Antigravity sidebar `+` menu, or ask *\"Open the AGY Stickers studio\"*.\n- **Import & Split Sheets**: Drag files, folders, or ZIP packs straight into Studio, or press `Ctrl+V` to paste screenshots and clipboard images. Click the topbar **✂** button, single-select bulk bar, or right-click a card to slice sticker sheets — drag any orange line/border freely to align uneven rows, or click cells to skip them.\n- **Organize Fast**: Press and drag inside the gallery (even right over cards or from the top blank area) to **box-select multiple stickers**; click any empty gap or press `Esc` to clear selection; use the centered bulk dock, `Delete` key, or multi-select right-click menu to batch-delete; **right-click** for full tags & quick actions; **double-click** to edit keywords, lore, and AI reply policy.\n- **Fast Send** *(with Desktop Overlay)*: Type mood words to trigger inline suggestions (`↓` pick, `Enter` append, `Shift+Enter` replace & send), press `Alt+E` for the full picker, or type `:cue_name:` for an exact match.\n\n## Example Prompts\n\n- *\"Open the AGY Stickers studio\"*\n- *\"Import my local meme folder into agy-stickers and batch-tag it\"*\n- *\"Update the meaning of this meme and set its AI frequency to dampen or manual only\"*\n- *\"Export my personal sticker library as a ZIP backup\"*\n\n## Local Storage & CLI Tools\n\nAll media, index files, and usage stats stay strictly local under `~/.gemini/antigravity/plugin_data/agy-stickers/`. For diagnostics, desktop channel management, or clean uninstall, run inside the plugin folder:\n\n```bash\nnode dist/cli.mjs doctor --repair         # Audit and backup-first repair\nnode dist/cli.mjs doctor --recover        # Recover unindexed orphan images in media/ (or rebuild a damaged index)\nnode dist/cli.mjs desktop status          # Inspect optional desktop overlay status\nnode dist/cli.mjs desktop sidecar-enable  # Enable zero-patch Sidecar + CDP mode\n```\n\nRun `uninstall.bat` (Windows) or `./uninstall.sh` (macOS / Linux) for a clean uninstall (defaults to keeping your personal meme library).\n\n## Resources\n\n- [GitHub Repository & Full Documentation](https://github.com/Vort3x-k/agy-stickers)\n- [Download Latest Release](https://github.com/Vort3x-k/agy-stickers/releases/latest)\n- [中文文档 (Simplified Chinese)](https://github.com/Vort3x-k/agy-stickers/blob/main/README.zh-CN.md)\n",
+          "readmeEnMarkdown": "",
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
         }
       }
     },
