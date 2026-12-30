@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <title>ThreadWarp</title>
+  <defs>
+    <linearGradient id="warp" x1="14" y1="5" x2="106" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13B9E8"/><stop offset=".43" stop-color="#146AF2"/><stop offset="1" stop-color="#6332E7"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="35" fill="url(#warp)"/>
+  <path d="M2.5 6.6 6.8 17.7 11.5 7.2 15.8 17.7 21 4.8M16.8 5.5 21 4.8 21.7 9" transform="translate(16 19) scale(4)" stroke="white" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

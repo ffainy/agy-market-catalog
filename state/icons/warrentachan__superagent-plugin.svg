@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SuperAgent Logo">
+  <defs>
+    <linearGradient id="sa-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="sa-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#sa-bg)" stroke="url(#sa-accent)" stroke-width="4"/>
+  <path d="M64 24L98 43V74C98 92 83 105 64 111C45 105 30 92 30 74V43L64 24Z" fill="none" stroke="url(#sa-accent)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M77 49C77 43 71 40 63 40C54 40 49 44 49 50C49 56 54 58 64 60C74 62 80 65 80 73C80 81 73 86 63 86C53 86 46 81 46 74" fill="none" stroke="#F8FAFC" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="90" cy="36" r="5" fill="#38BDF8"/>
+  <circle cx="38" cy="86" r="4" fill="#A855F7"/>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <style>
+    .mono-stroke {
+      stroke: #1f2328;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .mono-fill {
+      fill: #1f2328;
+    }
+    @media (prefers-color-scheme: dark) {
+      .mono-stroke {
+        stroke: #e5e7eb;
+      }
+      .mono-fill {
+        fill: #e5e7eb;
+      }
+    }
+    .icon-small {
+      display: none;
+    }
+    .icon-large {
+      display: inline;
+    }
+    @media (max-width: 26px), (max-height: 26px) {
+      .icon-small {
+        display: inline;
+      }
+      .icon-large {
+        display: none;
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ho-bg" x1="28" y1="24" x2="228" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="52%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="ho-ring" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="ho-bus" x1="68" y1="68" x2="196" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="ho-hub" x1="56" y1="100" x2="108" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="ho-node-top" x1="162" y1="62" x2="198" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="ho-node-mid" x1="168" y1="110" x2="204" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="ho-node-bot" x1="162" y1="158" x2="198" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Large original geometric emblem (> 26px): rounded badge with orchestrator hub fanning out to 3 parallel worker lanes -->
+  <g class="icon-large">
+    <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#ho-bg)" stroke="url(#ho-ring)" stroke-width="4"/>
+
+    <!-- Parallel orchestration tracks -->
+    <path d="M 96 128 C 126 128, 128 80, 166 80" stroke="url(#ho-bus)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 96 128 L 172 128" stroke="url(#ho-bus)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 96 128 C 126 128, 128 176, 166 176" stroke="url(#ho-bus)" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Orchestrator command hub (left hexagonal-rounded terminal node) -->
+    <rect x="52" y="100" width="56" height="56" rx="16" fill="url(#ho-hub)"/>
+    <path d="M 70 119 L 81 128 L 70 137" stroke="#0F172A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 85 137 L 94 137" stroke="#0F172A" stroke-width="6.5" stroke-linecap="round"/>
+
+    <!-- Three parallel worker nodes -->
+    <circle cx="180" cy="80" r="17" fill="url(#ho-node-top)"/>
+    <circle cx="186" cy="128" r="17" fill="url(#ho-node-mid)"/>
+    <circle cx="180" cy="176" r="17" fill="url(#ho-node-bot)"/>
+
+    <!-- Crisp inner cores for contrast -->
+    <circle cx="180" cy="80" r="6" fill="#0F172A"/>
+    <circle cx="186" cy="128" r="6" fill="#0F172A"/>
+    <circle cx="180" cy="176" r="6" fill="#0F172A"/>
+  </g>
+
+  <!-- Small monochrome line icon (<= 26px): Left sidebar & side pane tab -->
+  <g class="icon-small" transform="scale(10.666667)">
+    <rect class="mono-stroke" x="3.2" y="9" width="5.8" height="6" rx="1.6" stroke-width="1.65"/>
+    <path class="mono-stroke" d="M 9.2 12 C 12 12, 12.2 6.8, 15.8 6.8" stroke-width="1.6"/>
+    <path class="mono-stroke" d="M 9.2 12 L 16.4 12" stroke-width="1.6"/>
+    <path class="mono-stroke" d="M 9.2 12 C 12 12, 12.2 17.2, 15.8 17.2" stroke-width="1.6"/>
+    <circle class="mono-fill" cx="18.2" cy="6.8" r="2.1"/>
+    <circle class="mono-fill" cx="19" cy="12" r="2.1"/>
+    <circle class="mono-fill" cx="18.2" cy="17.2" r="2.1"/>
+  </g>
+</svg>

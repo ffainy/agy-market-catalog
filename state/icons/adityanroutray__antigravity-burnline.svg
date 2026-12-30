@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19191D"/>
+      <stop offset="100%" stop-color="#0E0E11"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E4E4E9"/>
+      <stop offset="100%" stop-color="#B8B8C2"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)"/>
+  <rect x="6.5" y="6.5" width="115" height="115" rx="27.5" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <!-- Outer subtle bezel & weekly track -->
+  <circle cx="64" cy="64" r="46" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+  <circle cx="64" cy="64" r="40" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="5"/>
+  <path d="M64 24 A40 40 0 1 1 29.36 84" stroke="#30D158" stroke-width="5" stroke-linecap="round"/>
+  <!-- Inner 5h track -->
+  <circle cx="64" cy="64" r="32" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="4.5"/>
+  <path d="M64 32 A32 32 0 1 1 51.5 93.45" stroke="#0A84FF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Antigravity soaring arch -->
+  <g transform="translate(36.2, 36.2) scale(0.31)">
+    <path d="M144.248 149.062C151.748 154.688 162.998 150.938 152.685 140.625C121.748 110.625 128.31 28.125 89.8727 28.125C51.4352 28.125 57.9977 110.625 27.0602 140.625C15.8102 151.875 27.9977 154.688 35.4977 149.062C64.5602 129.375 62.6852 94.6875 89.8727 94.6875C117.06 94.6875 115.185 129.375 144.248 149.062Z" fill="url(#arch)"/>
+  </g>
+</svg>

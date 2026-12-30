@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131d33"/>
+      <stop offset="55%" stop-color="#0b101d"/>
+      <stop offset="100%" stop-color="#191328"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#cbe5ff" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#7cc0ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7cc0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hairGrad" x1="20%" y1="15%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#d8ecff"/>
+      <stop offset="50%" stop-color="#87c5ff"/>
+      <stop offset="100%" stop-color="#5389c9"/>
+    </linearGradient>
+    <radialGradient id="rubyEye" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9bb0"/>
+      <stop offset="45%" stop-color="#ff2e5b"/>
+      <stop offset="100%" stop-color="#9e0b2b"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 10% safe outer margin: badge sits in 13..115 -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#88c4ff" stroke-opacity="0.45" stroke-width="2.5"/>
+
+  <!-- Full Pale Blue Moon -->
+  <circle cx="64" cy="54" r="34" fill="url(#moonGlow)"/>
+  <circle cx="64" cy="54" r="24" fill="#d9ecff" fill-opacity="0.22" stroke="#b8dcff" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- Stylized Rei Hair & Silhouette Sweep -->
+  <path d="M40 76 C37 54, 46 36, 64 36 C82 36, 91 54, 88 76 C84 67, 79 60, 74 56 C75 66, 72 75, 68 81 C67 71, 65 64, 62 59 C60 67, 56 74, 51 80 C49 71, 48 63, 47 57 C44 63, 42 70, 40 76 Z" fill="url(#hairGrad)"/>
+
+  <!-- Iconic EVA-00 Neural Headset Clips -->
+  <path d="M47 47 L54 42 L56 46 L49 51 Z" fill="#f4f8ff" stroke="#1b2840" stroke-width="1"/>
+  <path d="M81 47 L74 42 L72 46 L79 51 Z" fill="#f4f8ff" stroke="#1b2840" stroke-width="1"/>
+
+  <!-- Glowing Ruby Iris Accent -->
+  <ellipse cx="64" cy="72" rx="7.5" ry="4.5" fill="#090d18"/>
+  <circle cx="64" cy="72" r="3.8" fill="url(#rubyEye)"/>
+  <circle cx="62.7" cy="70.8" r="1.1" fill="#ffffff"/>
+
+  <!-- Unit-00 Subtle Collar Arc -->
+  <path d="M46 98 C52 89, 76 89, 82 98" fill="none" stroke="#dcebff" stroke-width="3" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M56 95 L64 100 L72 95" fill="none" stroke="#ff426b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Floating Zero-G Starlight Sparks -->
+  <circle cx="29" cy="34" r="1.8" fill="#9cd2ff"/>
+  <circle cx="97" cy="31" r="2.2" fill="#ffd1dc"/>
+  <circle cx="94" cy="84" r="1.6" fill="#8cc8ff"/>
+  <circle cx="32" cy="86" r="1.4" fill="#ff6b8b"/>
+</svg>

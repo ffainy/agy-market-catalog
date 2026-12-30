@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <!-- Outer compass-shield emblem (kept inside 14..114 for ~11% margin) -->
+  <circle cx="64" cy="64" r="46" fill="#0F172A" fill-opacity="0.14" stroke="#4F46E5" stroke-width="4" />
+  <circle cx="64" cy="64" r="39" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- Compass cardinal ticks -->
+  <g stroke="#0F172A" stroke-width="2.5" stroke-linecap="round">
+    <line x1="64" y1="15" x2="64" y2="21" />
+    <line x1="64" y1="107" x2="64" y2="113" />
+    <line x1="15" y1="64" x2="21" y2="64" />
+    <line x1="107" y1="64" x2="113" y2="64" />
+  </g>
+  <g stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round">
+    <line x1="64" y1="16" x2="64" y2="20" />
+    <line x1="64" y1="108" x2="64" y2="112" />
+    <line x1="16" y1="64" x2="20" y2="64" />
+    <line x1="108" y1="64" x2="112" y2="64" />
+  </g>
+
+  <!-- Baseline -->
+  <line x1="33" y1="90" x2="95" y2="90" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round" />
+  <line x1="34" y1="90" x2="94" y2="90" stroke="#F8FAFC" stroke-width="1.2" stroke-linecap="round" />
+
+  <!-- Ascending 3-bar validation & margin chart -->
+  <rect x="37" y="72" width="13" height="17" rx="3" fill="#4F46E5" stroke="#0F172A" stroke-width="2.2" />
+  <rect x="57" y="59" width="13" height="30" rx="3" fill="#10B981" stroke="#0F172A" stroke-width="2.2" />
+  <rect x="77" y="45" width="13" height="44" rx="3" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2" />
+
+  <!-- Crisp inner highlights for dark/light theme readability -->
+  <line x1="40.5" y1="75" x2="40.5" y2="85" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="60.5" y1="62" x2="60.5" y2="85" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="80.5" y1="48" x2="80.5" y2="85" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Upward launch trajectory arrow -->
+  <path d="M36 62 L58 46 L72 52 L92 31" stroke="#0F172A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36 62 L58 46 L72 52 L92 31" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M81 31 L93 30 L92 42" stroke="#0F172A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M81 31 L93 30 L92 42" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- North-star validation spark -->
+  <polygon points="97,22 99.5,27.5 105,30 99.5,32.5 97,38 94.5,32.5 89,30 94.5,27.5" fill="#F59E0B" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round" />
+  <circle cx="97" cy="30" r="2" fill="#FEF3C7" />
+</svg>

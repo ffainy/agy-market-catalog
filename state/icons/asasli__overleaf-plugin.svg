@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Overleaf Plugin Logo">
+  <defs>
+    <linearGradient id="ol-bg" x1="26" y1="26" x2="230" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14532D" />
+      <stop offset="55%" stop-color="#15803D" />
+      <stop offset="100%" stop-color="#22A055" />
+    </linearGradient>
+    <linearGradient id="ol-leaf" x1="78" y1="184" x2="178" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCFCE7" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square badge with ~10% outer margin (26px on 256px canvas) -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#ol-bg)" stroke="#86EFAC" stroke-opacity="0.45" stroke-width="3" />
+
+  <!-- Stylized botanical leaf + nib motif -->
+  <path d="M74 182 C72 120 112 72 184 68 C179 138 140 180 86 184 C82 184 77 183 74 182 Z" fill="url(#ol-leaf)" />
+
+  <!-- Center vein carved as a clean fountain-pen nib stroke -->
+  <path d="M84 176 Q118 134 156 96" fill="none" stroke="#14532D" stroke-width="9" stroke-linecap="round" />
+  <circle cx="136" cy="116" r="6" fill="#14532D" />
+
+  <!-- Subtle AI highlight spark in high-contrast warm gold -->
+  <path d="M188 156 L193 171 L208 176 L193 181 L188 196 L183 181 L168 176 L183 171 Z" fill="#FDE68A" />
+  <circle cx="164" cy="196" r="4.5" fill="#FDE68A" fill-opacity="0.9" />
+</svg>

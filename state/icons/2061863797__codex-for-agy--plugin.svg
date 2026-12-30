@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128" role="img" aria-label="Codex for agy">
+  <rect width="64" height="64" rx="15" fill="#10263b"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 19 10 32l13 13" stroke="#71e3c3"/>
+    <path d="m41 19 13 13-13 13" stroke="#d8e9ff"/>
+    <path d="m36 16-8 32" stroke="#71e3c3"/>
+  </g>
+</svg>

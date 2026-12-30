@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="28" y1="28" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <!-- Badge container with ~11% margin -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#bg)" stroke="#475569" stroke-width="2.5"/>
+  <!-- Top-left layout card -->
+  <rect x="28" y="30" width="38" height="32" rx="8" fill="url(#accent)"/>
+  <!-- Top-right palette swatch card -->
+  <rect x="72" y="30" width="28" height="32" rx="8" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="86" cy="40" r="4.5" fill="#38BDF8"/>
+  <circle cx="80" cy="52" r="4.5" fill="#F472B6"/>
+  <circle cx="92" cy="52" r="4.5" fill="#FBBF24"/>
+  <!-- Bottom typography & token bar -->
+  <rect x="28" y="68" width="72" height="30" rx="8" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="37" y="77" width="32" height="5" rx="2.5" fill="#F8FAFC"/>
+  <rect x="37" y="86" width="20" height="4" rx="2" fill="#94A3B8"/>
+  <!-- Sparkle mark -->
+  <path d="M84 74L86.4 80.6L93 83L86.4 85.4L84 92L81.6 85.4L75 83L81.6 80.6L84 74Z" fill="#38BDF8"/>
+</svg>

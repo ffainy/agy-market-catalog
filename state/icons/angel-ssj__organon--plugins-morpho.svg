@@ -1,0 +1,52 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 240 240"
+  width="240"
+  height="240"
+  data-mode="static"
+  role="img"
+  aria-labelledby="t-morpho-logo d-morpho-logo"
+>
+  <title id="t-morpho-logo">Morpho plugin logo</title>
+  <desc id="d-morpho-logo">
+    Static organic-figure squircle emblem containing a flared four-wing geometric butterfly aligned
+    to a clean vertical spine: solid light upper wings, wireframe lower-left lobe, and muted violet
+    lower-right lobe.
+  </desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- L1/L2: Tight full-bleed squircle tile (12..228, 90% canvas fill) -->
+    <g class="layer-tile">
+      <path
+        fill="#141413"
+        stroke="#3a3a38"
+        stroke-width="4"
+        d="M72 12 C104 11 136 11 168 12 C210 14 226 30 228 72 C229 104 229 136 228 168 C226 210 210 226 168 228 C136 229 104 229 72 228 C30 226 14 210 12 168 C11 136 11 104 12 72 C14 30 30 14 72 12 Z"
+      />
+    </g>
+    <!-- L3: Swept butterfly upper wings (scaled 1.38x for crisp small-size presence) -->
+    <g class="layer-upper-wings" fill="#f0f0f0">
+      <path
+        d="M111 87 C97 65 73 49 52 52 C40 53 37 67 43 83 C51 105 73 117 100 117 C107 117 111 113 111 106 Z"
+      />
+      <path
+        d="M129 87 C143 65 167 49 188 52 C200 53 203 67 197 83 C189 105 167 117 140 117 C133 117 129 113 129 106 Z"
+      />
+    </g>
+    <!-- L4: Tucked lower-left wireframe hindwing -->
+    <g class="layer-lower-left">
+      <path
+        fill="#141413"
+        stroke="#f0f0f0"
+        stroke-width="8.5"
+        d="M109 135 C90 135 73 144 69 159 C66 173 75 184 88 184 C102 184 109 173 109 155 Z"
+      />
+    </g>
+    <!-- L6: Tucked lower-right focal hindwing in muted violet -->
+    <g class="layer-lower-right">
+      <path
+        fill="#a592d6"
+        d="M129 133 C151 133 168 143 173 159 C176 174 167 186 152 186 C137 186 129 174 129 155 Z"
+      />
+    </g>
+  </g>
+</svg>
