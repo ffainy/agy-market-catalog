@@ -1,37 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E1B4B"/>
-      <stop offset="52%" stop-color="#0F2942"/>
-      <stop offset="100%" stop-color="#0D3B4C"/>
+    <linearGradient id="tile" x1="12%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#13222b"/>
+      <stop offset="48%" stop-color="#0d1822"/>
+      <stop offset="100%" stop-color="#151829"/>
     </linearGradient>
-    <linearGradient id="aurora" x1="0%" y1="0%" x2="100%" y2="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#34D399" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.9"/>
+    <radialGradient id="auraTeal" cx="32%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#9ef0dc" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#48b8a8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#48b8a8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraIris" cx="76%" cy="74%" r="58%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#7c8cff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prismA" x1="18%" y1="12%" x2="82%" y2="88%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="42%" stop-color="#b8f3e4" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#9bb8ff" stop-opacity="0.32"/>
     </linearGradient>
-    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7DD3FC"/>
-      <stop offset="50%" stop-color="#5EEAD4"/>
-      <stop offset="100%" stop-color="#C4B5FD"/>
+    <linearGradient id="prismB" x1="80%" y1="15%" x2="20%" y2="90%">
+      <stop offset="0%" stop-color="#fde8b8" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#8ce6d4" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#c7b8ff" stop-opacity="0.18"/>
     </linearGradient>
-    <linearGradient id="mtn" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B"/>
-      <stop offset="100%" stop-color="#090D16"/>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="38%" stop-color="#a5eedc" stop-opacity="0.42"/>
+      <stop offset="72%" stop-color="#9aaeff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.52"/>
     </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="14" y="14" width="100" height="100" rx="22"/>
+    <clipPath id="squircle">
+      <rect x="13" y="13" width="102" height="102" rx="26"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#cardClip)">
-    <rect x="14" y="14" width="100" height="100" fill="url(#bg)"/>
-    <path d="M12 58 C34 26, 62 72, 86 38 C100 22, 110 34, 118 28 L118 68 C94 84, 66 48, 42 74 C28 88, 18 78, 12 72 Z" fill="url(#aurora)" opacity="0.88"/>
-    <circle cx="88" cy="36" r="8" fill="#FDE68A" opacity="0.92"/>
-    <circle cx="40" cy="34" r="2.2" fill="#E0F2FE" opacity="0.9"/>
-    <circle cx="56" cy="27" r="1.6" fill="#E0F2FE" opacity="0.75"/>
-    <path d="M12 92 L46 60 L68 80 L88 64 L118 92 L118 116 L12 116 Z" fill="url(#mtn)"/>
-    <path d="M46 60 L54 68 L48 70 L42 66 Z" fill="#94A3B8" opacity="0.45"/>
-    <path d="M88 64 L96 72 L90 74 L84 69 Z" fill="#94A3B8" opacity="0.38"/>
+
+  <g clip-path="url(#squircle)">
+    <rect x="13" y="13" width="102" height="102" fill="url(#tile)"/>
+    <rect x="13" y="13" width="102" height="102" fill="url(#auraTeal)"/>
+    <rect x="13" y="13" width="102" height="102" fill="url(#auraIris)"/>
+
+    <!-- Ethereal Liquid Silk Wave -->
+    <path d="M10 82 C34 66, 56 92, 82 72 C98 60, 110 64, 120 58 L120 118 L10 118 Z" fill="#ffffff" fill-opacity="0.06"/>
+    <path d="M10 82 C34 66, 56 92, 82 72 C98 60, 110 64, 120 58" fill="none" stroke="url(#prismA)" stroke-width="1.6" stroke-opacity="0.65"/>
+
+    <!-- Translucent Glass Dewdrop / Luminous Petal Prism -->
+    <path d="M64 28 C78 44, 88 58, 88 73 C88 86.8 77.3 97 64 97 C50.7 97 40 86.8 40 73 C40 58, 50 44, 64 28 Z" fill="url(#prismB)" opacity="0.55"/>
+    <path d="M64 28 C74 44, 80 58, 76 74 C72.5 87, 61 95, 51 93 C44 88, 40 81, 40 73 C40 58, 50 44, 64 28 Z" fill="url(#prismA)" opacity="0.82"/>
+    <path d="M64 28 C78 44, 88 58, 88 73 C88 86.8 77.3 97 64 97 C50.7 97 40 86.8 40 73 C40 58, 50 44, 64 28 Z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.72"/>
+
+    <!-- Inner Pearl Spark & Specular Crescent -->
+    <circle cx="57" cy="67" r="5.5" fill="#ffffff" opacity="0.92"/>
+    <circle cx="88" cy="36" r="3" fill="#fef3c7" opacity="0.9"/>
+    <path d="M88 30 L89.2 34.8 L94 36 L89.2 37.2 L88 42 L86.8 37.2 L82 36 L86.8 34.8 Z" fill="#fffbeb" opacity="0.95"/>
   </g>
-  <rect x="15" y="15" width="98" height="98" rx="21" fill="none" stroke="url(#ring)" stroke-width="3.5"/>
+
+  <!-- Fresnel Specular Rim Border -->
+  <rect x="13.8" y="13.8" width="100.4" height="100.4" rx="25.2" fill="none" stroke="url(#rim)" stroke-width="1.8"/>
 </svg>
