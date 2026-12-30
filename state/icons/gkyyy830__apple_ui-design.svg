@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C1E"/>
+      <stop offset="100%" stop-color="#2C2C2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="34" y1="30" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5CB8FF"/>
+      <stop offset="100%" stop-color="#0088FF"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="36" y1="38" x2="94" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% empty margin baked in: 14px inset on 128x128 -->
+  <rect x="14" y="14" width="100" height="100" rx="26" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <!-- Back concentric accent tile -->
+  <rect x="30" y="30" width="44" height="44" rx="14" fill="url(#accent)"/>
+  <!-- Front overlapping Liquid Glass capsule -->
+  <rect x="44" y="52" width="54" height="44" rx="16" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1.6"/>
+  <!-- Inner specular highlight line -->
+  <line x1="56" y1="60" x2="86" y2="60" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2" stroke-linecap="round"/>
+  <!-- Concentric indicator dot -->
+  <circle cx="52" cy="52" r="5" fill="#FFFFFF" fill-opacity="0.95"/>
+</svg>

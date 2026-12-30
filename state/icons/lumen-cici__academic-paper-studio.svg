@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin baked in -->
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="url(#bg)"/>
+  <!-- Paper sheet silhouette -->
+  <path d="M36 28 H76 L92 44 V100 H36 Z" fill="#F8FAFC"/>
+  <path d="M76 28 V44 H92 Z" fill="#CBD5E1"/>
+  <!-- Monochrome three-line table motif -->
+  <line x1="44" y1="44" x2="72" y2="44" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="44" y1="51" x2="84" y2="51" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="44" y1="58" x2="84" y2="58" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Sigma math glyph -->
+  <path d="M58 68 H44 L52 78 L44 88 H58" fill="none" stroke="#1E3A5F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Verification checkmark badge -->
+  <circle cx="84" cy="86" r="17" fill="url(#accent)" stroke="#0F172A" stroke-width="3"/>
+  <path d="M76.5 86.5 L81.8 91.5 L92 80.5" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

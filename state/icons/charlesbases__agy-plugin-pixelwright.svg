@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" shape-rendering="crispEdges">
+  <rect x="14" y="14" width="100" height="100" rx="20" fill="#1E293B" stroke="#38BDF8" stroke-width="4" shape-rendering="geometricPrecision"/>
+  <!-- 4x4 native pixel grid layers motif -->
+  <rect x="30" y="34" width="16" height="16" fill="#334155"/>
+  <rect x="46" y="34" width="16" height="16" fill="#38BDF8"/>
+  <rect x="62" y="34" width="16" height="16" fill="#38BDF8"/>
+  <rect x="78" y="34" width="16" height="16" fill="#334155"/>
+
+  <rect x="30" y="50" width="16" height="16" fill="#38BDF8"/>
+  <rect x="46" y="50" width="16" height="16" fill="#818CF8"/>
+  <rect x="62" y="50" width="16" height="16" fill="#F59E0B"/>
+  <rect x="78" y="50" width="16" height="16" fill="#38BDF8"/>
+
+  <rect x="30" y="66" width="16" height="16" fill="#38BDF8"/>
+  <rect x="46" y="66" width="16" height="16" fill="#F59E0B"/>
+  <rect x="62" y="66" width="16" height="16" fill="#818CF8"/>
+  <rect x="78" y="66" width="16" height="16" fill="#38BDF8"/>
+
+  <rect x="30" y="82" width="16" height="16" fill="#334155"/>
+  <rect x="46" y="82" width="16" height="16" fill="#38BDF8"/>
+  <rect x="62" y="82" width="16" height="16" fill="#38BDF8"/>
+  <rect x="78" y="82" width="16" height="16" fill="#E2E8F0"/>
+
+  <!-- Subtle crisp grid dividers -->
+  <path d="M46 34V98M62 34V98M78 34V98M30 50H94M30 66H94M30 82H94" stroke="#0F172A" stroke-width="2"/>
+  <rect x="30" y="34" width="64" height="64" stroke="#E2E8F0" stroke-width="2"/>
+</svg>

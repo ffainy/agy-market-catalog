@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <title>Antigravity Sidecar</title>
+  <!-- Two interlocking orbital agent nodes with ~10% outer margin -->
+  <path
+    d="M52 28C33.222 28 18 43.222 18 62C18 80.778 33.222 96 52 96C62.266 96 71.472 91.451 77.705 84.252"
+    stroke="#6366F1"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <path
+    d="M76 100C94.778 100 110 84.778 110 66C110 47.222 94.778 32 76 32C65.734 32 56.528 36.549 50.295 43.748"
+    stroke="#14B8A6"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <!-- Bridge connector -->
+  <circle cx="48" cy="64" r="9" fill="#6366F1" />
+  <circle cx="80" cy="64" r="9" fill="#14B8A6" />
+  <path
+    d="M57 64H71"
+    stroke="#64748B"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+</svg>

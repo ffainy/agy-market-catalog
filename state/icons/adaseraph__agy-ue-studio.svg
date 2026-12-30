@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AGY UE Studio">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagon outer emblem with ~10% transparent margin -->
+  <polygon points="128,24 218,76 218,180 128,232 38,180 38,76"
+           fill="url(#bgGrad)" stroke="url(#accentGrad)" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Inner subtle technical ring -->
+  <circle cx="128" cy="128" r="68" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- Stylized UE-inspired monogram + studio node mark -->
+  <path d="M88 94 V142 C88 164 104 176 128 176 C152 176 168 164 168 142 V94"
+        fill="none" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round"/>
+  <path d="M104 114 H152 M128 74 L144 92 L128 104 L112 92 Z"
+        fill="url(#accentGrad)" stroke="#F8FAFC" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="72" cy="84" r="6" fill="#38BDF8"/>
+  <circle cx="184" cy="84" r="6" fill="#A855F7"/>
+  <circle cx="128" cy="202" r="6" fill="#38BDF8"/>
+</svg>

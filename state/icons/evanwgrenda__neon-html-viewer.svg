@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#2a1408" />
+      <stop offset="100%" stop-color="#0b0502" />
+    </radialGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="url(#bg-glow)" stroke="#FF7A1A" stroke-width="3.5" />
+  <line x1="14" y1="38" x2="114" y2="38" stroke="#FF7A1A" stroke-opacity="0.45" stroke-width="2" />
+  <circle cx="29" cy="25" r="3.5" fill="#FF7A1A" />
+  <circle cx="42" cy="25" r="3.5" fill="#FF7A1A" fill-opacity="0.55" />
+  <circle cx="55" cy="25" r="3.5" fill="#FF7A1A" fill-opacity="0.3" />
+  <g filter="url(#neon)" fill="none" stroke="#FFF3D6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="47,56 32,74 47,92" />
+    <polyline points="81,56 96,74 81,92" />
+    <line x1="70" y1="53" x2="58" y2="95" stroke="#FF7A1A" />
+  </g>
+</svg>
