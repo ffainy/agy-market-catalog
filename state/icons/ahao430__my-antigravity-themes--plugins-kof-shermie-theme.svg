@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#331e42"/>
+      <stop offset="100%" stop-color="#130d18"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ed4ff"/>
+      <stop offset="55%" stop-color="#cbb8ff"/>
+      <stop offset="100%" stop-color="#f7eff4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#f57aa6" stroke-opacity="0.72" stroke-width="2.5"/>
+
+  <!-- Subtle violet electric aura -->
+  <circle cx="64" cy="64" r="35" fill="#cbb8ff" opacity="0.14"/>
+
+  <!-- Stylized rose-crimson crest / heart -->
+  <path d="M64 95 C44 82 32 68 32 52 C32 41 40 34 50 34 C57 34 62 38 64 43 C66 38 71 34 78 34 C88 34 96 41 96 52 C96 68 84 82 64 95 Z" fill="#4f1c3a" stroke="#f57aa6" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Orochi electric lightning bolt slicing across crest -->
+  <polygon points="71,24 46,65 62,65 55,104 86,58 68,58" fill="url(#boltGrad)" stroke="#211629" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Electric sparks -->
+  <path d="M35 37 L36.4 40.4 L39.8 41.8 L36.4 43.2 L35 46.6 L33.6 43.2 L30.2 41.8 L33.6 40.4 Z" fill="#7ed4ff"/>
+  <circle cx="94" cy="86" r="2.2" fill="#f57aa6" opacity="0.9"/>
+  <circle cx="93" cy="34" r="1.9" fill="#cbb8ff" opacity="0.88"/>
+</svg>

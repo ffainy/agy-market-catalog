@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#332316"/>
+      <stop offset="100%" stop-color="#14100d"/>
+    </linearGradient>
+    <radialGradient id="ballGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffe885"/>
+      <stop offset="45%" stop-color="#ff9b3d"/>
+      <stop offset="100%" stop-color="#c94b14"/>
+    </radialGradient>
+    <polygon id="redStar" points="0,-6.5 1.8,-2.1 6.5,-2.1 2.7,0.8 4.1,5.4 0,2.6 -4.1,5.4 -2.7,0.8 -6.5,-2.1 -1.8,-2.1" fill="#b81d18"/>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#ff9b3d" stroke-opacity="0.72" stroke-width="2.5"/>
+
+  <!-- Subtle glowing ki aura behind sphere -->
+  <circle cx="64" cy="64" r="37" fill="#ffd95c" opacity="0.16"/>
+
+  <!-- Four-Star Dragon Ball -->
+  <circle cx="64" cy="64" r="30" fill="url(#ballGrad)" stroke="#ffd95c" stroke-opacity="0.65" stroke-width="1.8"/>
+  <!-- Gloss highlight -->
+  <ellipse cx="52" cy="48" rx="9" ry="5.5" transform="rotate(-32 52 48)" fill="#fff5cc" opacity="0.58"/>
+
+  <!-- Four crisp crimson stars -->
+  <use href="#redStar" transform="translate(55, 55) scale(1.02)"/>
+  <use href="#redStar" transform="translate(73, 55) scale(1.02)"/>
+  <use href="#redStar" transform="translate(55, 73) scale(1.02)"/>
+  <use href="#redStar" transform="translate(73, 73) scale(1.02)"/>
+
+  <!-- Golden & Kamehameha blue ki sparks -->
+  <path d="M96 34 L97.6 38.2 L101.8 39.8 L97.6 41.4 L96 45.6 L94.4 41.4 L90.2 39.8 L94.4 38.2 Z" fill="#ffd95c"/>
+  <circle cx="32" cy="36" r="2.2" fill="#6cd8ff" opacity="0.9"/>
+  <circle cx="94" cy="92" r="1.9" fill="#6cd8ff" opacity="0.85"/>
+</svg>

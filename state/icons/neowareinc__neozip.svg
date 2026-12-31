@@ -1,0 +1,32 @@
+<svg width="254" height="254" viewBox="0 0 254 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer inset: transparent safe zone so Dock tile size matches first-party icons. -->
+  <g transform="translate(127 127) scale(0.86) translate(-127 -127)">
+  <!-- Rounded white plate (squircle); PNG corners stay transparent so the Dock shows a curved silhouette. -->
+  <rect width="254" height="254" rx="56" ry="56" fill="#FFFFFF"/>
+  <!-- ~10% inset: scale about logo center (127, 100), align to canvas center (127, 127) -->
+  <g transform="translate(127 127) scale(0.8) translate(-127 -100)">
+    <mask id="mask0_307_19" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="200">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M33.4761 12.2309L35.6631 0.00110626H158.835L179.748 57.5171L168.222 63.4619L149.595 12.2309H45.4482L14.159 187.253H44.7062L72.9799 29.1017H127.639L163.005 126.856L151.479 132.801L118.222 41.3315H82.765L54.4913 199.484H42.5203H11.9721H0L33.4761 12.2309Z" fill="white"/>
+    </mask>
+    <g mask="url(#mask0_307_19)">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M33.4761 12.2309L35.6631 0.00110626H158.835L179.748 57.5171L168.222 63.4619L149.595 12.2309H45.4482L14.159 187.253H44.7062L72.9799 29.1017H127.639L163.005 126.856L151.479 132.801L118.222 41.3315H82.765L54.4913 199.484H42.5203H11.9721H0L33.4761 12.2309Z" fill="url(#paint0_linear_307_19)"/>
+    </g>
+    <mask id="mask1_307_19" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="74" y="0" width="180" height="200">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M220.367 187.253L218.18 199.484H95.0085L74.096 141.968L85.6214 136.023L104.248 187.253H208.395L239.685 12.2309H209.137L180.864 170.383H126.205L90.839 72.6276L102.364 66.6829L135.622 158.152H171.079L199.352 0.00110497V0H211.323V0.00110497H253.842L220.367 187.253Z" fill="white"/>
+    </mask>
+    <g mask="url(#mask1_307_19)">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M220.367 187.253L218.18 199.484H95.0085L74.096 141.968L85.6214 136.023L104.248 187.253H208.395L239.685 12.2309H209.137L180.864 170.383H126.205L90.839 72.6276L102.364 66.6829L135.622 158.152H171.079L199.352 0.00110497V0H211.323V0.00110497H253.842L220.367 187.253Z" fill="url(#paint1_linear_307_19)"/>
+    </g>
+  </g>
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear_307_19" x1="184.889" y1="199.484" x2="184.889" y2="0.00110626" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00572C"/>
+      <stop offset="1" stop-color="#00A457"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_307_19" x1="68.9553" y1="0" x2="68.9553" y2="199.484" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6C6D69"/>
+      <stop offset="1" stop-color="#8F8D87"/>
+    </linearGradient>
+  </defs>
+</svg>

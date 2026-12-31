@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Full-Stack Performance, Cache Security &amp; Memory Safety Kit Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C2E"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% transparent safe margin around rounded emblem -->
+  <rect x="13" y="13" width="102" height="102" rx="22" fill="url(#bgGrad)" stroke="url(#accentGrad)" stroke-width="3.5"/>
+  <!-- Outer Memory-Safety Shield -->
+  <path d="M64 26 L92 38 V62 C92 79 79.5 93 64 100 C48.5 93 36 79 36 62 V38 Z" fill="none" stroke="url(#accentGrad)" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Performance Bolt + Cache Nodes -->
+  <path d="M67 42 L51 66 H63 L60 86 L77 61 H65 Z" fill="#10B981"/>
+  <circle cx="44" cy="46" r="3" fill="#06B6D4"/>
+  <circle cx="84" cy="46" r="3" fill="#3B82F6"/>
+  <circle cx="64" cy="94" r="3" fill="#10B981"/>
+</svg>

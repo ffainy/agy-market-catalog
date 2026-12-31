@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31T20:15:12.959Z",
+  "aggregators": [
+    {
+      "id": "evanwgrenda__neon-christmas",
+      "repo": "evanwgrenda/neon-christmas",
+      "kind": "awesome-list",
+      "files": [
+        "README.md"
+      ],
+      "validLinkCount": 13
+    }
+  ]
+}

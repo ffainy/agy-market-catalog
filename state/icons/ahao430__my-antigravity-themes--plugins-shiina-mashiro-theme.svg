@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2536"/>
+      <stop offset="100%" stop-color="#19161f"/>
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f28593"/>
+      <stop offset="50%" stop-color="#f0cd80"/>
+      <stop offset="100%" stop-color="#fae1a8"/>
+    </linearGradient>
+    <linearGradient id="blueStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ec8f5"/>
+      <stop offset="100%" stop-color="#8cd4e6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#f0cd80" stroke-opacity="0.65" stroke-width="2.5"/>
+
+  <!-- Luminous painterly arc strokes -->
+  <path d="M29 82 C36 46 66 31 94 37 C72 41 48 55 37 87 Z" fill="url(#goldStroke)" opacity="0.88"/>
+  <path d="M38 92 C52 72 76 62 96 68 C78 73 59 81 45 96 Z" fill="url(#blueStroke)" opacity="0.6"/>
+
+  <!-- Minimalist wooden artist palette -->
+  <path d="M62 88 C45 88 36 78 36 66 C36 53 48 44 64 44 C82 44 92 53 92 64 C92 71 86 74 81 74 C76 74 75 78 76 82 C77 86 72 88 62 88 Z" fill="#221d28" stroke="#f0cd80" stroke-width="2" opacity="0.95"/>
+  <!-- Palette thumb hole -->
+  <circle cx="80" cy="65" r="4.2" fill="#19161f" stroke="#f0cd80" stroke-opacity="0.6" stroke-width="1.2"/>
+  <!-- Paint dots -->
+  <circle cx="51" cy="62" r="4.2" fill="#f0cd80"/>
+  <circle cx="59" cy="53" r="3.8" fill="#f28593"/>
+  <circle cx="71" cy="53" r="3.6" fill="#9ec8f5"/>
+  <circle cx="50" cy="74" r="3.4" fill="#a4e3b8"/>
+
+  <!-- Tilted golden paintbrush -->
+  <g transform="translate(68, 60) rotate(-38)">
+    <rect x="-2.2" y="-32" width="4.4" height="36" rx="2" fill="#f0cd80"/>
+    <rect x="-2.6" y="4" width="5.2" height="8" rx="1" fill="#bfb7c9"/>
+    <path d="M-2.6 12 C-3.2 18 -1.8 23 0 26 C1.8 23 3.2 18 2.6 12 Z" fill="#f28593"/>
+  </g>
+
+  <!-- Golden dust sparkles -->
+  <path d="M92 42 L93.4 45.6 L97 47 L93.4 48.4 L92 52 L90.6 48.4 L87 47 L90.6 45.6 Z" fill="#fae1a8"/>
+  <circle cx="38" cy="40" r="2" fill="#f0cd80" opacity="0.9"/>
+  <circle cx="88" cy="86" r="1.8" fill="#9ec8f5" opacity="0.85"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#362520"/>
+      <stop offset="100%" stop-color="#191210"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae0a2"/>
+      <stop offset="100%" stop-color="#d49942"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#eab866" stroke-opacity="0.68" stroke-width="2.5"/>
+
+  <!-- Luminous sweeping baton arc -->
+  <path d="M26 70 C40 36 74 28 100 44" fill="none" stroke="url(#brassGrad)" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- Stylized curved ivory/ebony piano keyboard -->
+  <g transform="translate(27, 74)">
+    <rect x="0" y="0" width="74" height="22" rx="4" fill="#f7f1e6" stroke="#eab866" stroke-width="1.4"/>
+    <line x1="10.6" y1="0" x2="10.6" y2="22" stroke="#251a17" stroke-width="1.1"/>
+    <line x1="21.2" y1="0" x2="21.2" y2="22" stroke="#251a17" stroke-width="1.1"/>
+    <line x1="31.8" y1="0" x2="31.8" y2="22" stroke="#251a17" stroke-width="1.1"/>
+    <line x1="42.4" y1="0" x2="42.4" y2="22" stroke="#251a17" stroke-width="1.1"/>
+    <line x1="53.0" y1="0" x2="53.0" y2="22" stroke="#251a17" stroke-width="1.1"/>
+    <line x1="63.6" y1="0" x2="63.6" y2="22" stroke="#251a17" stroke-width="1.1"/>
+    <rect x="7.1" y="0" width="6.8" height="13" rx="1.2" fill="#251a17"/>
+    <rect x="17.7" y="0" width="6.8" height="13" rx="1.2" fill="#251a17"/>
+    <rect x="38.9" y="0" width="6.8" height="13" rx="1.2" fill="#251a17"/>
+    <rect x="49.5" y="0" width="6.8" height="13" rx="1.2" fill="#251a17"/>
+    <rect x="60.1" y="0" width="6.8" height="13" rx="1.2" fill="#251a17"/>
+  </g>
+
+  <!-- Tilted golden conductor's baton -->
+  <g transform="translate(64, 53) rotate(-32)">
+    <rect x="-20" y="-2.2" width="12" height="4.4" rx="2.2" fill="#5a3428" stroke="#eab866" stroke-width="0.9"/>
+    <path d="M-8 -1.8 L30 -0.5 L30 0.5 L-8 1.8 Z" fill="url(#brassGrad)"/>
+  </g>
+
+  <!-- Crimson-velvet musical note -->
+  <g transform="translate(88, 56) scale(1.15)" fill="#f5828a">
+    <circle cx="-2.4" cy="4.2" r="3"/>
+    <rect x="-0.4" y="-7.5" width="1.9" height="11.8" rx="0.9"/>
+    <path d="M1.5 -7.5 C5.4 -6.2 7 -3.8 6.2 -1 C5.3 -3 3.6 -3.8 1.5 -4.2 Z"/>
+  </g>
+
+  <!-- Warm chandelier sparkles -->
+  <path d="M39 39 L40.5 43 L44.5 44.5 L40.5 46 L39 50 L37.5 46 L33.5 44.5 L37.5 43 Z" fill="#fae0a2"/>
+  <circle cx="66" cy="31" r="1.9" fill="#f7f1e6" opacity="0.9"/>
+</svg>

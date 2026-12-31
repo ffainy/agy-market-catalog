@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="headAura" cx="50%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#D8B4FE" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#93C5FD" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crown" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#8B80F5"/>
+      <stop offset="52%" stop-color="#A49EFE"/>
+      <stop offset="100%" stop-color="#B99BF9"/>
+    </linearGradient>
+    <linearGradient id="fringeSilk" x1="0" y1="0" x2="0.05" y2="1">
+      <stop offset="0%" stop-color="#948DFC"/>
+      <stop offset="50%" stop-color="#A89BFF"/>
+      <stop offset="76%" stop-color="#C89CFA"/>
+      <stop offset="100%" stop-color="#F2AEFA"/>
+    </linearGradient>
+    <linearGradient id="locks" x1="0" y1="0" x2="0.08" y2="1">
+      <stop offset="0%" stop-color="#8377E8"/>
+      <stop offset="52%" stop-color="#A699FA"/>
+      <stop offset="100%" stop-color="#FFB6F3"/>
+    </linearGradient>
+    <radialGradient id="bunShade" cx="42%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#CFC4FF"/>
+      <stop offset="60%" stop-color="#978AFB"/>
+      <stop offset="100%" stop-color="#6E5FD6"/>
+    </radialGradient>
+    <linearGradient id="earPink" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#FFD8E7"/>
+      <stop offset="55%" stop-color="#FFB1CE"/>
+      <stop offset="100%" stop-color="#F085B2"/>
+    </linearGradient>
+    <linearGradient id="faceLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="8%" stop-color="#FDE3E2"/>
+      <stop offset="48%" stop-color="#FFF9F6"/>
+      <stop offset="100%" stop-color="#FFECE8"/>
+    </linearGradient>
+    <linearGradient id="roseEye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B144F"/>
+      <stop offset="26%" stop-color="#CA2F84"/>
+      <stop offset="58%" stop-color="#FC68BA"/>
+      <stop offset="85%" stop-color="#FFBBE5"/>
+      <stop offset="100%" stop-color="#FFE8F7"/>
+    </linearGradient>
+    <linearGradient id="honeyEye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7B350C"/>
+      <stop offset="26%" stop-color="#D67A14"/>
+      <stop offset="58%" stop-color="#FCB832"/>
+      <stop offset="85%" stop-color="#FFE584"/>
+      <stop offset="100%" stop-color="#FFF8CE"/>
+    </linearGradient>
+    <radialGradient id="flush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF7890" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FF97A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="binding" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FFF1B6"/>
+      <stop offset="54%" stop-color="#FFC48F"/>
+      <stop offset="100%" stop-color="#EB9F93"/>
+    </linearGradient>
+    <linearGradient id="heartPink" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFC2DC"/>
+      <stop offset="52%" stop-color="#FF6CA6"/>
+      <stop offset="100%" stop-color="#E04384"/>
+    </linearGradient>
+    <linearGradient id="goldSpark" x1="0.25" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#FFF9D6"/>
+      <stop offset="50%" stop-color="#FCD872"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="prismTopL" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FFF5B1"/>
+      <stop offset="100%" stop-color="#FFFDF6"/>
+    </linearGradient>
+    <linearGradient id="prismTopR" x1="0" y1="0" x2="0.9" y2="0.22">
+      <stop offset="0%" stop-color="#E594F3"/>
+      <stop offset="100%" stop-color="#FAE3FF"/>
+    </linearGradient>
+    <linearGradient id="prismBotL" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#9393EF"/>
+      <stop offset="100%" stop-color="#A2EDFF"/>
+    </linearGradient>
+    <linearGradient id="prismBotR" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#A56BEC"/>
+      <stop offset="100%" stop-color="#F199E7"/>
+    </linearGradient>
+
+    <clipPath id="eyeCut">
+      <path d="M-16.5 -4 Q-3 -22 14 -6 C20 10 11 15.5 0 15.5 Q-14.5 15.5 -16.5 -4Z"/>
+    </clipPath>
+
+    <!-- Reusable Gemini 4-facet prism star hairpin -->
+    <g id="prism">
+      <path d="M0 0 L0 -19 L-6 -6 L-19 0Z" fill="url(#prismTopL)"/>
+      <path d="M0 0 L0 -18.8 L6 -6 L19 0Z" fill="url(#prismTopR)"/>
+      <path d="M0 0 L-19 0 L-6 6 L0 19Z" fill="url(#prismBotL)"/>
+      <path d="M0 0 L19 0 L6 6 L0 19Z" fill="url(#prismBotR)"/>
+      <path d="M0 0 L-6 -6 L-17 0Z M0 0 L6 -6 L17 0Z" fill="#FFFFFF" opacity="0.96"/>
+      <path d="M0 0 L-6 6 L0 17Z" fill="#AAF4FC" opacity="0.86"/>
+      <path d="M0 0 L6 6 L0 17Z" fill="#BD84F3" opacity="0.64"/>
+      <path d="M-1.2 -4.8 L0 -0.8 L4.8 0.5 L0.8 1 L-0.7 4.8 L-1 1 L-4.6 0 L-1.4 -0.8Z" fill="#FFFFFF" opacity="0.98"/>
+    </g>
+    <g id="geminiStar">
+      <path d="M-1.3 -21 Q0 -24.5 1.4 -21 L8 -8 L21.3 -1.3 Q24.4 0 21.3 1.4 L8 8 L1.3 21.4 Q0 24.6 -1.35 21.4 L-8 8 L-21.3 1.3 Q-24.5 0 -21.3 -1.35 L-8 -8Z" fill="url(#binding)" stroke="#372048" stroke-width="2.4"/>
+      <use href="#prism"/>
+      <circle cx="-6" cy="-6" r="1.4" fill="#FFFFFF" opacity="0.92"/>
+      <circle cx="6.2" cy="5.8" r="1.1" fill="#FFF7D6" opacity="0.86"/>
+    </g>
+
+    <!-- Cute glossy pink heart bun ornament -->
+    <g id="heartClip">
+      <path d="M0 10 C-11 2 -14 -7 -7 -11 C-3 -13 0 -9 0 -6 C0 -9 3 -13 7 -11 C14 -7 11 2 0 10Z" fill="url(#heartPink)" stroke="#38214E" stroke-width="2.6"/>
+      <ellipse cx="-4.2" cy="-5.8" rx="2.6" ry="1.7" transform="rotate(-24 -4.2 -5.8)" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="3.8" cy="-5.6" r="1.2" fill="#FFE4F0" opacity="0.78"/>
+    </g>
+
+    <!-- Sparkle star -->
+    <g id="spark">
+      <path d="M0 -11 Q1.6 -2.2 10 0 Q1.6 1.8 0 11 Q-1.6 1.8 -10 0 Q-1.6 -2.2 0 -11Z" fill="url(#goldSpark)" stroke="#F59E0B" stroke-width="1.4"/>
+    </g>
+
+    <!-- Cat Ear -->
+    <g id="ear">
+      <path d="M86 109 C70 90 66 57 74 44 Q76 39 83 41 C100 45 135 61 145 75 L113 120Z" fill="url(#crown)" stroke="#352048" stroke-width="3.6"/>
+      <path d="M77 44 Q99 48 135 69 Q109 57 82 47Z" fill="#D5CEFF" opacity="0.65"/>
+      <path d="M83 46 C74 46 67 73 84 100 Q89 109 100 114 L115 88 C103 72 94 57 83 46Z" fill="url(#earPink)"/>
+      <path d="M82 46 Q103 68 117 88" stroke="#65458F" stroke-width="1.8"/>
+      <path d="M82 47 C70 72 87 96 97 105 L90 110 Q71 88 74 61 Q75 51 82 47Z" fill="#EE7EAA" opacity="0.52"/>
+      <path d="M94 107 Q91 103 93 99 L86 98 Q85 94 88 90 L83 85 Q85 81 91 80 L90 73 Q94 72 101 75 L114 88 L104 108Z" fill="#FFFBF9" stroke="#DD8FB1" stroke-width="1.4"/>
+      <use href="#spark" transform="translate(88 66) scale(0.68)"/>
+    </g>
+
+    <!-- Hair Bun + Heart Clip -->
+    <g id="bun">
+      <path d="M82 98 C68 92 52 102 52 120 C51 141 72 152 92 142 C106 134 104 112 93 103 Q88 98 82 98Z" fill="url(#bunShade)" stroke="#38214E" stroke-width="3.6"/>
+      <path d="M55 129 C64 144 91 135 95 116 Q103 139 80 144 Q61 148 55 129Z" fill="#685BC3"/>
+      <path d="M96 116 C90 101 69 100 60 114 C49 132 77 145 88 130 C98 117 80 107 73 117 Q69 124 79 126" fill="#A39AF8" stroke="#59469E" stroke-width="1.8"/>
+      <path d="M57 115 C60 102 74 99 84 104 Q74 103 65 112 Q61 117 57 115Z" fill="#ECE6FF" opacity="0.88"/>
+      <ellipse cx="67" cy="116" rx="4.2" ry="3.2" transform="rotate(-24 67 116)" fill="#F3EEFF" opacity="0.85"/>
+      <path d="M86 101 C96 109 98 127 91 141" stroke="#38214E" stroke-width="4.4"/>
+      <path d="M86 101 C96 109 98 127 91 141" stroke="url(#binding)" stroke-width="2.2"/>
+      <use href="#heartClip" transform="translate(69 131) rotate(-18) scale(0.95)"/>
+    </g>
+
+    <!-- Cheek-framing soft temple lock (clean head silhouette, no torso hair) -->
+    <g id="temple">
+      <path fill="url(#locks)" stroke="#36244F" stroke-width="3.1" d="M126 81 C101 92 82 123 87 148 Q89 164 102 168 C105 177 119 181 115 194 Q132 185 121 168 C106 147 112 113 139 95Z"/>
+      <path fill="#6D5DCE" opacity="0.44" d="M105 138 C98 164 115 176 117 191 C127 184 125 177 114 162Z"/>
+      <path fill="#F7B7F6" opacity="0.84" d="M106 172 C107 177 118 180 117 191 Q128 182 120 171 Q114 168 106 172Z"/>
+    </g>
+
+    <!-- Cheek blush -->
+    <g id="cheek">
+      <ellipse cx="122" cy="168" rx="20" ry="11" fill="url(#flush)"/>
+      <path d="M117.5 166.2 l-3.2 4.6 M123 166.2 l-3.2 4.6 M128.5 166.2 l-3.2 4.6" stroke="#FA7B8B" stroke-width="1.4" opacity="0.84"/>
+      <ellipse cx="114" cy="166.5" rx="2.8" ry="1.5" transform="rotate(-14 114 166.5)" fill="#FFFFFF" opacity="0.78"/>
+    </g>
+
+    <!-- Starlight jewel eye catchlights -->
+    <g id="eyeShine">
+      <ellipse cx="-4.3" cy="-5.3" rx="4.5" ry="3.9" transform="rotate(-14 -4.3 -5.3)" fill="#FFFFFF"/>
+      <circle cx="5.9" cy="3.1" r="2.4" fill="#FFFFFF" opacity="0.96"/>
+      <circle cx="3.2" cy="-6.8" r="1.35" fill="#FFFFFF" opacity="0.9"/>
+      <path d="M-5.4 2.4 Q-4.4 5 -2.4 5.2 Q-4.4 5.8 -5.4 8 Q-6.4 5.8 -8.4 5.2 Q-6.4 5 -5.4 2.4Z" fill="#FFFBF0"/>
+    </g>
+
+    <!-- Rose-pink Left Iris -->
+    <g id="roseIris">
+      <ellipse cx="0.5" cy="1" rx="11.6" ry="13.6" fill="url(#roseEye)" stroke="#8F2863" stroke-width="1.5"/>
+      <path d="M-10.8 -2.5 Q0.5 -14.8 11.5 -2.5 Q11.5 -12.8 0.5 -13.5 Q-10.8 -12.8 -10.8 -2.5Z" fill="#5A1044" opacity="0.56"/>
+      <ellipse cx="0.5" cy="0.2" rx="4.9" ry="6.2" fill="#6D164E" opacity="0.84"/>
+      <ellipse cx="0.5" cy="0.5" rx="2.6" ry="3.3" fill="#4B0B36" opacity="0.74"/>
+      <ellipse cx="0.5" cy="8.6" rx="7.8" ry="4.6" fill="#FFBCE5" opacity="0.94"/>
+      <path d="M-7.8 6.2 Q0.5 14.2 8.4 7.2" stroke="#FFF0FA" stroke-width="1.7"/>
+      <use href="#eyeShine"/>
+    </g>
+
+    <!-- Honey-gold Right Iris -->
+    <g id="honeyIris">
+      <ellipse cx="0.5" cy="1" rx="11.6" ry="13.6" fill="url(#honeyEye)" stroke="#9A4E18" stroke-width="1.5"/>
+      <path d="M-10.8 -2.5 Q0.5 -14.8 11.5 -2.5 Q11.5 -12.8 0.5 -13.5 Q-10.8 -12.8 -10.8 -2.5Z" fill="#6B2B08" opacity="0.52"/>
+      <ellipse cx="0.5" cy="0.2" rx="4.9" ry="6.2" fill="#823912" opacity="0.80"/>
+      <ellipse cx="0.5" cy="0.5" rx="2.6" ry="3.3" fill="#5A2306" opacity="0.70"/>
+      <ellipse cx="0.5" cy="8.6" rx="7.8" ry="4.6" fill="#FFE68E" opacity="0.95"/>
+      <path d="M-7.8 6.2 Q0.5 14.2 8.4 7.2" stroke="#FFFBE0" stroke-width="1.7"/>
+      <use href="#eyeShine"/>
+    </g>
+
+    <!-- Clean White Sticker Contour Silhouettes (drawn behind head for crisp pop on both dark & white UI) -->
+    <g id="headRim">
+      <path d="M82 98 C68 92 52 102 52 120 C51 141 72 152 92 142 C106 134 104 112 93 103 Q88 98 82 98Z"/>
+      <g transform="translate(320 2) scale(-1 1)">
+        <path d="M82 98 C68 92 52 102 52 120 C51 141 72 152 92 142 C106 134 104 112 93 103 Q88 98 82 98Z"/>
+      </g>
+      <path d="M86 109 C70 90 66 57 74 44 Q76 39 83 41 C100 45 135 61 145 75 L113 120Z"/>
+      <g transform="translate(320 1) scale(-1 1)">
+        <path d="M86 109 C70 90 66 57 74 44 Q76 39 83 41 C100 45 135 61 145 75 L113 120Z"/>
+      </g>
+      <path d="M98 134 C99 78 221 78 222 134 C227 169 198 190.5 160 190.5 C122 190.5 93 169 98 134Z"/>
+      <path d="M126 81 C101 92 82 123 87 148 Q89 164 102 168 C105 177 119 181 115 194 Q132 185 121 168 C106 147 112 113 139 95Z"/>
+      <g transform="translate(320 2) scale(-1 1)">
+        <path d="M126 81 C101 92 82 123 87 148 Q89 164 102 168 C105 177 119 181 115 194 Q132 185 121 168 C106 147 112 113 139 95Z"/>
+      </g>
+      <path d="M97 146 Q97 157 105 164 C68 157 87 72 143 62 Q151 60 157 62 Q169 55 185 61 C237 72 252 159 215 166 Q223 158 223 146 C209 138 193 123 181 101 C182 123 175 139 164 147 Q159 144 156 138 Q153 143 149 144 C141 135 136 120 139 101 C127 123 111 138 97 146Z"/>
+      <g transform="translate(6.4 8) scale(0.96)">
+        <path d="M155 63 C125 54 132 25 159 17 C178 11 196 21 196 36 C190 20 169 23 159 34 Q148 46 155 63Z"/>
+      </g>
+      <g transform="translate(221 110) rotate(-7) scale(1.12 1.23)">
+        <path d="M-1.3 -21 Q0 -24.5 1.4 -21 L8 -8 L21.3 -1.3 Q24.4 0 21.3 1.4 L8 8 L1.3 21.4 Q0 24.6 -1.35 21.4 L-8 8 L-21.3 1.3 Q-24.5 0 -21.3 -1.35 L-8 -8Z"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Soft celestial aura -->
+  <circle cx="128" cy="132" r="110" fill="url(#headAura)"/>
+
+  <!-- Centered pure Gemini catgirl head (zero body/torso/arms) -->
+  <g transform="translate(128 134) scale(1.01) translate(-160 -110)">
+    <!-- Crisp white chibi sticker outline -->
+    <use href="#headRim" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15"/>
+
+    <!-- Subtle rounded back-hair cap hugging the jawline -->
+    <path d="M96 126 C92 158 112 189 160 192 C208 189 228 158 224 126 C214 96 106 96 96 126Z" fill="#6D5ECF" stroke="#36244F" stroke-width="3.2"/>
+
+    <!-- Twin buns with glossy pink heart hairclips -->
+    <use href="#bun"/>
+    <use href="#bun" transform="translate(320 2) scale(-1 1)"/>
+
+    <!-- Fluffy cat ears with pink inner ears & ear sparkles -->
+    <use href="#ear"/>
+    <use href="#ear" transform="translate(320 1) scale(-1 1)"/>
+
+    <!-- Face -->
+    <path d="M98 134 C99 78 221 78 222 134 C227 169 198 190.5 160 190.5 C122 190.5 93 169 98 134Z" fill="url(#faceLight)" stroke="#36244F" stroke-width="3.5"/>
+    <path d="M103 152 Q113 183 160 187.8 Q207 183 217 152 Q207 187.8 160 188.8 Q113 187.8 103 152Z" fill="#FFE0DA" opacity="0.86"/>
+    <ellipse cx="160" cy="184.5" rx="9" ry="2.2" fill="#FFFFFF" opacity="0.54"/>
+    <circle cx="160" cy="161.2" r="1.35" fill="#E39798" opacity="0.8"/>
+
+    <!-- Soft kawaii cheeks -->
+    <use href="#cheek"/>
+    <use href="#cheek" transform="translate(320 0) scale(-1 1)"/>
+
+    <!-- Left Eye: Sparkling Rose-Pink Jewel Eye -->
+    <g transform="translate(131 151)">
+      <path d="M-16.5 -4 Q-3 -22 14 -6 C20 10 11 15.5 0 15.5 Q-14.5 15.5 -16.5 -4Z" fill="#FFFFFF"/>
+      <g clip-path="url(#eyeCut)">
+        <path d="M-18 -14 H18 V-5 Q0 -11 -18 -5Z" fill="#D4C7EC" opacity="0.48"/>
+        <use href="#roseIris"/>
+      </g>
+      <path d="M-14 5 C-15 -6 -6 -12 2 -12 C9 -12 14 -7 16 -4 C11 -18 -4 -20 -14 -12 L-21 -13 L-17.5 -6.5 L-20.8 -5.2 C-19.5 -0.8 -16.5 2.5 -14 5Z" fill="#36244F" stroke="#36244F" stroke-width="1.2"/>
+      <path d="M-11 -10.5 Q0 -14 10 -9.5" stroke="#8558A8" stroke-width="1.2" opacity="0.55"/>
+      <path d="M-11.5 -16.5 Q0 -21.8 9.5 -16.2" stroke="#854E70" stroke-width="1.3" opacity="0.78"/>
+    </g>
+
+    <!-- Right Eye: Sparkling Honey-Gold Jewel Eye -->
+    <g transform="translate(189 151) scale(-1 1)">
+      <path d="M-16.5 -4 Q-3 -22 14 -6 C20 10 11 15.5 0 15.5 Q-14.5 15.5 -16.5 -4Z" fill="#FFFFFF"/>
+      <g clip-path="url(#eyeCut)">
+        <path d="M-18 -14 H18 V-5 Q0 -11 -18 -5Z" fill="#D4C7EC" opacity="0.48"/>
+        <use href="#honeyIris"/>
+      </g>
+      <path d="M-14 5 C-15 -6 -6 -12 2 -12 C9 -12 14 -7 16 -4 C11 -18 -4 -20 -14 -12 L-21 -13 L-17.5 -6.5 L-20.8 -5.2 C-19.5 -0.8 -16.5 2.5 -14 5Z" fill="#36244F" stroke="#36244F" stroke-width="1.2"/>
+      <path d="M-11 -10.5 Q0 -14 10 -9.5" stroke="#8558A8" stroke-width="1.2" opacity="0.55"/>
+      <path d="M-11.5 -16.5 Q0 -21.8 9.5 -16.2" stroke="#854E70" stroke-width="1.3" opacity="0.78"/>
+    </g>
+
+    <!-- Happy cheerful kitty smile with adorable little cat fang -->
+    <g transform="translate(160 173)">
+      <path d="M-10.5 -4.5 Q-2 -2 10.5 -4.5 Q11.5 10.5 0 10.5 Q-11 10.5 -10.5 -4.5Z" fill="#BE4761" stroke="#87374B" stroke-width="2"/>
+      <path d="M-8.5 4.2 Q-2.5 -3.5 8.5 2.5 Q7 10.2 -0.5 10.2 Q-7.2 10.2 -8.5 4.2Z" fill="#FFA4AC"/>
+      <ellipse cx="-2" cy="6.2" rx="3.8" ry="1.6" fill="#FFD1D6" opacity="0.7"/>
+      <path d="M4.2 -3.6 L6.8 -0.3 L8.6 -4.0Z" fill="#FFFFFF" stroke="#87374B" stroke-width="1.1"/>
+    </g>
+
+    <!-- Soft side temples -->
+    <use href="#temple"/>
+    <use href="#temple" transform="translate(320 2) scale(-1 1)"/>
+
+    <!-- Layered silky lavender-pink bangs with angel-ring gloss -->
+    <g>
+      <path d="M100 148 C114 139 128 124 139 107 C137 123 142 137 148 147 Q154 145 156 141 Q160 147 165 150 C175 142 181 126 181 107 C192 124 206 139 220 148 L220 98 H100Z" fill="#EE99A6" opacity="0.24"/>
+      <path d="M97 146 Q97 157 105 164 C68 157 87 72 143 62 Q151 60 157 62 Q169 55 185 61 C237 72 252 159 215 166 Q223 158 223 146 C209 138 193 123 181 101 C182 123 175 139 164 147 Q159 144 156 138 Q153 143 149 144 C141 135 136 120 139 101 C127 123 111 138 97 146Z" fill="url(#fringeSilk)" stroke="#36244F" stroke-width="2.9"/>
+      <path d="M87 137 C88 104 114 71 141 64 Q122 73 115 88 Q96 105 87 137Z" fill="#C6BDFF" opacity="0.62"/>
+      <path d="M205 77 Q225 95 232 123 C226 108 208 96 205 77Z" fill="#CCC4FF" opacity="0.64"/>
+      <path d="M97 145 Q99 115 122 87 Q142 60 151 72 C125 74 104 110 97 145Z M223 145 Q205 83 161 73 C170 53 215 98 223 145Z" fill="#6655C4"/>
+      <path d="M140 120 C143 132 146 139 149 142 Q153 140 156 136 Q159 142 164 145 C172 138 177 127 178 117 C173 128 166 135 159 133 C151 135 144 129 140 120Z" fill="#F5B8F6" opacity="0.7"/>
+      <path d="M101 142 C112 135 122 125 129 114 C124 129 113 139 101 142Z M219 142 C208 135 198 125 191 114 C196 129 207 139 219 142Z" fill="#F5B8F6" opacity="0.54"/>
+      <path d="M100 96 Q103 89 109 84 L114 89 Q111 98 105 101 Q102 100 100 96Z M121 101 L125 94 Q129 97 133 98 L129 106 Q122 106 121 101Z M148 100 Q156 103 164 101 C166 116 145 114 148 100Z M183 98 Q188 97 193 94 L197 102 Q194 105 186 106Z M205 85 L209 82 L218 93 Q213 96 205 85Z" fill="#EDE8FF" opacity="0.78"/>
+      <path d="M104 95 Q113 85 128 84 M146 89 Q158 92 170 89 M188 85 Q202 86 213 95" stroke="#FFFFFF" stroke-width="1.8" opacity="0.62"/>
+    </g>
+
+    <!-- Bouncy curved ahoge -->
+    <g transform="translate(6.4 8) scale(0.96)">
+      <path d="M155 63 C125 54 132 25 159 17 C178 11 196 21 196 36 C190 20 169 23 159 34 Q148 46 155 63Z" fill="url(#crown)" stroke="#37214B" stroke-width="3.2"/>
+      <path d="M138 43 C140 30 152 20 166 17 Q152 21 151 27 L159 28 Q155 30 152 36 L145 35Z" fill="#DDD5FF" opacity="0.8"/>
+      <path d="M156 35 Q177 14 194 31 Q178 10 156 35Z" fill="#7262CD" opacity="0.66"/>
+    </g>
+
+    <!-- Soft cute eyebrows -->
+    <path d="M118 130 Q128 125 139 129" stroke="#5E3A6E" stroke-width="2.2" opacity="0.92"/>
+    <path d="M181 129 Q192 125 202 130" stroke="#5E3A6E" stroke-width="2.2" opacity="0.92"/>
+
+    <!-- Signature 4-facet rainbow Gemini star hairpin -->
+    <use href="#geminiStar" transform="translate(221 110) rotate(-7) scale(1.12 1.23)"/>
+
+    <!-- Tiny floating golden stars beside buns -->
+    <use href="#spark" transform="translate(56 154) scale(0.85)"/>
+    <use href="#spark" transform="translate(263 155) scale(0.68)"/>
+  </g>
+</svg>

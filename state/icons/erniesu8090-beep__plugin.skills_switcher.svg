@@ -1,0 +1,58 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M126 52C119 42 106 37 90 37C67 37 51 49 51 66C51 83 65 90 92 94C116 98 128 105 128 119C128 134 113 143 91 143C72 143 57 135 50 124" stroke="#3186FF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <mask id="mask0_s_logo" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="28" y="18" width="124" height="144">
+    <path d="M126 52C119 42 106 37 90 37C67 37 51 49 51 66C51 83 65 90 92 94C116 98 128 105 128 119C128 134 113 143 91 143C72 143 57 135 50 124" stroke="white" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  </mask>
+  <g mask="url(#mask0_s_logo)">
+    <g filter="url(#filter0_s_logo)">
+      <ellipse cx="44" cy="40" rx="44" ry="38" fill="#FFE432"/>
+    </g>
+    <g filter="url(#filter1_s_logo)">
+      <ellipse cx="140" cy="48" rx="48" ry="44" transform="rotate(65 140 48)" fill="#FC413D"/>
+    </g>
+    <g filter="url(#filter2_s_logo)">
+      <ellipse cx="36" cy="94" rx="48" ry="54" transform="rotate(35 36 94)" fill="#00B95C"/>
+    </g>
+    <g filter="url(#filter3_s_logo)">
+      <ellipse cx="136" cy="138" rx="52" ry="46" transform="rotate(20 136 138)" fill="#3186FF"/>
+    </g>
+    <g filter="url(#filter4_s_logo)">
+      <ellipse cx="112" cy="34" rx="42" ry="32" transform="rotate(-15 112 34)" fill="#FBBC04"/>
+    </g>
+    <g filter="url(#filter5_s_logo)">
+      <ellipse cx="66" cy="148" rx="54" ry="42" fill="#3186FF"/>
+    </g>
+    <g filter="url(#filter6_s_logo)">
+      <ellipse cx="152" cy="108" rx="34" ry="26" transform="rotate(42 152 108)" fill="#749BFF"/>
+    </g>
+    <g filter="url(#filter7_s_logo)">
+      <ellipse cx="52" cy="64" rx="34" ry="24" transform="rotate(105 52 64)" fill="#FFEE48"/>
+    </g>
+  </g>
+  <defs>
+    <filter id="filter0_s_logo" x="-18" y="-16" width="124" height="112" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="filter1_s_logo" x="48" y="-44" width="184" height="184" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="filter2_s_logo" x="-64" y="-8" width="200" height="204" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="filter3_s_logo" x="38" y="46" width="196" height="184" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="filter4_s_logo" x="30" y="-38" width="164" height="144" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="filter5_s_logo" x="-30" y="64" width="192" height="168" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="filter6_s_logo" x="84" y="44" width="136" height="128" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="filter7_s_logo" x="-14" y="-10" width="132" height="148" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+</svg>

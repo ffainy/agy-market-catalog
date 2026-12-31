@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Squad Mesh logo">
+  <defs>
+    <linearGradient id="meshGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background hex tile with generous ~10% transparent padding -->
+  <path d="M256 54 L430 155 L430 357 L256 458 L82 357 L82 155 Z" fill="#0F172A" stroke="url(#meshGrad)" stroke-width="18" stroke-linejoin="round"/>
+  <!-- Connecting mesh edges -->
+  <g stroke="url(#meshGrad)" stroke-width="14" stroke-linecap="round" opacity="0.92">
+    <line x1="256" y1="256" x2="256" y2="134"/>
+    <line x1="256" y1="256" x2="362" y2="195"/>
+    <line x1="256" y1="256" x2="362" y2="317"/>
+    <line x1="256" y1="256" x2="256" y2="378"/>
+    <line x1="256" y1="256" x2="150" y2="317"/>
+    <line x1="256" y1="256" x2="150" y2="195"/>
+    <line x1="256" y1="134" x2="362" y2="195" stroke-width="8" opacity="0.55"/>
+    <line x1="362" y1="195" x2="362" y2="317" stroke-width="8" opacity="0.55"/>
+    <line x1="362" y1="317" x2="256" y2="378" stroke-width="8" opacity="0.55"/>
+    <line x1="256" y1="378" x2="150" y2="317" stroke-width="8" opacity="0.55"/>
+    <line x1="150" y1="317" x2="150" y2="195" stroke-width="8" opacity="0.55"/>
+    <line x1="150" y1="195" x2="256" y2="134" stroke-width="8" opacity="0.55"/>
+  </g>
+  <!-- Outer worker nodes -->
+  <circle cx="256" cy="134" r="24" fill="#0EA5E9" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="362" cy="195" r="24" fill="#6366F1" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="362" cy="317" r="24" fill="#14B8A6" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="256" cy="378" r="24" fill="#0EA5E9" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="150" cy="317" r="24" fill="#6366F1" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="150" cy="195" r="24" fill="#14B8A6" stroke="#F8FAFC" stroke-width="8"/>
+  <!-- Central coordinator node -->
+  <circle cx="256" cy="256" r="42" fill="url(#coreGrad)" stroke="#F8FAFC" stroke-width="10"/>
+  <circle cx="256" cy="256" r="14" fill="#0F172A"/>
+</svg>
