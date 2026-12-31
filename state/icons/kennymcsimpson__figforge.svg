@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="FigForge Logo">
+  <defs>
+    <linearGradient id="ff-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <linearGradient id="ff-coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#B83828"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#ff-bg)" stroke="#3B6C9E" stroke-width="2.5"/>
+  <!-- 3D Isometric Frozen & Adapted Slabs -->
+  <g transform="translate(24,34)">
+    <polygon points="0,12 10,4 22,4 12,12" fill="#CBD5E1"/>
+    <polygon points="12,12 22,4 22,52 12,60" fill="#94A3B8"/>
+    <rect x="0" y="12" width="12" height="48" fill="#E2E8F0" stroke="#475569" stroke-width="1.2"/>
+    <polygon points="18,12 28,4 40,4 30,12" fill="#6DA4D8"/>
+    <polygon points="30,12 40,4 40,52 30,60" fill="#2B5B84"/>
+    <rect x="18" y="12" width="12" height="48" fill="#9AC2E6" stroke="#1E3A5F" stroke-width="1.2"/>
+    <polygon points="36,12 46,4 58,4 48,12" fill="#518EC8"/>
+    <polygon points="48,12 58,4 58,52 48,60" fill="#1F4A70"/>
+    <rect x="36" y="12" width="12" height="48" fill="#7AB0E0" stroke="#1E3A5F" stroke-width="1.2"/>
+  </g>
+  <!-- Orthogonal Vector Projection & Red-Pen Accent -->
+  <line x1="78" y1="92" x2="104" y2="44" stroke="#7AB0E0" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="107,38 97,45 106,50" fill="#7AB0E0"/>
+  <line x1="78" y1="92" x2="106" y2="82" stroke="url(#ff-coral)" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="112,80 101,78 104,88" fill="#E05A47"/>
+  <line x1="91" y1="68" x2="106" y2="82" stroke="#F8FAFC" stroke-width="2.2" stroke-dasharray="3,2.5"/>
+  <circle cx="78" cy="92" r="4.2" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Rounded container with margin -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="#1A1C1E" />
+  
+  <!-- Subtle gradient border -->
+  <rect x="24" y="24" width="208" height="208" rx="44" stroke="url(#border-grad)" stroke-width="4" fill="none" opacity="0.6"/>
+
+  <!-- Kaggle 'K' stylized path -->
+  <path d="M78 72 V184 M166 76 L112 128 L172 184" 
+        stroke="#20BEFF" 
+        stroke-width="22" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+        
+  <!-- Accent arc glow -->
+  <path d="M128 44 C180 44 212 80 212 128 C212 152 200 176 182 192" 
+        stroke="#76B900" 
+        stroke-width="12" 
+        stroke-linecap="round" 
+        stroke-dasharray="14 10" 
+        opacity="0.9"/>
+        
+  <!-- Accent dot -->
+  <circle cx="182" cy="192" r="7" fill="#76B900"/>
+
+  <defs>
+    <linearGradient id="border-grad" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#76B900"/>
+      <stop offset="1" stop-color="#20BEFF"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#2563EB"/>
+  <text x="30" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="64" y="98" font-family="Microsoft YaHei, sans-serif" font-size="40" font-weight="700" fill="#93C5FD">译</text>
+  <path d="M72 34 L94 34 L86 26 M94 34 L86 42" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M56 94 L34 94 L42 86 M34 94 L42 102" stroke="#93C5FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

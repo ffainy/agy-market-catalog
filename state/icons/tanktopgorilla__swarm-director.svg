@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Swarm Director">
+  <defs>
+    <linearGradient id="sdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="sdGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="sdCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#sdBg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2.5"/>
+  <!-- Hierarchy links -->
+  <line x1="64" y1="40" x2="64" y2="57" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="64" y1="68" x2="36" y2="89" stroke="#38BDF8" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round"/>
+  <line x1="64" y1="68" x2="64" y2="89" stroke="#38BDF8" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round"/>
+  <line x1="64" y1="68" x2="92" y2="89" stroke="#38BDF8" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round"/>
+  <!-- Manager 1: Executive Coordinator (Gold) -->
+  <circle cx="64" cy="32" r="10.5" fill="url(#sdGold)" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Manager 2: Builder Lead (Cyan) -->
+  <circle cx="64" cy="64" r="9.5" fill="url(#sdCyan)" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Parallel Worker Swarm Nodes -->
+  <circle cx="36" cy="93" r="7" fill="#F1F5F9" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="64" cy="93" r="7" fill="#F1F5F9" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="92" cy="93" r="7" fill="#F1F5F9" stroke="#38BDF8" stroke-width="2"/>
+  <!-- Boost Escalation Spark -->
+  <path d="M95 23 L87.5 34 H93 L91 43.5 L100.5 31.5 H95 Z" fill="url(#sdGold)"/>
+</svg>
