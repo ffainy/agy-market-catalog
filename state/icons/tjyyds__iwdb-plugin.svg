@@ -1,29 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
-  <defs>
-    <linearGradient id="bgGrad" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E293B"/>
-      <stop offset="100%" stop-color="#0B1120"/>
-    </linearGradient>
-    <linearGradient id="skyArc" x1="30" y1="86" x2="98" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="55%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#7DD3FC"/>
-    </linearGradient>
-    <linearGradient id="emeraldArc" x1="98" y1="42" x2="30" y2="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="50%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#34D399"/>
-    </linearGradient>
-    <linearGradient id="sparkGold" x1="50" y1="46" x2="78" y2="82" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FEF08A"/>
-      <stop offset="55%" stop-color="#FBBF24"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
-    </linearGradient>
-  </defs>
-  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bgGrad)" stroke="#334155" stroke-width="3"/>
-  <path d="M36 74C32 54 45 38 66 38H88" stroke="url(#skyArc)" stroke-width="10" stroke-linecap="round"/>
-  <path d="M77 27L93 38L77 49" stroke="#38BDF8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M92 54C96 74 83 90 62 90H40" stroke="url(#emeraldArc)" stroke-width="10" stroke-linecap="round"/>
-  <path d="M51 79L35 90L51 101" stroke="#34D399" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M64 49L68.8 59.2L79 64L68.8 68.8L64 79L59.2 68.8L49 64L59.2 59.2Z" fill="url(#sparkGold)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#16181C" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+  <path d="M18 43L32 27L46 43" stroke="#686E7A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 33L32 17L46 33" stroke="#F2F3F5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="25" y1="45" x2="39" y2="45" stroke="#34D399" stroke-width="3.2" stroke-linecap="round"/>
 </svg>

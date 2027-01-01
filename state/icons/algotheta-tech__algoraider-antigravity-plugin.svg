@@ -1,0 +1,21 @@
+<svg width="280" height="72" viewBox="0 0 280 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Rounded Icon Box -->
+  <rect x="6" y="8" width="56" height="56" rx="14" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.5" />
+  
+  <!-- Algoraider 3-Layer Isometric Icon -->
+  <g transform="translate(18, 20) scale(1.333)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Layer -->
+    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#EA580C" stroke-width="2.2" fill="none" />
+    <!-- Middle Layer -->
+    <path d="M2 12L12 17L22 12" stroke="#EA580C" stroke-width="2.2" stroke-opacity="0.65" fill="none" />
+    <!-- Bottom Layer -->
+    <path d="M2 17L12 22L22 17" stroke="#EA580C" stroke-width="2.2" fill="none" />
+  </g>
+  
+  <!-- Text Lockup -->
+  <!-- Brand Name -->
+  <text x="76" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="-0.03em" fill="#0F172A">ALGORAIDER</text>
+  
+  <!-- Sub-Brand -->
+  <text x="77" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="0.22em" fill="#94A3B8">BY ALGOTHETA</text>
+</svg>

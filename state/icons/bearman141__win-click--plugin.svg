@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe padding baked in -->
+  <rect x="13" y="13" width="102" height="102" rx="26" fill="url(#bg)" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Target crosshair rings -->
+  <circle cx="52" cy="52" r="22" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="52" cy="52" r="11" fill="none" stroke="#FDE047" stroke-width="3.2"/>
+  <circle cx="52" cy="52" r="3.5" fill="#FDE047"/>
+  <!-- Crisp cursor pointer -->
+  <path d="M55 54 L55 95 L66 84 L75 101 L83 97 L74 80 L89 80 Z"
+        fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

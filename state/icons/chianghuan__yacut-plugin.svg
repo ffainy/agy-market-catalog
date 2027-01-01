@@ -1,28 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="yacut-g3" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#EF5932"/>
-      <stop offset="100%" stop-color="#BF222B"/>
+    <linearGradient id="yc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141D30"/>
+      <stop offset="55%" stop-color="#0A0E18"/>
+      <stop offset="100%" stop-color="#05070E"/>
     </linearGradient>
-    <clipPath id="yacut-squircle">
-      <rect width="512" height="512" rx="115"/>
-    </clipPath>
+    <linearGradient id="yc-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="yc-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="35%" stop-color="#FF5436"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="115" fill="url(#yacut-g3)"/>
-  <g clip-path="url(#yacut-squircle)" fill="#FFFFFF">
-    <g transform="translate(-4.00, 12.00)">
-      <rect x="-24.00" y="104.00" width="118.00" height="28.00" rx="4.00"/>
-      <rect x="116.00" y="104.00" width="92.00" height="28.00" rx="4.00"/>
-      <polygon points="230.00,104.00 347.65,104.00 342.75,132.00 230.00,132.00"/>
-      <polygon points="-24.00,150.00 339.60,150.00 309.50,322.00 -24.00,322.00"/>
-      <rect x="-24.00" y="340.00" width="118.00" height="28.00" rx="4.00"/>
-      <rect x="116.00" y="340.00" width="92.00" height="28.00" rx="4.00"/>
-      <polygon points="230.00,340.00 306.35,340.00 301.45,368.00 230.00,368.00"/>
-    </g>
-    <g transform="translate(8.00, -18.00)">
-      <polygon points="379.65,104.00 536.00,104.00 536.00,132.00 374.75,132.00"/>
-      <polygon points="371.60,150.00 536.00,150.00 536.00,322.00 341.50,322.00"/>
-      <polygon points="338.35,340.00 536.00,340.00 536.00,368.00 333.45,368.00"/>
-    </g>
+  <rect width="512" height="512" rx="118" fill="url(#yc-bg)" stroke="#2A364F" stroke-width="5"/>
+  <g transform="translate(0, 12)">
+    <rect x="52" y="108" width="68" height="34" rx="9" fill="url(#yc-l)"/>
+    <rect x="138" y="108" width="78" height="34" rx="9" fill="url(#yc-l)"/>
+    <path d="M 234 108 L 326 108 L 319 142 L 234 142 Z" fill="url(#yc-l)"/>
+    <path d="M 52 162 L 315 162 L 283 324 L 52 324 Z" fill="url(#yc-l)"/>
+    <line x1="58" y1="166" x2="308" y2="166" stroke="#E0F2FE" stroke-width="4.5" stroke-opacity="0.78" stroke-linecap="round"/>
+    <rect x="52" y="344" width="68" height="34" rx="9" fill="url(#yc-l)"/>
+    <rect x="138" y="344" width="78" height="34" rx="9" fill="url(#yc-l)"/>
+    <path d="M 234 344 L 279 344 L 272 378 L 234 378 Z" fill="url(#yc-l)"/>
+  </g>
+  <g transform="translate(0, -16)">
+    <path d="M 362 108 L 460 108 L 460 142 L 355 142 Z" fill="url(#yc-r)"/>
+    <path d="M 351 162 L 460 162 L 460 324 L 319 324 Z" fill="url(#yc-r)"/>
+    <line x1="356" y1="166" x2="454" y2="166" stroke="#FFF1F2" stroke-width="4.5" stroke-opacity="0.80" stroke-linecap="round"/>
+    <path d="M 315 344 L 460 344 L 460 378 L 308 378 Z" fill="url(#yc-r)"/>
   </g>
 </svg>
