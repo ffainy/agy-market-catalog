@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17153b" />
+      <stop offset="55%" stop-color="#2e236c" />
+      <stop offset="100%" stop-color="#12142b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <linearGradient id="moon" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="55%" stop-color="#c4b5fd" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+  <!-- 10% safe padding baked in -->
+  <rect x="13" y="13" width="102" height="102" rx="26" fill="url(#bg)" stroke="url(#accent)" stroke-width="3" />
+  <!-- Tilted Orbit Ring -->
+  <ellipse cx="64" cy="68" rx="40" ry="13" transform="rotate(-18 64 68)" fill="none" stroke="url(#accent)" stroke-width="2.2" opacity="0.82" />
+  <!-- Luminous Crescent -->
+  <path d="M 73 34 A 29 29 0 1 0 90 83 A 23 23 0 1 1 73 34 Z" fill="url(#moon)" opacity="0.92" />
+  <!-- Stylized Cyber Cat Ears & Head -->
+  <path d="M 48 56 L 44 37 L 57 48 C 61 46.5 67 46.5 71 48 L 84 37 L 80 56 C 85 63 85 74 78 81 C 74 85 69 87 64 87 C 59 87 54 85 50 81 C 43 74 43 63 48 56 Z"
+        fill="#12132e" stroke="url(#accent)" stroke-width="2.6" stroke-linejoin="round" />
+  <!-- Cyan & Pink Inner Ears -->
+  <polygon points="48,42 55,49 50,53" fill="#38bdf8" />
+  <polygon points="80,42 73,49 78,53" fill="#f472b6" />
+  <!-- Glowing Eyes & Cute Cat Mouth -->
+  <ellipse cx="56.5" cy="65.5" rx="4.2" ry="2.8" fill="#7dd3fc" />
+  <ellipse cx="71.5" cy="65.5" rx="4.2" ry="2.8" fill="#c4b5fd" />
+  <path d="M 60 72 Q 62 75 64 72 Q 66 75 68 72" fill="none" stroke="#f5d0fe" stroke-width="1.8" stroke-linecap="round" />
+  <!-- Gemini 4-point Sparkle -->
+  <path d="M 35 39 Q 36 45 42 46 Q 36 47 35 53 Q 34 47 28 46 Q 34 45 35 39 Z" fill="#e0f2fe" />
+  <circle cx="94" cy="40" r="2.2" fill="#f472b6" />
+</svg>

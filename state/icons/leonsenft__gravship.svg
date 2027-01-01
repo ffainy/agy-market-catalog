@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <!-- Centered medium circular cosmic halo (r=47) -->
+    <radialGradient id="gs-halo" cx="64" cy="64" r="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.27"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Eclipsed gravity-well sphere -->
+    <radialGradient id="gs-planet" cx="38" cy="55" r="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="62%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#040710"/>
+    </radialGradient>
+
+    <!-- Directional atmospheric crescent rim light -->
+    <linearGradient id="gs-planet-rim" x1="28" y1="47" x2="68" y2="87" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="82%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Tapered gravity-slingshot ribbon gradient -->
+    <linearGradient id="gs-slingshot" x1="20" y1="82" x2="83" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.82"/>
+      <stop offset="48%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+
+    <!-- Sunlit & shaded ship facets -->
+    <linearGradient id="gs-ship-port" x1="0" y1="-13" x2="-7" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="gs-ship-stbd" x1="0" y1="-13" x2="8" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <!-- Cyan-tinted edge bloom (crisp on Light theme, luminous on Dark theme) -->
+    <filter id="gs-glow" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#0284C7" flood-opacity="0.54" result="tint"/>
+      <feComposite in="tint" in2="SourceAlpha" operator="in" result="coloredAlpha"/>
+      <feGaussianBlur in="coloredAlpha" stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Centered circular halo -->
+  <circle cx="64" cy="64" r="47" fill="url(#gs-halo)"/>
+
+  <!-- Optically centered Gravship breakaway emblem on (64, 64) -->
+  <g transform="translate(5 5)">
+    <path d="M38 53C18 54.5 13 70.5 20.5 81.5" stroke="#6366F1" stroke-opacity="0.62" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="48" cy="67" r="22.5" fill="url(#gs-planet)"/>
+    <circle cx="48" cy="67" r="21.7" stroke="url(#gs-planet-rim)" stroke-width="2.1"/>
+    <g filter="url(#gs-glow)">
+      <path d="M19.2 82.4C32.5 103 64 81 83.7 46L80.3 44C59.5 74 33.5 96 21.8 80.6Z" fill="url(#gs-slingshot)"/>
+      <g transform="translate(88 35) rotate(31.8) scale(1.38)">
+        <path d="M0 -12.2L-8.4 10.6L0 6.3Z" fill="url(#gs-ship-port)"/>
+        <path d="M0 -12.2L0 6.3L8.4 10.6Z" fill="url(#gs-ship-stbd)"/>
+      </g>
+    </g>
+  </g>
+</svg>

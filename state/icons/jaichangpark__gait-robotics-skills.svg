@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Gait Robotics Suite Logo">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#0F172A"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <!-- Pelvis anchor bar -->
+  <line x1="38" y1="26" x2="72" y2="26" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Back leg (subtle silhouette) -->
+  <polyline points="50,26 42,58 34,88 46,92" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Active exoskeleton leg (hip -> knee -> ankle -> footplate) -->
+  <polyline points="56,26 70,58 58,90 80,92" fill="none" stroke="url(#accentGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Articulated actuator joints -->
+  <circle cx="56" cy="26" r="8" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="70" cy="58" r="8" fill="#0F172A" stroke="#22D3EE" stroke-width="4"/>
+  <circle cx="58" cy="90" r="6" fill="#0F172A" stroke="#06B6D4" stroke-width="3.5"/>
+  <!-- Continuous gait phase sine curve -->
+  <path d="M 18 108 Q 34 98, 50 108 T 82 108 T 110 108" fill="none" stroke="url(#waveGrad)" stroke-width="3" stroke-linecap="round"/>
+</svg>

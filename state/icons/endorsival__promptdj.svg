@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="PromptDj logo">
+  <defs>
+    <linearGradient id="pdj-bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="pdj-wave" x1="20" y1="64" x2="108" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="42%" stop-color="#e0f2fe"/>
+      <stop offset="72%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="pdj-snow" x1="64" y1="24" x2="64" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="pdj-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded tile with ~10% transparent margin -->
+  <rect x="10" y="10" width="108" height="108" rx="28" fill="url(#pdj-bg)"/>
+  <rect x="11" y="11" width="106" height="106" rx="27" fill="none" stroke="#93c5fd" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Subtle frost snowdrift wave -->
+  <path d="M22 76 C30 76 34 62 42 54 C48 48 52 34 58 34 C64 34 66 56 72 52 C78 48 82 38 88 46 C94 54 98 76 106 76 L106 86 L22 86 Z"
+        fill="url(#pdj-snow)" opacity="0.26"/>
+
+  <!-- Crisp equalizer bars with snow-cap crowns -->
+  <g filter="url(#pdj-glow)">
+    <rect x="27" y="64" width="7" height="22" rx="3.5" fill="url(#pdj-wave)"/>
+    <rect x="39" y="51" width="7" height="35" rx="3.5" fill="url(#pdj-wave)"/>
+    <rect x="51" y="37" width="7" height="49" rx="3.5" fill="url(#pdj-wave)"/>
+    <rect x="63" y="45" width="7" height="41" rx="3.5" fill="url(#pdj-wave)"/>
+    <rect x="75" y="31" width="7" height="55" rx="3.5" fill="url(#pdj-wave)"/>
+    <rect x="87" y="49" width="7" height="37" rx="3.5" fill="url(#pdj-wave)"/>
+    <rect x="99" y="61" width="5" height="25" rx="2.5" fill="url(#pdj-wave)"/>
+  </g>
+
+  <!-- Minimal prompt box baseline rim -->
+  <rect x="22" y="84" width="84" height="18" rx="7" fill="#0b1120" fill-opacity="0.6" stroke="#bae6fd" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M30 93 h22" stroke="#e0f2fe" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="96" cy="93" r="3" fill="#7dd3fc"/>
+
+  <!-- Drifting crystalline snow sparks -->
+  <circle cx="34" cy="36" r="2.2" fill="#e0f2fe" opacity="0.9"/>
+  <circle cx="66" cy="27" r="2.6" fill="#ffffff" opacity="0.95"/>
+  <circle cx="94" cy="33" r="1.9" fill="#c4b5fd" opacity="0.9"/>
+  <circle cx="48" cy="26" r="1.4" fill="#bae6fd" opacity="0.75"/>
+  <circle cx="85" cy="23" r="1.3" fill="#e0f2fe" opacity="0.7"/>
+</svg>

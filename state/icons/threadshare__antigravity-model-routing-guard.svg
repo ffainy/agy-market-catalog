@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="shieldBg" x1="36" y1="24" x2="220" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="40" y1="24" x2="216" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="routeGood" x1="80" y1="168" x2="184" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Shield (>=10.2% margin baked in on all 4 sides for Antigravity UI frame) -->
+  <path d="M128 30 L212 63 V125 C212 176 176 211 128 226 C80 211 44 176 44 125 V63 L128 30 Z"
+        fill="url(#shieldBg)" stroke="url(#shieldStroke)" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- Blocked Bad Route (red dashed branch deflected) -->
+  <path d="M84 160 H118 L146 182" stroke="#F43F5E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" opacity="0.85"/>
+  <path d="M154 172 L170 188 M170 172 L154 188" stroke="#F43F5E" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Protected Active Route (cyan -> emerald upward curve with arrow) -->
+  <path d="M84 160 C116 160 122 100 168 94" stroke="url(#routeGood)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M154 78 L176 94 L156 112" stroke="#34D399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Origin Node -->
+  <circle cx="84" cy="160" r="11" fill="#38BDF8"/>
+  <circle cx="84" cy="160" r="5" fill="#0F172A"/>
+</svg>

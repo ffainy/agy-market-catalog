@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="32" y1="28" x2="224" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="needleGrad" x1="158" y1="98" x2="110" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square badge with ~10% transparent outer margin -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#bgGrad)"/>
+  <rect x="26" y="26" width="204" height="204" rx="44" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="3"/>
+
+  <!-- Academic paper sheet silhouette -->
+  <path d="M72 64C72 58.4772 76.4772 54 82 54H146L184 92V192C184 197.523 179.523 202 174 202H82C76.4772 202 72 197.523 72 192V64Z" fill="#FFFFFF" fill-opacity="0.96"/>
+  <path d="M146 54V84C146 88.4183 149.582 92 154 92H184L146 54Z" fill="#BFDBFE"/>
+
+  <!-- Subtle text lines on paper -->
+  <rect x="90" y="80" width="44" height="7" rx="3.5" fill="#93C5FD"/>
+  <rect x="90" y="97" width="66" height="6" rx="3" fill="#CBD5E1"/>
+
+  <!-- Compass ring overlaid on lower paper area -->
+  <circle cx="136" cy="146" r="40" fill="#0F172A"/>
+  <circle cx="136" cy="146" r="35" stroke="#38BDF8" stroke-width="3.5"/>
+
+  <!-- Cardinal ticks -->
+  <path d="M136 114V121M136 171V178M104 146H111M161 146H168" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Compass needle (North-East highlighted in amber, South-West in ice blue) -->
+  <polygon points="157,125 142,152 130,140" fill="url(#needleGrad)"/>
+  <polygon points="115,167 130,140 142,152" fill="#E0F2FE"/>
+  <circle cx="136" cy="146" r="5" fill="#0F172A" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>
