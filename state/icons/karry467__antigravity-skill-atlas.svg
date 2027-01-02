@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171B26"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="24" y1="22" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#669DF6"/>
+      <stop offset="40%" stop-color="#9B72CB"/>
+      <stop offset="74%" stop-color="#EA4335"/>
+      <stop offset="100%" stop-color="#FBBC04"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="64" y1="28" x2="64" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCEEFF" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#8AB4F8" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#9B72CB" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="url(#prism)" stroke-width="3.5"/>
+  <path d="M64 28L96 64L64 100L32 64Z" fill="none" stroke="url(#prism)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M64 38L85 64L64 90L43 64Z" fill="url(#facet)" fill-opacity="0.18" stroke="url(#facet)" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="7.5" fill="#F2F2F5"/>
+  <circle cx="64" cy="30" r="3.5" fill="#669DF6"/>
+  <circle cx="96" cy="64" r="3.5" fill="#9B72CB"/>
+  <circle cx="64" cy="98" r="3.5" fill="#FBBC04"/>
+  <circle cx="32" cy="64" r="3.5" fill="#5CC6FC"/>
+</svg>

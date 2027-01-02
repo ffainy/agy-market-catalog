@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Elgato Stream Deck MCP logo">
+  <!-- ~10% transparent margin baked in; high-contrast frame readable on light and dark themes -->
+  <rect x="26" y="42" width="204" height="172" rx="26" fill="#18181B" stroke="#3F3F46" stroke-width="6"/>
+  <!-- 3x2 Stream Deck key grid -->
+  <rect x="48" y="64" width="44" height="44" rx="10" fill="#2563EB"/>
+  <rect x="106" y="64" width="44" height="44" rx="10" fill="#3B82F6"/>
+  <rect x="164" y="64" width="44" height="44" rx="10" fill="#60A5FA"/>
+  <rect x="48" y="122" width="44" height="44" rx="10" fill="#3F3F46"/>
+  <rect x="106" y="122" width="44" height="44" rx="10" fill="#10B981"/>
+  <rect x="164" y="122" width="44" height="44" rx="10" fill="#F59E0B"/>
+  <!-- Subtle pulse bar / MCP link accent -->
+  <rect x="64" y="184" width="128" height="10" rx="5" fill="#E4E4E7" opacity="0.9"/>
+  <circle cx="128" cy="144" r="9" fill="#FFFFFF"/>
+  <path d="M62 86l8 8 14-16" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 86h16M128 78v16" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="186" cy="86" r="7" fill="#FFFFFF"/>
+</svg>

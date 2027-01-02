@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Clean minimal geometric shield + redaction mask bars (~10% margin, transparent bg) -->
+  <defs>
+    <linearGradient id="smShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="smAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <path d="M128 24 L212 56 V126 C212 178 176 216 128 232 C80 216 44 178 44 126 V56 Z"
+        fill="url(#smShield)" stroke="#38BDF8" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Redaction bars / mask visor -->
+  <rect x="78" y="92" width="100" height="20" rx="10" fill="url(#smAccent)"/>
+  <rect x="78" y="126" width="72" height="16" rx="8" fill="#E2E8F0" opacity="0.92"/>
+  <circle cx="168" cy="134" r="9" fill="#10B981"/>
+  <rect x="92" y="156" width="72" height="14" rx="7" fill="#94A3B8" opacity="0.78"/>
+</svg>
