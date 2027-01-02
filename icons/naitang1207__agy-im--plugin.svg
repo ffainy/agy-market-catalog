@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Antigravity IM">
+  <!-- ~8% safe outer margin baked in for unpadded icon frames -->
+  <rect x="10" y="10" width="108" height="108" rx="27" fill="#2563EB" />
+  <!-- Back reply bubble -->
+  <path
+    d="M56 35H89C95.627 35 101 40.373 101 47V64C101 70.627 95.627 76 89 76H84V86C84 87.7 82 88.6 80.7 87.5L67.8 76H56C49.373 76 44 70.627 44 64V47C44 40.373 49.373 35 56 35Z"
+    fill="#FFFFFF"
+    fill-opacity="0.38"
+  />
+  <!-- Front primary chat bubble -->
+  <path
+    d="M39 50H74C80.627 50 86 55.373 86 62V79C86 85.627 80.627 91 74 91H59.5L46.6 102.2C45.3 103.3 43.3 102.4 43.3 100.7V91H39C32.373 91 27 85.627 27 79V62C27 55.373 32.373 50 39 50Z"
+    fill="#FFFFFF"
+  />
+</svg>

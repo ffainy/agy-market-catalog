@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Codex Orchestrator Frog Logo">
+  <defs>
+    <linearGradient id="frogBody" x1="64" y1="22" x2="64" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Unified outer outline for high contrast on both light and dark themes -->
+  <g fill="#064E3B" stroke="#064E3B" stroke-width="9" stroke-linejoin="round">
+    <circle cx="40" cy="42" r="19"/>
+    <circle cx="88" cy="42" r="19"/>
+    <ellipse cx="64" cy="72" rx="45" ry="33"/>
+  </g>
+
+  <!-- Unified seamless frog silhouette fill -->
+  <g fill="url(#frogBody)">
+    <circle cx="40" cy="42" r="19"/>
+    <circle cx="88" cy="42" r="19"/>
+    <ellipse cx="64" cy="72" rx="45" ry="33"/>
+  </g>
+
+  <!-- Soft chin highlight -->
+  <ellipse cx="64" cy="88" rx="28" ry="13" fill="#BBF7D0" opacity="0.65"/>
+
+  <!-- Subtle cheek accents -->
+  <ellipse cx="32" cy="76" rx="6" ry="3.5" fill="#86EFAC" opacity="0.7"/>
+  <ellipse cx="96" cy="76" rx="6" ry="3.5" fill="#86EFAC" opacity="0.7"/>
+
+  <!-- Eyes -->
+  <circle cx="40" cy="42" r="11.5" fill="#FFFFFF"/>
+  <circle cx="88" cy="42" r="11.5" fill="#FFFFFF"/>
+
+  <!-- Pupils -->
+  <circle cx="41.5" cy="42" r="6" fill="#0F172A"/>
+  <circle cx="86.5" cy="42" r="6" fill="#0F172A"/>
+
+  <!-- Eye catchlights -->
+  <circle cx="39.5" cy="39.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="84.5" cy="39.5" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Minimal nostrils -->
+  <circle cx="57" cy="65" r="2.2" fill="#064E3B"/>
+  <circle cx="71" cy="65" r="2.2" fill="#064E3B"/>
+
+  <!-- Clean friendly smile -->
+  <path d="M 44 79 Q 64 92 84 79" fill="none" stroke="#064E3B" stroke-width="4.2" stroke-linecap="round"/>
+</svg>

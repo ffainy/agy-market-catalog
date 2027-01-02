@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Matte warm-charcoal badge -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="#1C1B19" stroke="#33312E" stroke-width="2"/>
+
+  <defs>
+    <clipPath id="sockClip">
+      <path d="M60 26 H88 A5 5 0 0 1 93 31 V72 C93 88.5 80.5 101 64 101 H48 C37.5 101 31 94.5 31 85.5 C31 76.5 37.5 70 48 70 H51 Q55 70 55 66 V31 A5 5 0 0 1 60 26 Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sockClip)">
+    <!-- Base warm off-white body -->
+    <rect x="28" y="22" width="70" height="84" fill="#F4F1EA"/>
+    <!-- Classic twin cuff stripes in Claude terracotta -->
+    <rect x="55" y="36" width="38" height="5.5" fill="#D97757"/>
+    <rect x="55" y="46" width="38" height="5.5" fill="#D97757"/>
+    <!-- Color-blocked heel patch -->
+    <circle cx="93" cy="86" r="17" fill="#D97757"/>
+    <!-- Color-blocked toe cap -->
+    <circle cx="32" cy="85.5" r="15" fill="#D97757"/>
+  </g>
+</svg>

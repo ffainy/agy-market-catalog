@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <!-- Deep obsidian squircle backdrop with subtle top radial sheen -->
+    <radialGradient id="bg-glow" cx="38%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#1B2947"/>
+      <stop offset="52%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </radialGradient>
+
+    <!-- Rim specular highlight -->
+    <linearGradient id="rim-grad" x1="56" y1="44" x2="456" y2="468" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.7"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.58"/>
+    </linearGradient>
+
+    <!-- Left illuminated facet of the floating A-prism -->
+    <linearGradient id="prism-left" x1="168" y1="108" x2="256" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="44%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <!-- Right shaded facet of the floating A-prism -->
+    <linearGradient id="prism-right" x1="256" y1="108" x2="348" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE"/>
+      <stop offset="48%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </linearGradient>
+
+    <!-- Floating levitation core diamond -->
+    <linearGradient id="core-diamond" x1="256" y1="306" x2="256" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <!-- Orbital ring gradient -->
+    <linearGradient id="orbit-grad" x1="104" y1="318" x2="408" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="48%" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Soft ambient energy halo behind prism -->
+    <radialGradient id="prism-aura" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer macOS/PWA squircle container -->
+  <rect x="36" y="36" width="440" height="440" rx="108" fill="url(#bg-glow)"/>
+  <rect x="38" y="38" width="436" height="436" rx="106" stroke="url(#rim-grad)" stroke-width="4"/>
+
+  <!-- Subtle inner aura -->
+  <circle cx="256" cy="248" r="175" fill="url(#prism-aura)"/>
+
+  <!-- Back half of tilted antigravity orbital ring (exact -22 deg rotated ellipse rx=164, ry=60) -->
+  <path d="M 104 317.4 A 164 60 -22 0 1 408 194.6" stroke="url(#orbit-grad)" stroke-width="7.5" stroke-linecap="round" opacity="0.48"/>
+
+  <!-- Back specialist node strictly on the back orbit -->
+  <circle cx="174" cy="222" r="11" fill="#C084FC" stroke="#0A0F1A" stroke-width="4.5"/>
+
+  <!-- Floating geometric "A" prism with clean high inner arch -->
+  <path d="M 256 106 L 144 374 C 140 383 147 392 157 392 L 200 392 C 207 392 213 388 216 381 L 256 276 L 256 106 Z" fill="url(#prism-left)"/>
+  <path d="M 256 106 L 368 374 C 372 383 365 392 355 392 L 312 392 C 305 392 299 388 296 381 L 256 276 L 256 106 Z" fill="url(#prism-right)"/>
+
+  <!-- Crisp center ridge highlight -->
+  <path d="M 256 114 L 256 268" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Detached levitating core diamond cleanly suspended inside the A arch -->
+  <polygon points="256,312 280,342 256,372 232,342" fill="url(#core-diamond)"/>
+  <polygon points="256,312 280,342 256,342" fill="#FFFFFF" fill-opacity="0.38"/>
+
+  <!-- Front sweeping half of the orbital ring -->
+  <path d="M 408 194.6 A 164 60 -22 0 1 104 317.4" stroke="url(#orbit-grad)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Front multi-agent orbital nodes seated dead-center on the ellipse -->
+  <circle cx="404" cy="197" r="17.5" fill="#34D399" stroke="#0A0F1A" stroke-width="6"/>
+  <circle cx="109" cy="315" r="14.5" fill="#38BDF8" stroke="#0A0F1A" stroke-width="5.5"/>
+</svg>

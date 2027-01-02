@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D223F" stop-opacity="0.97"/>
+      <stop offset="52%" stop-color="#133A63" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#221C54" stop-opacity="0.97"/>
+    </linearGradient>
+    <radialGradient id="causticCyan" cx="28%" cy="24%" r="68%">
+      <stop offset="0%" stop-color="#7CEEFF" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="causticPink" cx="76%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#F0ABFC" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8FBFF"/>
+      <stop offset="35%" stop-color="#5CE1FF"/>
+      <stop offset="70%" stop-color="#8B7CFF"/>
+      <stop offset="100%" stop-color="#FF8EC7"/>
+    </linearGradient>
+    <radialGradient id="petBody" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="38%" stop-color="#A5F3FC" stop-opacity="0.48"/>
+      <stop offset="78%" stop-color="#818CF8" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.52"/>
+    </radialGradient>
+    <linearGradient id="specularTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="28" y="28" width="200" height="200" rx="54" fill="url(#bgGlass)" stroke="url(#rimOuter)" stroke-width="4.5"/>
+  <rect x="31" y="31" width="194" height="194" rx="51" fill="url(#causticCyan)"/>
+  <rect x="31" y="31" width="194" height="194" rx="51" fill="url(#causticPink)"/>
+
+  <!-- Liquid Glass Neko Pet inside squircle -->
+  <path d="M 176 168 C 198 162, 204 138, 188 132 C 176 128, 174 146, 166 154" fill="none" stroke="#BAE6FD" stroke-width="8" stroke-linecap="round" opacity="0.82"/>
+  <path d="M 76 112 L 66 70 Q 65 62 73 66 L 104 88 Z" fill="url(#petBody)" stroke="#E0F9FF" stroke-width="2.4"/>
+  <path d="M 180 112 L 190 70 Q 191 62 183 66 L 152 88 Z" fill="url(#petBody)" stroke="#E0F9FF" stroke-width="2.4"/>
+  <rect x="64" y="84" width="128" height="106" rx="53" fill="url(#petBody)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.8"/>
+  <ellipse cx="122" cy="102" rx="42" ry="13" fill="url(#specularTop)"/>
+
+  <!-- Cute refractive eyes, blush & cat smile -->
+  <ellipse cx="104" cy="136" rx="7.5" ry="9" fill="#081426"/>
+  <circle cx="101.5" cy="133" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="152" cy="136" rx="7.5" ry="9" fill="#081426"/>
+  <circle cx="149.5" cy="133" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="90" cy="147" rx="8" ry="4.2" fill="#FF7EB6" opacity="0.62"/>
+  <ellipse cx="166" cy="147" rx="8" ry="4.2" fill="#FF7EB6" opacity="0.62"/>
+  <path d="M 119 144 Q 123.5 150 128 144 Q 132.5 150 137 144" fill="none" stroke="#081426" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Floating glass bubble -->
+  <circle cx="192" cy="70" r="12" fill="url(#specularTop)" stroke="#E0F9FF" stroke-opacity="0.85" stroke-width="1.6"/>
+  <path d="M 62 42 Q 128 34 194 42" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+</svg>

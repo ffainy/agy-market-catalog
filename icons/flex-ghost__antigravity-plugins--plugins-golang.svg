@@ -1,0 +1,62 @@
+<svg width="34" height="34" viewBox="-3 -3 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
+  <title>Go Production Suite Logo</title>
+  <defs>
+    <clipPath id="ga_clip">
+      <rect width="28" height="28" rx="4"/>
+    </clipPath>
+    <clipPath id="ga_g_clip">
+      <path d="M13.02 9.83C12.32 9.14 11.38 8.75 10.4 8.75L9.1 8.75C7.06 8.75 5.4 10.41 5.4 12.45L5.4 15.55C5.4 17.59 7.06 19.25 9.1 19.25L10.4 19.25C12.44 19.25 14.1 17.59 14.1 15.55L14.1 13.28L9.5 13.28L9.5 15.06L12.08 15.06L12.08 15.55C12.08 16.48 11.33 17.23 10.4 17.23L9.1 17.23C8.17 17.23 7.42 16.48 7.42 15.55L7.42 12.45C7.42 11.52 8.17 10.77 9.1 10.77L10.4 10.77C10.85 10.77 11.27 10.95 11.59 11.26Z"/>
+    </clipPath>
+    <linearGradient id="ga_bg" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00A29C"/>
+      <stop offset="46%" stop-color="#00ADD8"/>
+      <stop offset="78%" stop-color="#5B2C6F"/>
+      <stop offset="100%" stop-color="#CE3262"/>
+    </linearGradient>
+    <linearGradient id="ga_b1" x1="0" y1="0" x2="18" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#00ADD8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ga_b3" x1="12" y1="14" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CE3262" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#CE3262" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#402B56"/>
+    </linearGradient>
+    <linearGradient id="ga_plate" x1="3.4" y1="3.4" x2="24.6" y2="24.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131922"/>
+      <stop offset="56%" stop-color="#0B0F16"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="ga_plate_rim" x1="3.4" y1="3.4" x2="24.6" y2="24.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#5EEAD4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.40"/>
+    </linearGradient>
+    <linearGradient id="ga_rim" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="ga_white" x1="5" y1="8.5" x2="23" y2="19.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="ga_bar" x1="9.5" y1="13" x2="14.2" y2="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#00ADD8"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ga_clip)">
+    <rect width="28" height="28" rx="4" fill="url(#ga_bg)"/>
+    <path d="M0 0L19 0L8 28L0 28Z" fill="url(#ga_b1)"/>
+    <path d="M15 14L28 9L28 28L8 28Z" fill="url(#ga_b3)"/>
+  </g>
+  <rect x="0.375" y="0.375" width="27.25" height="27.25" rx="3.625" stroke="url(#ga_rim)" stroke-width="0.75"/>
+  <rect x="3.2" y="3.2" width="21.6" height="21.6" rx="2.75" fill="url(#ga_plate)" stroke="url(#ga_plate_rim)" stroke-width="0.65"/>
+  <g clip-path="url(#ga_g_clip)">
+    <path d="M13.02 9.83C12.32 9.14 11.38 8.75 10.4 8.75L9.1 8.75C7.06 8.75 5.4 10.41 5.4 12.45L5.4 15.55C5.4 17.59 7.06 19.25 9.1 19.25L10.4 19.25C12.44 19.25 14.1 17.59 14.1 15.55L14.1 13.28L9.5 13.28L9.5 15.06L12.08 15.06L12.08 15.55C12.08 16.48 11.33 17.23 10.4 17.23L9.1 17.23C8.17 17.23 7.42 16.48 7.42 15.55L7.42 12.45C7.42 11.52 8.17 10.77 9.1 10.77L10.4 10.77C10.85 10.77 11.27 10.95 11.59 11.26Z" fill="url(#ga_white)"/>
+    <path d="M9.4 13.18L14.2 13.18L14.2 15.06L9.4 15.06Z" fill="url(#ga_bar)"/>
+  </g>
+  <path d="M22.8 15.35A3.85 3.85 0 1 0 15.1 15.35A3.85 3.85 0 1 0 22.8 15.35ZM20.8 15.35A1.85 1.85 0 1 1 17.1 15.35A1.85 1.85 0 1 1 20.8 15.35Z" fill="url(#ga_white)" fill-rule="evenodd"/>
+</svg>

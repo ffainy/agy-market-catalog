@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% empty safety margin around outer rounded square -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#bg)" stroke="#334155" stroke-width="4"/>
+  <!-- Multi-track timeline bars -->
+  <rect x="52" y="150" width="76" height="18" rx="6" fill="#38BDF8"/>
+  <rect x="136" y="150" width="68" height="18" rx="6" fill="#818CF8"/>
+  <rect x="52" y="176" width="108" height="16" rx="6" fill="#F43F5E"/>
+  <rect x="168" y="176" width="36" height="16" rx="6" fill="#FB923C"/>
+  <!-- Upper sticker / overlay track -->
+  <rect x="86" y="124" width="54" height="18" rx="6" fill="#34D399"/>
+  <rect x="150" y="124" width="46" height="18" rx="6" fill="#FBBF24"/>
+  <!-- Film / Play emblem on top -->
+  <rect x="52" y="54" width="152" height="58" rx="14" fill="#0B1220" stroke="url(#accent)" stroke-width="3.5"/>
+  <polygon points="116,69 116,97 144,83" fill="#F8FAFC"/>
+  <!-- Playhead needle cutting through tracks -->
+  <line x1="132" y1="48" x2="132" y2="202" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="122,46 142,46 132,58" fill="#FACC15"/>
+</svg>

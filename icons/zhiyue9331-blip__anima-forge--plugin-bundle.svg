@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="afStudioBg" x1="26" y1="26" x2="230" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1D24" />
+      <stop offset="100%" stop-color="#0F1116" />
+    </linearGradient>
+  </defs>
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#afStudioBg)" stroke="#7DADCF" stroke-opacity="0.32" stroke-width="4" />
+  <rect x="64" y="64" width="128" height="128" rx="20" stroke="#7DADCF" stroke-width="9" />
+  <path d="M84 166L114 110L138 148L154 126L174 166" stroke="#E7EBF2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="96" cy="98" r="10" fill="#7DADCF" />
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="orbGrad" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="28" fill="#111827" stroke="url(#ringGrad)" stroke-width="4"/>
+  <!-- Speech bubble -->
+  <rect x="52" y="24" width="52" height="24" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+  <circle cx="64" cy="36" r="3" fill="#10B981"/>
+  <rect x="72" y="33" width="24" height="6" rx="3" fill="#CBD5E1"/>
+  <!-- Pet orb -->
+  <circle cx="52" cy="74" r="26" fill="url(#orbGrad)" stroke="#64748B" stroke-width="2.5"/>
+  <rect x="42" y="67" width="6" height="13" rx="3" fill="#F0F9FF"/>
+  <rect x="56" y="67" width="6" height="13" rx="3" fill="#F0F9FF"/>
+  <!-- Mini quota bars -->
+  <rect x="26" y="104" width="34" height="5" rx="2.5" fill="#10B981"/>
+  <rect x="68" y="104" width="34" height="5" rx="2.5" fill="#38BDF8"/>
+</svg>

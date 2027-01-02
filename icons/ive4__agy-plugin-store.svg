@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <title>AGY Plugin Store</title>
+  <defs>
+    <linearGradient id="storeBg" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="34" y1="30" x2="94" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="34" y1="52" x2="64" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="64" y1="52" x2="94" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="13" y="13" width="102" height="102" rx="26" fill="url(#storeBg)" fill-opacity="0.14" stroke="url(#storeBg)" stroke-width="5"/>
+  <path d="M64 33L92 48.5L64 64L36 48.5L64 33Z" fill="url(#cubeTop)"/>
+  <path d="M36 52.5L61.5 66.5V95.5L36 81.5V52.5Z" fill="url(#cubeLeft)"/>
+  <path d="M92 52.5L66.5 66.5V95.5L92 81.5V52.5Z" fill="url(#cubeRight)"/>
+  <path d="M51 48.5L64 41.2L77 48.5L64 55.8L51 48.5Z" fill="#FFFFFF" fill-opacity="0.28"/>
+  <circle cx="94" cy="34" r="11" fill="#10B981" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M94 38.5V29.5M90.2 33.2L94 29.2L97.8 33.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e235c"/>
+      <stop offset="100%" stop-color="#110e20"/>
+    </linearGradient>
+    <radialGradient id="psychoOrb" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#8be6ff"/>
+      <stop offset="72%" stop-color="#d98cff"/>
+      <stop offset="100%" stop-color="#6b2fa8"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#d98cff" stroke-opacity="0.72" stroke-width="2.5"/>
+
+  <!-- Orbital starlight ring -->
+  <ellipse cx="64" cy="64" rx="40" ry="15" transform="rotate(-24 64 64)" fill="none" stroke="#8be6ff" stroke-opacity="0.7" stroke-width="2"/>
+  <ellipse cx="64" cy="64" rx="34" ry="12" transform="rotate(28 64 64)" fill="none" stroke="#d98cff" stroke-opacity="0.52" stroke-width="1.6"/>
+
+  <!-- Psycho Power core orb -->
+  <circle cx="64" cy="64" r="22" fill="url(#psychoOrb)"/>
+
+  <!-- Headband star sparkles -->
+  <path d="M64 25 L66.2 31 L72.2 33.2 L66.2 35.4 L64 41.4 L61.8 35.4 L55.8 33.2 L61.8 31 Z" fill="#ffe082"/>
+  <path d="M94 37 L95.5 40.8 L99.3 42.3 L95.5 43.8 L94 47.6 L92.5 43.8 L88.7 42.3 L92.5 40.8 Z" fill="#8be6ff"/>
+  <circle cx="34" cy="86" r="2.2" fill="#d98cff" opacity="0.9"/>
+</svg>

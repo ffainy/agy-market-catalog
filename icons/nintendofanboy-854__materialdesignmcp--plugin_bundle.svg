@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <title>Material Design (M1 / M2 / M3)</title>
+  <defs>
+    <linearGradient id="md-outer" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7F67BE"/>
+      <stop offset="55%" stop-color="#6750A4"/>
+      <stop offset="100%" stop-color="#4F378B"/>
+    </linearGradient>
+    <linearGradient id="md-square" x1="29" y1="29" x2="99" y2="99" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EADDFF"/>
+      <stop offset="100%" stop-color="#CBB6FA"/>
+    </linearGradient>
+    <linearGradient id="md-triangle" x1="64" y1="29" x2="64" y2="99" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6EDFF"/>
+    </linearGradient>
+    <clipPath id="md-circle-clip">
+      <circle cx="64" cy="64" r="50"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Material sphere with ~11% safe padding (r=50 inside 128x128) -->
+  <circle cx="64" cy="64" r="50" fill="url(#md-outer)"/>
+
+  <!-- Inscribed geometric Material square and layered paper fold -->
+  <g clip-path="url(#md-circle-clip)">
+    <!-- Base square (corners touch r=50 circle) -->
+    <rect x="29" y="29" width="70" height="70" fill="url(#md-square)"/>
+
+    <!-- Tonal elevation shadow on right half of square -->
+    <polygon points="64,29 99,29 99,99 64,99" fill="#B69DF8" fill-opacity="0.45"/>
+
+    <!-- Subtle cast shadow beneath the center paper fold -->
+    <polygon points="29,29 99,29 66,102" fill="#21005D" fill-opacity="0.22"/>
+
+    <!-- Crisp inverted center triangle creating the iconic geometric M -->
+    <polygon points="29,29 99,29 64,99" fill="url(#md-triangle)"/>
+
+    <!-- Subtle right-facet tonal crease for Material 3 elevation depth -->
+    <polygon points="64,29 99,29 64,99" fill="#EADDFF" fill-opacity="0.42"/>
+  </g>
+
+  <!-- High-contrast outer rim so the mark stays crisp on both light and dark themes -->
+  <circle cx="64" cy="64" r="49.25" stroke="#D0BCFF" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>

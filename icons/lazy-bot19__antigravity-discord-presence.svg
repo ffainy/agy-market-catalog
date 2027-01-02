@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="agGrad" x1="40" y1="40" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="208" y1="48" x2="48" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#5865F2" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="28" y="28" width="200" height="200" rx="52" fill="#181A24" stroke="url(#ringGrad)" stroke-width="6"/>
+
+  <ellipse cx="128" cy="128" rx="68" ry="30" transform="rotate(-24 128 128)" stroke="url(#agGrad)" stroke-width="8" stroke-linecap="round"/>
+
+  <path d="M128 74L162 162H142L134 140H122L114 162H94L128 74Z" fill="#F8FAFC"/>
+  <path d="M128 104L124 124H132L128 104Z" fill="#181A24"/>
+
+  <circle cx="192" cy="192" r="28" fill="#181A24"/>
+  <circle cx="192" cy="192" r="19" fill="#23A55A"/>
+  <circle cx="186" cy="186" r="5" fill="#FFFFFF" fill-opacity="0.35"/>
+</svg>

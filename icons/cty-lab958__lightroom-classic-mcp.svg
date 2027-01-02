@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1D2E"/>
+      <stop offset="100%" stop-color="#06111C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#31A8FF"/>
+      <stop offset="100%" stop-color="#7FD1FF"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% outer margin: 13px inset -> 102x102 rounded square -->
+  <rect x="13" y="13" width="102" height="102" rx="22" fill="url(#bg)" stroke="#31A8FF" stroke-width="3.5"/>
+  <!-- Lr Typography -->
+  <text x="27" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#31A8FF" letter-spacing="-1">Lr</text>
+  <!-- Live AI Sparkle -->
+  <path d="M90 28 L93 36 L101 39 L93 42 L90 50 L87 42 L79 39 L87 36 Z" fill="#FFB347"/>
+  <!-- Develop Sliders -->
+  <line x1="28" y1="82" x2="100" y2="82" stroke="#244866" stroke-width="4" stroke-linecap="round"/>
+  <line x1="28" y1="82" x2="74" y2="82" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="74" cy="82" r="6" fill="#FFFFFF" stroke="#31A8FF" stroke-width="2.5"/>
+  <line x1="28" y1="98" x2="100" y2="98" stroke="#244866" stroke-width="4" stroke-linecap="round"/>
+  <line x1="28" y1="98" x2="52" y2="98" stroke="#FFB347" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="52" cy="98" r="6" fill="#FFFFFF" stroke="#FFB347" stroke-width="2.5"/>
+</svg>

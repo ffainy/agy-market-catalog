@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- 10% safe margin: content within 26..230 -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="#0F766E"/>
+  <rect x="34" y="34" width="188" height="188" rx="38" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- Top conductor node (Chief) -->
+  <circle cx="128" cy="82" r="22" fill="#F0FDFA"/>
+  <circle cx="128" cy="82" r="9" fill="#0F766E"/>
+  <!-- Dispatch lines -->
+  <path d="M128 104V132M128 132L76 156M128 132L180 156M128 132V162" stroke="#99F6E4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Three parallel persistent worker nodes -->
+  <rect x="54" y="158" width="44" height="36" rx="10" fill="#F0FDFA"/>
+  <rect x="106" y="162" width="44" height="36" rx="10" fill="#5EEAD4"/>
+  <rect x="158" y="158" width="44" height="36" rx="10" fill="#F0FDFA"/>
+  <!-- Checkmark on verified middle node -->
+  <path d="M120 180L126 186L138 174" stroke="#0F766E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Neon iMessage plugin logo">
+  <defs>
+    <radialGradient id="void-bg" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#1E0E06" />
+      <stop offset="58%" stop-color="#0E0602" />
+      <stop offset="100%" stop-color="#070301" />
+    </radialGradient>
+
+    <radialGradient id="ember-wash" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#FF7A1A" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#B83800" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#070301" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="ember-halation" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+    </filter>
+
+    <filter id="amber-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="spark-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <path
+      id="bubble-tube"
+      d="M 128 76
+         C 164 76, 192 97, 192 124
+         C 192 151, 164 172, 128 172
+         C 116 172, 105 170, 96 166
+         C 87 174, 77 179, 67 180
+         C 73 172, 74 163, 76 155
+         C 68 146, 64 136, 64 124
+         C 64 97, 92 76, 128 76 Z"
+    />
+  </defs>
+
+  <!-- Warm pitch-black rounded tile (~10% baked-in margin, crisp on Light & Dark themes) -->
+  <rect
+    x="26"
+    y="26"
+    width="204"
+    height="204"
+    rx="44"
+    fill="url(#void-bg)"
+    stroke="#FF7A1A"
+    stroke-width="3.5"
+  />
+  <rect
+    x="32"
+    y="32"
+    width="192"
+    height="192"
+    rx="38"
+    fill="url(#ember-wash)"
+    stroke="#B83800"
+    stroke-opacity="0.4"
+    stroke-width="1.25"
+  />
+
+  <!-- Speech bubble glass tube: ember halation -> amber glow -> crisp jacket -> white-hot filament -->
+  <use
+    href="#bubble-tube"
+    fill="none"
+    stroke="#B83800"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity="0.65"
+    filter="url(#ember-halation)"
+  />
+  <use
+    href="#bubble-tube"
+    fill="#160D08"
+    fill-opacity="0.55"
+    stroke="#FF7A1A"
+    stroke-width="9.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#amber-glow)"
+  />
+  <use
+    href="#bubble-tube"
+    fill="none"
+    stroke="#FFF3D6"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Minimal glowing message filament dots -->
+  <g filter="url(#amber-glow)">
+    <circle cx="105" cy="124" r="6" fill="#FF7A1A" />
+    <circle cx="128" cy="124" r="6" fill="#FF7A1A" />
+    <circle cx="151" cy="124" r="6" fill="#FF7A1A" />
+  </g>
+  <g>
+    <circle cx="105" cy="124" r="2.7" fill="#FFF3D6" />
+    <circle cx="128" cy="124" r="2.7" fill="#FFF3D6" />
+    <circle cx="151" cy="124" r="2.7" fill="#FFF3D6" />
+  </g>
+
+  <!-- Four-point Neon Christmas spark (✦) -->
+  <path
+    d="M 188 57 Q 189.6 70.4 203 72 Q 189.6 73.6 188 87 Q 186.4 73.6 173 72 Q 186.4 70.4 188 57 Z"
+    fill="#FF7A1A"
+    opacity="0.9"
+    filter="url(#spark-glow)"
+  />
+  <path
+    d="M 188 61 Q 189.1 70.9 199 72 Q 189.1 73.1 188 83 Q 186.9 73.1 177 72 Q 186.9 70.9 188 61 Z"
+    fill="#FFF3D6"
+  />
+</svg>

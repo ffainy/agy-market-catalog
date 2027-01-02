@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="hk-bg" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#2a2460"/>
+      <stop offset="68%" stop-color="#171436"/>
+      <stop offset="100%" stop-color="#100e26"/>
+    </radialGradient>
+    <linearGradient id="hk-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9b95f5"/>
+      <stop offset="52%" stop-color="#e896dc"/>
+      <stop offset="100%" stop-color="#edd5a2"/>
+    </linearGradient>
+    <linearGradient id="hk-star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6dc"/>
+      <stop offset="55%" stop-color="#edd5a2"/>
+      <stop offset="100%" stop-color="#d8b068"/>
+    </linearGradient>
+    <radialGradient id="hk-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e896dc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e896dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="102" fill="url(#hk-bg)" stroke="#6d64d4" stroke-width="5"/>
+  <circle cx="128" cy="128" r="91" fill="none" stroke="#edd5a2" stroke-opacity="0.72" stroke-width="2" stroke-dasharray="6 7"/>
+  <g transform="translate(128 128) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="88" ry="30" fill="none" stroke="url(#hk-ring)" stroke-width="3.5" stroke-opacity="0.92"/>
+  </g>
+  <circle cx="128" cy="128" r="46" fill="url(#hk-glow)"/>
+  <path d="M 106 80 A 50 50 0 1 0 162 162 A 40 40 0 1 1 106 80 Z" fill="#f4e6c6" fill-opacity="0.22"/>
+  <polygon points="128,62 141,115 194,128 141,141 128,194 115,141 62,128 115,115" fill="url(#hk-star)"/>
+  <polygon points="172,78 176,90 188,94 176,98 172,110 168,98 156,94 168,90" fill="#e896dc"/>
+  <circle cx="76" cy="166" r="4.5" fill="#98e0f5"/>
+  <circle cx="182" cy="166" r="3.2" fill="#f4dca8"/>
+</svg>

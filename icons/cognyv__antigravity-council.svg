@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <!-- Radial debate spokes -->
+  <g stroke="#6366F1" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round">
+    <line x1="64" y1="64" x2="64" y2="22" />
+    <line x1="64" y1="64" x2="96.8" y2="37.8" />
+    <line x1="64" y1="64" x2="104.9" y2="73.3" />
+    <line x1="64" y1="64" x2="82.2" y2="101.8" />
+    <line x1="64" y1="64" x2="45.8" y2="101.8" />
+    <line x1="64" y1="64" x2="23.1" y2="73.3" />
+    <line x1="64" y1="64" x2="31.2" y2="37.8" />
+  </g>
+
+  <!-- Round table outer & inner rings -->
+  <circle cx="64" cy="64" r="34" stroke="#6366F1" stroke-width="4" fill="#6366F1" fill-opacity="0.10" />
+  <circle cx="64" cy="64" r="24" stroke="#818CF8" stroke-width="1.75" stroke-dasharray="4 4" />
+
+  <!-- Seven advisor seats around the table -->
+  <g stroke="#1E1B4B" stroke-width="2">
+    <circle cx="64" cy="22" r="7" fill="#F59E0B" />
+    <circle cx="96.8" cy="37.8" r="7" fill="#14B8A6" />
+    <circle cx="104.9" cy="73.3" r="7" fill="#F43F5E" />
+    <circle cx="82.2" cy="101.8" r="7" fill="#6366F1" />
+    <circle cx="45.8" cy="101.8" r="7" fill="#10B981" />
+    <circle cx="23.1" cy="73.3" r="7" fill="#8B5CF6" />
+    <circle cx="31.2" cy="37.8" r="7" fill="#0EA5E9" />
+  </g>
+
+  <!-- High-contrast inner highlights on seat nodes -->
+  <g fill="#FFFFFF" fill-opacity="0.55">
+    <circle cx="62" cy="20" r="2" />
+    <circle cx="94.8" cy="35.8" r="2" />
+    <circle cx="102.9" cy="71.3" r="2" />
+    <circle cx="80.2" cy="99.8" r="2" />
+    <circle cx="43.8" cy="99.8" r="2" />
+    <circle cx="21.1" cy="71.3" r="2" />
+    <circle cx="29.2" cy="35.8" r="2" />
+  </g>
+
+  <!-- Central Chair nexus -->
+  <circle cx="64" cy="64" r="14" fill="#312E81" stroke="#E0E7FF" stroke-width="2" />
+  <polygon points="64,53 71,64 64,75 57,64" fill="#F59E0B" stroke="#FEF3C7" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="64" cy="64" r="2.5" fill="#1E1B4B" />
+</svg>

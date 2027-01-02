@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211913"/>
+      <stop offset="100%" stop-color="#100D0B"/>
+    </linearGradient>
+    <linearGradient id="spice" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#E8B873"/>
+      <stop offset="55%" stop-color="#E88740"/>
+      <stop offset="100%" stop-color="#A65522"/>
+    </linearGradient>
+    <linearGradient id="dune" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8BD96" stop-opacity=".9"/>
+      <stop offset="50%" stop-color="#8B5A32" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#2A2018"/>
+    </linearGradient>
+    <clipPath id="r"><rect x="18" y="18" width="220" height="220" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect x="18" y="18" width="220" height="220" fill="url(#bg)"/>
+    <!-- Concentric sandworm aperture geometry -->
+    <circle cx="148" cy="108" r="64" fill="none" stroke="#443328" stroke-width="2.5"/>
+    <circle cx="148" cy="108" r="52" fill="none" stroke="url(#spice)" stroke-width="5"/>
+    <circle cx="148" cy="108" r="37" fill="none" stroke="#D8BD96" stroke-width="2" stroke-dasharray="3 5" opacity=".75"/>
+    <circle cx="148" cy="108" r="24" fill="#100D0B" stroke="#E88740" stroke-width="2" opacity=".95"/>
+    <!-- Sweeping monolithic dune ridge -->
+    <path d="M 18 176 Q 76 144 132 162 Q 186 180 238 152 L 238 238 L 18 238 Z" fill="#15110E"/>
+    <path d="M 18 176 Q 76 144 132 162 Q 186 180 238 152" fill="none" stroke="url(#dune)" stroke-width="4" stroke-linecap="round"/>
+    <!-- Subtle Fremen blue point -->
+    <circle cx="72" cy="153" r="3.5" fill="#65C5F5"/>
+  </g>
+  <rect x="18" y="18" width="220" height="220" rx="44" fill="none" stroke="#443328" stroke-width="3"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Persistent System Prompt">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="40" y1="36" x2="94" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% transparent padding around a 102x102 rounded square -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bg)"/>
+  <rect x="14.5" y="14.5" width="99" height="99" rx="22.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
+  <!-- Terminal prompt chevron (>_) -->
+  <path d="M35 46 L53 62 L35 78" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="57" y1="78" x2="73" y2="78" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
+  <!-- Anchor / persistence lock ring on right -->
+  <circle cx="88" cy="48" r="10" fill="none" stroke="#34D399" stroke-width="6"/>
+  <line x1="88" y1="58" x2="88" y2="85" stroke="#34D399" stroke-width="6" stroke-linecap="round"/>
+  <path d="M77 77 C77 85 99 85 99 77" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round"/>
+</svg>

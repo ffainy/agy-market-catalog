@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="prismGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#64B5FF"/>
+      <stop offset="45%" stop-color="#C9A6FF"/>
+      <stop offset="78%" stop-color="#F59CD0"/>
+      <stop offset="100%" stop-color="#FFE399"/>
+    </linearGradient>
+    <radialGradient id="haloGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#64B5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0D1224" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="52" fill="url(#haloGrad)"/>
+  <path d="M64 14 C67 45 83 61 114 64 C83 67 67 83 64 114 C61 83 45 67 14 64 C45 61 61 45 64 14 Z" fill="url(#prismGrad)" stroke="#162040" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 34 C66 51 77 62 94 64 C77 66 66 77 64 94 C62 77 51 66 34 64 C51 62 62 51 64 34 Z" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="96" cy="32" r="4" fill="#FFE399"/>
+  <circle cx="32" cy="96" r="3.2" fill="#7CE8FF"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#311f4a"/>
+      <stop offset="100%" stop-color="#130c1d"/>
+    </linearGradient>
+    <linearGradient id="flower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7eb3"/>
+      <stop offset="100%" stop-color="#c6b3ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M40 24 A14 14 0 1 0 54 46 A11 11 0 1 1 40 24 Z" fill="#c6b3ff"/>
+  <g transform="translate(72, 74)">
+    <ellipse rx="10" ry="20" transform="rotate(0)" fill="url(#flower)"/>
+    <ellipse rx="10" ry="20" transform="rotate(72)" fill="url(#flower)"/>
+    <ellipse rx="10" ry="20" transform="rotate(144)" fill="url(#flower)"/>
+    <ellipse rx="10" ry="20" transform="rotate(216)" fill="url(#flower)"/>
+    <ellipse rx="10" ry="20" transform="rotate(288)" fill="url(#flower)"/>
+    <circle r="7" fill="#ffd47a"/>
+  </g>
+</svg>

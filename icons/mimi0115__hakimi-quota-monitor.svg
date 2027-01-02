@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="18" y1="18" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B8DEF"/>
+      <stop offset="52%" stop-color="#8B7CF6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="starGrad" x1="48" y1="44" x2="80" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute rounded cat-head silhouette with ~10% outer margin -->
+  <path d="M24 58 L20 26 C19.5 21.5 24 18.5 28 21 L49 34 C53.8 32.5 58.8 31.8 64 31.8 C69.2 31.8 74.2 32.5 79 34 L100 21 C104 18.5 108.5 21.5 108 26 L104 58 C108.5 64.8 111 72.5 111 80.5 C111 100.8 90 114 64 114 C38 114 17 100.8 17 80.5 C17 72.5 19.5 64.8 24 58 Z"
+        fill="url(#bgGrad)" stroke="#1E1B4B" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Inner cat ears -->
+  <path d="M28 45 L26 29 L41 38 Z" fill="#FDE2F3" opacity="0.92"/>
+  <path d="M100 45 L102 29 L87 38 Z" fill="#FDE2F3" opacity="0.92"/>
+  <!-- Gemini 4-point sparkle star in center -->
+  <path d="M64 47 C65.8 60.5 71.5 66.2 85 68 C71.5 69.8 65.8 75.5 64 89 C62.2 75.5 56.5 69.8 43 68 C56.5 66.2 62.2 60.5 64 47 Z"
+        fill="url(#starGrad)"/>
+  <!-- Tiny cute blush marks -->
+  <ellipse cx="38" cy="83" rx="6" ry="3.2" fill="#FDA4AF" opacity="0.82"/>
+  <ellipse cx="90" cy="83" rx="6" ry="3.2" fill="#FDA4AF" opacity="0.82"/>
+</svg>

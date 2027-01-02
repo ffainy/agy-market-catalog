@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-color-scheme: light) { .s { stroke: #1F1F1F; } }
+    @media (prefers-color-scheme: dark) { .s { stroke: #E6E6E6; } }
+  </style>
+  <path class="s" stroke="#E6E6E6" d="M5.75 3.75H11Q12 3.75 12.7 4.45L19.65 11.4C20.45 12.2 20.45 13.5 19.65 14.3L14.3 19.65C13.5 20.45 12.2 20.45 11.4 19.65L4.45 12.7Q3.75 12 3.75 11V5.75Q3.75 3.75 5.75 3.75Z"/>
+  <circle class="s" stroke="#E6E6E6" cx="8.2" cy="8.2" r="1.5"/>
+</svg>

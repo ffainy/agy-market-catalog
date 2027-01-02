@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="hm-b-bg" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c1733"/>
+      <stop offset="55%" stop-color="#110f22"/>
+      <stop offset="100%" stop-color="#0a0915"/>
+    </linearGradient>
+    <linearGradient id="hm-b-rim" x1="20" y1="20" x2="236" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7eb8ff" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#362b5c" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff85c0" stop-opacity="0.78"/>
+    </linearGradient>
+    <radialGradient id="hm-b-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b6eff" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#6b4ee6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#110f22" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hm-b-ear-l" x1="58" y1="52" x2="104" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b8e1ff"/>
+      <stop offset="100%" stop-color="#638eff"/>
+    </linearGradient>
+    <linearGradient id="hm-b-ear-r" x1="198" y1="52" x2="152" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#96a8ff"/>
+      <stop offset="100%" stop-color="#6952d6"/>
+    </linearGradient>
+    <linearGradient id="hm-b-top-l" x1="60" y1="80" x2="128" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8ac5ff"/>
+      <stop offset="100%" stop-color="#5869e0"/>
+    </linearGradient>
+    <linearGradient id="hm-b-top-r" x1="196" y1="80" x2="128" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#737dff"/>
+      <stop offset="100%" stop-color="#4c3eb8"/>
+    </linearGradient>
+    <linearGradient id="hm-b-bot-l" x1="62" y1="116" x2="128" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4e52c4"/>
+      <stop offset="100%" stop-color="#2b266e"/>
+    </linearGradient>
+    <linearGradient id="hm-b-bot-r" x1="194" y1="116" x2="128" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3f369e"/>
+      <stop offset="100%" stop-color="#211852"/>
+    </linearGradient>
+    <linearGradient id="hm-b-star-tl" x1="100" y1="98" x2="128" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a8e4ff"/>
+    </linearGradient>
+    <linearGradient id="hm-b-star-tr" x1="128" y1="98" x2="156" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dff4ff"/>
+      <stop offset="100%" stop-color="#96b2ff"/>
+    </linearGradient>
+    <linearGradient id="hm-b-star-bl" x1="100" y1="126" x2="128" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b8d9ff"/>
+      <stop offset="100%" stop-color="#797eff"/>
+    </linearGradient>
+    <linearGradient id="hm-b-star-br" x1="128" y1="126" x2="156" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd6eb"/>
+      <stop offset="100%" stop-color="#ffe08c"/>
+    </linearGradient>
+    <linearGradient id="hm-b-orbit-f" x1="40" y1="142" x2="216" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff7eb6" stop-opacity="0.18"/>
+      <stop offset="32%" stop-color="#ff85c0"/>
+      <stop offset="56%" stop-color="#fff4d6"/>
+      <stop offset="82%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="hm-b-orbit-b" x1="40" y1="142" x2="216" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7eb8ff" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#c4a7ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff85c0" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="hm-b-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="url(#hm-b-bg)" stroke="url(#hm-b-rim)" stroke-width="2.5"/>
+  <circle cx="128" cy="128" r="88" fill="url(#hm-b-aura)"/>
+  <!-- 后景轻盈轨道 -->
+  <path d="M 40 132 A 90 28 0 0 1 216 132" transform="rotate(-24 128 132)" stroke="url(#hm-b-orbit-b)" stroke-width="3" stroke-linecap="round"/>
+  <!-- 6块对称几何切面猫首晶盾（顶部立体猫耳，下端优雅收尖） -->
+  <path d="M 65 50 L 104 78 L 58 114 Z" fill="url(#hm-b-ear-l)"/>
+  <path d="M 191 50 L 152 78 L 198 114 Z" fill="url(#hm-b-ear-r)"/>
+  <path d="M 104 78 L 128 73 L 128 128 L 58 114 Z" fill="url(#hm-b-top-l)"/>
+  <path d="M 152 78 L 128 73 L 128 128 L 198 114 Z" fill="url(#hm-b-top-r)"/>
+  <path d="M 58 114 L 128 128 L 128 206 L 78 164 Z" fill="url(#hm-b-bot-l)"/>
+  <path d="M 198 114 L 128 128 L 128 206 L 178 164 Z" fill="url(#hm-b-bot-r)"/>
+  <!-- 晶盾微光轮廓与棱线 -->
+  <path d="M 65 50 L 104 78 L 128 73 L 152 78 L 191 50 L 198 114 L 178 164 L 128 206 L 78 164 L 58 114 Z" stroke="#c7d8ff" stroke-opacity="0.48" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 58 114 L 128 128 L 198 114 M 128 73 L 128 206 M 104 78 L 128 128 L 152 78" stroke="#d9e5ff" stroke-opacity="0.22" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- 盾心四象限四角星芒 -->
+  <path d="M 128 96 C 128 114 116 126 98 126 L 128 126 Z" fill="url(#hm-b-star-tl)"/>
+  <path d="M 128 96 C 128 114 140 126 158 126 L 128 126 Z" fill="url(#hm-b-star-tr)"/>
+  <path d="M 98 126 C 116 126 128 138 128 156 L 128 126 Z" fill="url(#hm-b-star-bl)"/>
+  <path d="M 158 126 C 140 126 128 138 128 156 L 128 126 Z" fill="url(#hm-b-star-br)"/>
+  <path d="M 128 96 C 128 114 140 126 158 126 C 140 126 128 138 128 156 C 128 138 116 126 98 126 C 116 126 128 114 128 96 Z" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- 前景斜掠发光星轨 -->
+  <g filter="url(#hm-b-glow)" transform="rotate(-24 128 132)">
+    <path d="M 216 132 A 90 28 0 0 1 40 132" stroke="#ff85c0" stroke-opacity="0.28" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 216 132 A 90 28 0 0 1 40 132" stroke="url(#hm-b-orbit-f)" stroke-width="3.8" stroke-linecap="round"/>
+  </g>
+  <!-- 异色瞳彩蛋：左樱粉 × 右琥珀金极简小星 -->
+  <path d="M 56 174 C 56 180 60 184 66 184 C 60 184 56 188 56 194 C 56 188 52 184 46 184 C 52 184 56 180 56 174 Z" fill="#ff7eb6"/>
+  <path d="M 198 174 C 198 180 202 184 208 184 C 202 184 198 188 198 194 C 198 188 194 184 188 184 C 194 184 198 180 198 174 Z" fill="#ffd166"/>
+</svg>

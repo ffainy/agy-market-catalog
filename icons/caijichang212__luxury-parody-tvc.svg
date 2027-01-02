@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="obsidianBg" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1C23"/>
+      <stop offset="50%" stop-color="#0D0E12"/>
+      <stop offset="100%" stop-color="#07080A"/>
+    </linearGradient>
+    <linearGradient id="goldPrimary" x1="40" y1="36" x2="216" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="35%" stop-color="#E5C158"/>
+      <stop offset="70%" stop-color="#B88928"/>
+      <stop offset="100%" stop-color="#7D5914"/>
+    </linearGradient>
+    <linearGradient id="goldSubtle" x1="64" y1="64" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6DC8B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#9B711E" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="lightSweep" x1="36" y1="36" x2="204" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Safe-zone outer obsidian plaque (>=10.9% margin on all sides: 28px inset on 256px canvas) -->
+  <rect x="28" y="28" width="200" height="200" rx="42" fill="url(#obsidianBg)" stroke="url(#goldPrimary)" stroke-width="4"/>
+  <rect x="36" y="36" width="184" height="184" rx="35" stroke="url(#goldSubtle)" stroke-width="1.2" stroke-dasharray="3 5"/>
+
+  <!-- 35mm film sprocket accents on left & right rails -->
+  <g fill="url(#goldSubtle)">
+    <rect x="44" y="76" width="7" height="12" rx="2"/>
+    <rect x="44" y="102" width="7" height="12" rx="2"/>
+    <rect x="44" y="142" width="7" height="12" rx="2"/>
+    <rect x="44" y="168" width="7" height="12" rx="2"/>
+    <rect x="205" y="76" width="7" height="12" rx="2"/>
+    <rect x="205" y="102" width="7" height="12" rx="2"/>
+    <rect x="205" y="142" width="7" height="12" rx="2"/>
+    <rect x="205" y="168" width="7" height="12" rx="2"/>
+  </g>
+
+  <!-- Director cinema viewfinder brackets -->
+  <g stroke="url(#goldPrimary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 76 V62 H76"/>
+    <path d="M194 76 V62 H180"/>
+    <path d="M62 180 V194 H76"/>
+    <path d="M194 180 V194 H180"/>
+  </g>
+
+  <!-- 35mm shutter aperture ring -->
+  <circle cx="128" cy="132" r="54" stroke="url(#goldPrimary)" stroke-width="3.5"/>
+  <circle cx="128" cy="132" r="44" stroke="url(#goldSubtle)" stroke-width="1.5"/>
+
+  <!-- 6 geometric aperture blades forming negative-space hexagon -->
+  <g stroke="url(#goldSubtle)" stroke-width="2" stroke-linecap="round">
+    <line x1="128" y1="78" x2="162" y2="112"/>
+    <line x1="175" y1="105" x2="162" y2="152"/>
+    <line x1="175" y1="159" x2="128" y2="172"/>
+    <line x1="128" y1="186" x2="94" y2="152"/>
+    <line x1="81" y1="159" x2="94" y2="112"/>
+    <line x1="81" y1="105" x2="128" y2="92"/>
+  </g>
+
+  <!-- Luxury crown emblem nested in top-center & aperture focal diamond -->
+  <path d="M104 72 L113 54 L128 66 L143 54 L152 72 Z" fill="url(#goldPrimary)"/>
+  <circle cx="113" cy="50" r="2.6" fill="#FFF0B8"/>
+  <circle cx="128" cy="46" r="3.2" fill="#FFF0B8"/>
+  <circle cx="143" cy="50" r="2.6" fill="#FFF0B8"/>
+
+  <!-- Center negative-space luxury prism / chalice inside aperture -->
+  <path d="M128 106 L148 132 L128 158 L108 132 Z" fill="url(#goldPrimary)" fill-opacity="0.16" stroke="url(#goldPrimary)" stroke-width="2.8" stroke-linejoin="round"/>
+  <circle cx="128" cy="132" r="6" fill="#FFF0B8"/>
+
+  <!-- 45-degree luxury specular sweep overlay -->
+  <path d="M40 70 C40 46 46 40 70 40 H164 L64 184 V70 Z" fill="url(#lightSweep)"/>
+</svg>

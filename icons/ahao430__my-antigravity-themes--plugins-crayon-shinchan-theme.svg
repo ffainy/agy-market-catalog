@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#223b3e"/>
+      <stop offset="100%" stop-color="#0f1819"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#ffd452" stroke-opacity="0.7" stroke-width="2.5"/>
+
+  <!-- Fluffy white cloud / Shiro-inspired silhouette -->
+  <path d="M40 84 C32 84 28 77 33 71 C32 63 40 57 48 60 C52 51 66 51 71 59 C80 56 89 62 88 71 C94 75 91 84 82 84 Z" fill="#f5f4ec" opacity="0.94"/>
+  <!-- Cute sleepy dots on cloud/puppy -->
+  <circle cx="56" cy="72" r="2.2" fill="#162628"/>
+  <circle cx="68" cy="72" r="2.2" fill="#162628"/>
+  <circle cx="62" cy="75.5" r="2" fill="#ff7d7d"/>
+
+  <!-- Iconic Shin-chan pajama geometric trio -->
+  <circle cx="40" cy="40" r="8.5" fill="#7be3d6"/>
+  <polygon points="66,28 76,46 56,46" fill="#ffd452"/>
+  <rect x="82" y="34" width="15" height="15" rx="3" transform="rotate(14 89.5 41.5)" fill="#ff7d7d"/>
+
+  <!-- Playful doodle stars -->
+  <path d="M36 96 L37.3 99.2 L40.5 100.5 L37.3 101.8 L36 105 L34.7 101.8 L31.5 100.5 L34.7 99.2 Z" fill="#ffd452"/>
+  <circle cx="92" cy="95" r="2" fill="#7be3d6" opacity="0.9"/>
+</svg>

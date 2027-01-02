@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Clean high-contrast stacked-layers + anvil/proof mark with ~12% outer padding -->
+  <rect x="16" y="16" width="96" height="96" rx="22" fill="#18181B" stroke="#F59E0B" stroke-width="4"/>
+  <!-- Bottom foundation layer -->
+  <path d="M36 82L64 96L92 82" stroke="#F59E0B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Middle verification layer -->
+  <path d="M36 66L64 80L92 66" stroke="#FBBF24" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top precision diamond / proof cap -->
+  <path d="M64 32L92 48L64 64L36 48L64 32Z" fill="#F59E0B" stroke="#FEF3C7" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Subtle verification checkmark inside top face -->
+  <path d="M55 48.5L61.5 54.5L74 42.5" stroke="#18181B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

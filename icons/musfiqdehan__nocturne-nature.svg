@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <!-- Emblem night sky -->
+    <linearGradient id="sky" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#070f11"/>
+      <stop offset="48%" stop-color="#132926"/>
+      <stop offset="76%" stop-color="#19342f"/>
+      <stop offset="100%" stop-color="#0a1413"/>
+    </linearGradient>
+
+    <!-- Soft atmospheric moonlight behind crescent -->
+    <radialGradient id="moonHalo" cx="63%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#e5f2ea" stop-opacity="0.42"/>
+      <stop offset="35%" stop-color="#88c49e" stop-opacity="0.16"/>
+      <stop offset="75%" stop-color="#3e6b5e" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0a1413" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Crescent moon fill -->
+    <linearGradient id="moonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfdf9"/>
+      <stop offset="65%" stop-color="#e2eee6"/>
+      <stop offset="100%" stop-color="#b7d4c4"/>
+    </linearGradient>
+
+    <!-- Lake water gradient -->
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#183430"/>
+      <stop offset="45%" stop-color="#0f201e"/>
+      <stop offset="100%" stop-color="#08100f"/>
+    </linearGradient>
+
+    <!-- Subtle moonlight pool on lake -->
+    <radialGradient id="lakeGlow" cx="62%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#cfe8da" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#79b09a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08100f" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Firefly bioluminescent glow -->
+    <radialGradient id="firefly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4b8" stop-opacity="0.98"/>
+      <stop offset="38%" stop-color="#e5be73" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e5be73" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Outer metallic-sage emblem rim (reads cleanly on both light & dark themes) -->
+    <linearGradient id="rimGrad" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#a8d8ba"/>
+      <stop offset="48%" stop-color="#6ca385"/>
+      <stop offset="100%" stop-color="#35574a"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow / subtle border contrast on light backgrounds -->
+    <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a6cfc0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a6cfc0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a6cfc0" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="badgeClip">
+      <circle cx="128" cy="128" r="98"/>
+    </clipPath>
+  </defs>
+
+  <!-- Subtle outer ring anchor (10% transparent margin preserved around r=102) -->
+  <circle cx="128" cy="128" r="102" fill="#0b1211"/>
+
+  <!-- Clipped nocturnal nature scene -->
+  <g clip-path="url(#badgeClip)">
+    <!-- Sky & Moonlit Halo -->
+    <rect x="26" y="26" width="204" height="204" fill="url(#sky)"/>
+    <rect x="26" y="26" width="204" height="204" fill="url(#moonHalo)"/>
+
+    <!-- Crisp Starfield -->
+    <circle cx="72" cy="74" r="1.6" fill="#eef6f0" opacity="0.85"/>
+    <circle cx="96" cy="56" r="1.2" fill="#dcebf7" opacity="0.72"/>
+    <circle cx="118" cy="70" r="2.0" fill="#fff6df" opacity="0.92"/>
+    <circle cx="118" cy="70" r="5.2" fill="#fff6df" opacity="0.16"/>
+    <circle cx="196" cy="84" r="1.5" fill="#e6f4ec" opacity="0.78"/>
+    <circle cx="182" cy="58" r="1.1" fill="#dcebf7" opacity="0.65"/>
+    <circle cx="62" cy="102" r="1.1" fill="#eef6f0" opacity="0.58"/>
+    <circle cx="138" cy="48" r="1.0" fill="#eef6f0" opacity="0.60"/>
+
+    <!-- Soft Wispy Night Cloud Ribbon -->
+    <path d="M46 106 C74 96 108 100 136 94 C162 88 188 94 214 104 C188 112 158 108 130 112 C98 116 70 114 46 106 Z" fill="#3a6359" opacity="0.24"/>
+
+    <!-- Graceful Luminous Crescent Moon -->
+    <path d="M161 59 A23 23 0 1 0 183 88 A18.5 18.5 0 1 1 161 59 Z" fill="url(#moonGrad)"/>
+
+    <!-- Distant Alpine Mountain Range -->
+    <path d="M26 160 L26 138 C48 124 66 108 86 112 C106 116 122 134 142 130 C162 126 180 104 202 108 C214 110 222 116 230 122 L230 160 Z" fill="#1e3a35"/>
+    <!-- Subtle Moonlit Ridge Rim -->
+    <path d="M26 138 C48 124 66 108 86 112 C106 116 122 134 142 130 C162 126 180 104 202 108 C214 110 222 116 230 122" fill="none" stroke="#85bca4" stroke-width="1.2" opacity="0.34"/>
+
+    <!-- Valley Mist Band -->
+    <rect x="26" y="132" width="204" height="24" fill="url(#mistBand)"/>
+
+    <!-- Midground Mountain Slope -->
+    <path d="M26 164 L26 146 C54 136 82 142 110 150 C138 156 164 146 192 134 C208 128 220 132 230 138 L230 164 Z" fill="#122421"/>
+
+    <!-- Tranquil Alpine Lake -->
+    <rect x="26" y="156" width="204" height="74" fill="url(#lake)"/>
+    <rect x="26" y="156" width="204" height="74" fill="url(#lakeGlow)"/>
+
+    <!-- Mirrored Mountain Shadow in Water -->
+    <path d="M26 156 L230 156 L230 176 C202 184 176 172 146 168 C114 164 88 180 56 172 C42 168 32 166 26 168 Z" fill="#091513" opacity="0.52"/>
+
+    <!-- Soft Curved Moonlight Water Ripples -->
+    <path d="M144 166 Q160 164.5 176 166" fill="none" stroke="#dfefe6" stroke-width="2.1" stroke-linecap="round" opacity="0.72"/>
+    <path d="M138 175 Q158 173.5 178 175" fill="none" stroke="#cfe6da" stroke-width="1.9" stroke-linecap="round" opacity="0.58"/>
+    <path d="M145 184 Q161 182.8 177 184" fill="none" stroke="#b5d6c7" stroke-width="1.7" stroke-linecap="round" opacity="0.46"/>
+    <path d="M134 193 Q156 191.8 174 193" fill="none" stroke="#9ec4b5" stroke-width="1.5" stroke-linecap="round" opacity="0.34"/>
+    <path d="M148 202 Q161 201 174 202" fill="none" stroke="#8ab5a5" stroke-width="1.3" stroke-linecap="round" opacity="0.26"/>
+
+    <!-- Organic Evergreen Silhouettes (Left Shore) -->
+    <!-- Tall Spruce Left-1 -->
+    <path d="M62 114 Q65 123 73 130 Q68 131 66 131 Q74 139 81 146 Q74 147 70 147 Q80 156 88 164 Q79 165 73 165 Q84 175 93 184 Q79 186 67 185 L67 210 L57 210 L57 185 Q45 186 31 184 Q40 175 51 165 Q45 165 36 164 Q44 156 54 147 Q50 147 43 146 Q50 139 58 131 Q56 131 51 130 Q59 123 62 114 Z" fill="#091210"/>
+    <!-- Mid Spruce Left-2 -->
+    <path d="M95 130 Q97 137 104 143 Q100 144 98 144 Q105 151 111 158 Q105 159 101 159 Q109 167 116 175 Q106 176 99 175 L99 196 L91 196 L91 175 Q84 176 74 175 Q81 167 89 159 Q85 159 79 158 Q85 151 92 144 Q90 144 86 143 Q93 137 95 130 Z" fill="#0c1816"/>
+
+    <!-- Organic Evergreen Silhouettes (Right Shore) -->
+    <path d="M204 118 Q207 127 215 134 Q210 135 208 135 Q216 143 224 151 Q216 152 212 152 Q221 162 230 170 L230 210 L199 210 L199 184 Q187 185 174 183 Q183 174 193 165 Q187 165 179 164 Q187 156 196 148 Q192 148 186 147 Q193 140 200 132 Q198 132 193 131 Q201 124 204 118 Z" fill="#091210"/>
+
+    <!-- Organic Foreground Shore & Botanical Silhouette Curve -->
+    <path d="M26 184 C58 180 92 188 122 204 C138 212 162 216 192 204 C208 198 220 194 230 194 L230 230 L26 230 Z" fill="#060c0b"/>
+
+    <!-- Delicate Botanical Fern Sprig & Lakeside Reeds (Bottom-Left) -->
+    <g fill="none" stroke="#88c49e" stroke-linecap="round" opacity="0.72">
+      <path d="M58 214 Q74 190 98 176" stroke-width="2.0"/>
+      <path d="M68 202 Q64 194 60 192" stroke-width="1.6"/>
+      <path d="M74 196 Q70 187 67 184" stroke-width="1.5"/>
+      <path d="M81 189 Q78 181 75 178" stroke-width="1.4"/>
+      <path d="M88 183 Q86 177 84 175" stroke-width="1.3"/>
+      <path d="M71 200 Q79 200 84 202" stroke-width="1.6"/>
+      <path d="M77 193 Q85 193 90 195" stroke-width="1.5"/>
+      <path d="M84 186 Q91 186 95 188" stroke-width="1.4"/>
+    </g>
+
+    <!-- Warm Bioluminescent Fireflies -->
+    <g>
+      <circle cx="114" cy="146" r="13" fill="url(#firefly)"/>
+      <circle cx="114" cy="146" r="2.6" fill="#fff7cc"/>
+      <circle cx="184" cy="144" r="10.5" fill="url(#firefly)"/>
+      <circle cx="184" cy="144" r="2.1" fill="#fff7cc"/>
+      <circle cx="128" cy="178" r="9" fill="url(#firefly)"/>
+      <circle cx="128" cy="178" r="1.8" fill="#fff7cc"/>
+    </g>
+  </g>
+
+  <!-- Crisp High-Contrast Emblem Ring & Subtle Inner Hairline -->
+  <circle cx="128" cy="128" r="99" fill="none" stroke="url(#rimGrad)" stroke-width="5.5"/>
+  <circle cx="128" cy="128" r="95" fill="none" stroke="#e2ebe5" stroke-width="1" opacity="0.22"/>
+</svg>

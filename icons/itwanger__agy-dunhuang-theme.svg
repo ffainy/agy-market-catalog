@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="cinnabar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2674A"/>
+      <stop offset="100%" stop-color="#B53822"/>
+    </linearGradient>
+    <linearGradient id="celadon" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3E7A6E"/>
+      <stop offset="100%" stop-color="#76B5A6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0C770"/>
+      <stop offset="100%" stop-color="#C48E38"/>
+    </linearGradient>
+  </defs>
+  <!-- Circular medallion ring with ~10% safe margin -->
+  <circle cx="64" cy="64" r="50" fill="#231A14" stroke="url(#gold)" stroke-width="3.2"/>
+  <circle cx="64" cy="64" r="43.5" fill="none" stroke="url(#gold)" stroke-width="1" stroke-opacity="0.55"/>
+  <!-- Sweeping Dunhuang celadon silk cloud arc -->
+  <path d="M24 76 C36 58, 52 54, 68 62 C82 69, 94 64, 104 48 C97 69, 82 77, 65 71 C50 65, 37 69, 24 76 Z" fill="url(#celadon)" opacity="0.9"/>
+  <!-- Sweeping cinnabar apsara ribbon -->
+  <path d="M22 61 C36 38, 60 36, 78 49 C90 58, 99 54, 107 41 C100 60, 86 67, 71 57 C55 46, 38 48, 22 61 Z" fill="url(#cinnabar)"/>
+  <!-- Dunhuang lotus petals -->
+  <g transform="translate(64,70)">
+    <path d="M0 -24 C8 -14, 9 -2, 0 8 C-9 -2, -8 -14, 0 -24 Z" fill="url(#gold)"/>
+    <path d="M-4 6 C-16 0, -22 -10, -21 -19 C-11 -15, -5 -6, -4 6 Z" fill="url(#cinnabar)"/>
+    <path d="M4 6 C16 0, 22 -10, 21 -19 C11 -15, 5 -6, 4 6 Z" fill="url(#cinnabar)"/>
+    <path d="M-7 10 C-21 9, -30 2, -32 -7 C-20 -7, -11 -1, -7 10 Z" fill="url(#celadon)"/>
+    <path d="M7 10 C21 9, 30 2, 32 -7 C20 -7, 11 -1, 7 10 Z" fill="url(#celadon)"/>
+    <circle cx="0" cy="-4" r="3.5" fill="#FDF6E8"/>
+    <path d="M-18 14 Q0 21 18 14" fill="none" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

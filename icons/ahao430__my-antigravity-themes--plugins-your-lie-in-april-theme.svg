@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d3054"/>
+      <stop offset="100%" stop-color="#0f1728"/>
+    </linearGradient>
+    <linearGradient id="violinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce4a1"/>
+      <stop offset="55%" stop-color="#e5aa52"/>
+      <stop offset="100%" stop-color="#a86a2a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#7ec4ff" stroke-opacity="0.68" stroke-width="2.5"/>
+
+  <!-- Subtle starry arc -->
+  <path d="M26 78 C46 38 78 28 100 36" fill="none" stroke="#7ec4ff" stroke-width="1.6" stroke-opacity="0.55" stroke-linecap="round"/>
+
+  <!-- Stylized miniature piano keys along lower edge of badge interior -->
+  <g transform="translate(30, 88)" opacity="0.9">
+    <rect x="0" y="0" width="68" height="14" rx="2.5" fill="#eef4fc"/>
+    <line x1="9.7" y1="0" x2="9.7" y2="14" stroke="#142038" stroke-width="1"/>
+    <line x1="19.4" y1="0" x2="19.4" y2="14" stroke="#142038" stroke-width="1"/>
+    <line x1="29.1" y1="0" x2="29.1" y2="14" stroke="#142038" stroke-width="1"/>
+    <line x1="38.8" y1="0" x2="38.8" y2="14" stroke="#142038" stroke-width="1"/>
+    <line x1="48.5" y1="0" x2="48.5" y2="14" stroke="#142038" stroke-width="1"/>
+    <line x1="58.2" y1="0" x2="58.2" y2="14" stroke="#142038" stroke-width="1"/>
+    <rect x="6.7" y="0" width="5.8" height="8.5" rx="1" fill="#142038"/>
+    <rect x="16.4" y="0" width="5.8" height="8.5" rx="1" fill="#142038"/>
+    <rect x="35.8" y="0" width="5.8" height="8.5" rx="1" fill="#142038"/>
+    <rect x="45.5" y="0" width="5.8" height="8.5" rx="1" fill="#142038"/>
+    <rect x="55.2" y="0" width="5.8" height="8.5" rx="1" fill="#142038"/>
+  </g>
+
+  <!-- Stylized golden violin tilted gracefully -->
+  <g transform="translate(60, 56) rotate(-26)">
+    <!-- Neck & scroll -->
+    <rect x="-2" y="-32" width="4" height="22" rx="1.5" fill="#142038" stroke="#fad97f" stroke-width="0.9"/>
+    <circle cx="0" cy="-34" r="3.4" fill="url(#violinGrad)"/>
+    <!-- Body -->
+    <path d="M0 -13 C-8 -13 -11 -7 -9 -2 C-7 1 -7 4 -10 7 C-14 11 -13 21 -5 23 L5 23 C13 21 14 11 10 7 C7 4 7 1 9 -2 C11 -7 8 -13 0 -13 Z" fill="url(#violinGrad)" stroke="#142038" stroke-width="1.2"/>
+    <!-- Tailpiece & f-hole suggestions -->
+    <rect x="-2.2" y="12" width="4.4" height="9" rx="1" fill="#142038"/>
+    <path d="M-5.5 2 C-6.5 6 -4.5 9 -5.5 12" fill="none" stroke="#142038" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M5.5 2 C6.5 6 4.5 9 5.5 12" fill="none" stroke="#142038" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tilted violin bow -->
+  <line x1="36" y1="68" x2="91" y2="36" stroke="#eef4fc" stroke-width="2" stroke-linecap="round" opacity="0.92"/>
+
+  <!-- Drifting April sakura petal -->
+  <g transform="translate(86, 62) rotate(28)">
+    <path d="M0 -9 C-5.5 -6 -6.5 2.5 0 9 C6.5 2.5 5.5 -6 0 -9 Z" fill="#f7a8c4"/>
+    <path d="M0 -9 L-1.2 -5.5 L0 -4 L1.2 -5.5 Z" fill="#142038" opacity="0.35"/>
+  </g>
+
+  <!-- Crisp starlight sparkle -->
+  <path d="M36 37 L37.5 41 L41.5 42.5 L37.5 44 L36 48 L34.5 44 L30.5 42.5 L34.5 41 Z" fill="#fad97f"/>
+  <circle cx="94" cy="46" r="1.8" fill="#7ec4ff" opacity="0.9"/>
+</svg>

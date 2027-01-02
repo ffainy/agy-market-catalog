@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33242c"/>
+      <stop offset="100%" stop-color="#1c1519"/>
+    </linearGradient>
+    <linearGradient id="beretGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffafa"/>
+      <stop offset="100%" stop-color="#e5d7dc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#f2a7b5" stroke-opacity="0.65" stroke-width="2.5"/>
+
+  <!-- Subtle warm aura behind beret -->
+  <ellipse cx="64" cy="60" rx="34" ry="22" fill="#f2a7b5" opacity="0.16"/>
+
+  <!-- Iconic tilted white beret -->
+  <g transform="translate(64, 57) rotate(-14)">
+    <!-- Beret stem -->
+    <rect x="-2.2" y="-23" width="4.4" height="7" rx="2" fill="#e5d7dc"/>
+    <!-- Soft dome body -->
+    <path d="M-31 4 C-31 -14 -14 -19 2 -19 C19 -19 32 -12 31 3 C30 12 18 14 0 14 C-18 14 -31 11 -31 4 Z" fill="url(#beretGrad)"/>
+    <!-- Subtle underside shadow & rim band -->
+    <path d="M-24 10 C-15 16 15 16 24 10 C22 16 12 19 0 19 C-12 19 -22 16 -24 10 Z" fill="#c9b3bb" opacity="0.88"/>
+    <path d="M-25 8 C-14 13 14 13 25 8" fill="none" stroke="#f2a7b5" stroke-width="1.6" stroke-opacity="0.55" stroke-linecap="round"/>
+  </g>
+
+  <!-- Two drifting warm blush-coral sakura petals -->
+  <g transform="translate(46, 86) rotate(-26)">
+    <path d="M0 -9 C-6 -6 -7 3 0 9 C7 3 6 -6 0 -9 Z" fill="#f2a7b5"/>
+    <path d="M0 -9 L-1.4 -5.5 L0 -4 L1.4 -5.5 Z" fill="#251b21" opacity="0.35"/>
+  </g>
+  <g transform="translate(79, 89) rotate(32) scale(0.82)">
+    <path d="M0 -9 C-6 -6 -7 3 0 9 C7 3 6 -6 0 -9 Z" fill="#f8c6cf"/>
+    <path d="M0 -9 L-1.4 -5.5 L0 -4 L1.4 -5.5 Z" fill="#251b21" opacity="0.32"/>
+  </g>
+
+  <!-- Tiny warm dusk sparkles -->
+  <path d="M91 37 L92.3 40.3 L95.6 41.6 L92.3 42.9 L91 46.2 L89.7 42.9 L86.4 41.6 L89.7 40.3 Z" fill="#f7cb88"/>
+  <circle cx="34" cy="39" r="1.8" fill="#f8c6cf" opacity="0.85"/>
+  <circle cx="62" cy="96" r="1.6" fill="#f7eff1" opacity="0.8"/>
+</svg>

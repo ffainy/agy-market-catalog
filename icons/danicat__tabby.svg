@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <filter id="tabby-sticker-halo" x="-15%" y="-15%" width="130%" height="130%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4" result="expanded"/>
+      <feFlood flood-color="#FFFBF5" result="haloColor"/>
+      <feComposite in="haloColor" in2="expanded" operator="in" result="whiteRim"/>
+      <feMerge>
+        <feMergeNode in="whiteRim"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#tabby-sticker-halo)">
+    <!-- Centered 3-Column Pastel Kanban Board -->
+    <rect x="13" y="16" width="102" height="96" rx="16" fill="#FDBA74" stroke="#4A355E" stroke-width="5.2" stroke-linejoin="round"/>
+    <rect x="21" y="24" width="86" height="80" rx="10" fill="#FFFBF5" stroke="#4A355E" stroke-width="3.6" stroke-linejoin="round"/>
+
+    <!-- Column dividers peeking top & bottom behind the centered stamp -->
+    <line x1="49.5" y1="26" x2="49.5" y2="102" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="78.5" y1="26" x2="78.5" y2="102" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Pastel Kanban cards peeking out cleanly around all 4 edges behind the cat stamp -->
+    <rect x="25.5" y="29" width="19.5" height="26" rx="4.5" fill="#C7D2FE" stroke="#4A355E" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="25.5" y="75" width="19.5" height="24" rx="4.5" fill="#FDA4AF" stroke="#4A355E" stroke-width="3" stroke-linejoin="round"/>
+
+    <rect x="54.2" y="29" width="19.6" height="22" rx="4.5" fill="#FEF08A" stroke="#4A355E" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="54.2" y="77" width="19.6" height="22" rx="4.5" fill="#FEF08A" stroke="#4A355E" stroke-width="3" stroke-linejoin="round"/>
+
+    <rect x="83" y="29" width="19.5" height="27" rx="4.5" fill="#86EFAC" stroke="#4A355E" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="83" y="76" width="19.5" height="23" rx="4.5" fill="#C7D2FE" stroke="#4A355E" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Centered Stacked Orange Tabby Cat Stamp (with crisp Cream lift-off rim over the board) -->
+    <g transform="translate(64, 65)">
+      <!-- Cream lift-off halo separating the stamp cleanly from the cards behind -->
+      <path d="M-24 -15 L-28 -36 L-9 -25 C-3 -26.5 3 -26.5 9 -25 L28 -36 L24 -15 C29 -10 31 -3 30 4 C29 19 17 28 0 28 C-17 28 -29 19 -30 4 C-31 -3 -29 -10 -24 -15 Z" fill="#FFFBF5" stroke="#FFFBF5" stroke-width="11" stroke-linejoin="round"/>
+
+      <!-- Main Orange Tabby Cat Stamp fill -->
+      <path d="M-24 -15 L-28 -36 L-9 -25 C-3 -26.5 3 -26.5 9 -25 L28 -36 L24 -15 C29 -10 31 -3 30 4 C29 19 17 28 0 28 C-17 28 -29 19 -30 4 C-31 -3 -29 -10 -24 -15 Z" fill="#FDBA74"/>
+
+      <!-- Strawberry inner ears -->
+      <path d="M-21 -18 L-23 -30 L-12 -23.5 Z" fill="#FDA4AF"/>
+      <path d="M21 -18 L23 -30 L12 -23.5 Z" fill="#FDA4AF"/>
+
+      <!-- Cream lower muzzle -->
+      <path d="M-27 6 C-22 -1 -11 -1 0 -1 C11 -1 22 -1 27 6 C24 19 13 26.5 0 26.5 C-13 26.5 -24 19 -27 6 Z" fill="#FFFBF5"/>
+
+      <!-- Tabby forehead & cheek stripes -->
+      <path d="M0 -25 L0 -13" stroke="#E0863B" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M-8 -23.5 L-6.5 -14.5" stroke="#E0863B" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M8 -23.5 L6.5 -14.5" stroke="#E0863B" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M-28 -4 L-20 -2.5" stroke="#E0863B" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M28 -4 L20 -2.5" stroke="#E0863B" stroke-width="3.2" stroke-linecap="round"/>
+
+      <!-- Crisp unbroken Warm Plum Ink outer stamp outline -->
+      <path d="M-24 -15 L-28 -36 L-9 -25 C-3 -26.5 3 -26.5 9 -25 L28 -36 L24 -15 C29 -10 31 -3 30 4 C29 19 17 28 0 28 C-17 28 -29 19 -30 4 C-31 -3 -29 -10 -24 -15 Z" stroke="#4A355E" stroke-width="4.8" stroke-linejoin="round"/>
+
+      <!-- Rosy cheeks -->
+      <ellipse cx="-16.5" cy="11" rx="5.2" ry="3" fill="#FDA4AF"/>
+      <ellipse cx="16.5" cy="11" rx="5.2" ry="3" fill="#FDA4AF"/>
+
+      <!-- Happy =^.^= eyes -->
+      <path d="M-16 3 L-11 -3 L-6 3" stroke="#4A355E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6 3 L11 -3 L16 3" stroke="#4A355E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Tiny Strawberry nose & :3 mouth -->
+      <ellipse cx="0" cy="6.5" rx="2.6" ry="1.8" fill="#FDA4AF"/>
+      <path d="M-5.5 11 Q-2.8 14.5 0 11.2 Q2.8 14.5 5.5 11" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Whiskers -->
+      <line x1="-35" y1="2" x2="-26" y2="3.5" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="-35" y1="9.5" x2="-26" y2="9" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="26" y1="3.5" x2="35" y2="2" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="26" y1="9" x2="35" y2="9.5" stroke="#4A355E" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

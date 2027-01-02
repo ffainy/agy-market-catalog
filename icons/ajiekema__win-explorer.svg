@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="folderBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="folderFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <!-- Folder back tab -->
+  <path d="M16 32c0-5.523 4.477-10 10-10h24l9 10h43c5.523 0 10 4.477 10 10v10H16V32z" fill="url(#folderBack)"/>
+  <!-- Folder body -->
+  <rect x="16" y="42" width="96" height="62" rx="10" fill="url(#folderFront)" stroke="#1E3A8A" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Subtle inner highlight -->
+  <path d="M26 45h76" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <!-- Locate/target badge -->
+  <circle cx="88" cy="80" r="24" fill="#0F172A" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="88" cy="80" r="10" fill="none" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="88" cy="80" r="3" fill="#38BDF8"/>
+  <line x1="88" y1="64" x2="88" y2="69" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="88" y1="91" x2="88" y2="96" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="72" y1="80" x2="77" y2="80" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="99" y1="80" x2="104" y2="80" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+</svg>

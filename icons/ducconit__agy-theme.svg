@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="lanternGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#F6B25E"/>
+      <stop offset="52%" stop-color="#C96E2F"/>
+      <stop offset="100%" stop-color="#9E2D22"/>
+    </radialGradient>
+    <linearGradient id="goldCap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#864B24"/>
+      <stop offset="50%" stop-color="#E6B25A"/>
+      <stop offset="100%" stop-color="#864B24"/>
+    </linearGradient>
+    <linearGradient id="jadeLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76BC8E"/>
+      <stop offset="100%" stop-color="#4A8A62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle warm circular halo -->
+  <circle cx="64" cy="62" r="46" fill="#FCE8D1" fill-opacity="0.16" stroke="#C79872" stroke-opacity="0.55" stroke-width="2"/>
+
+  <!-- Hanging cord & top loop -->
+  <path d="M64 13 L64 25" stroke="#864B24" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="64" cy="14" r="3.2" fill="none" stroke="#C96E2F" stroke-width="2.4"/>
+
+  <!-- Jade bamboo leaf tucked behind right -->
+  <g transform="translate(88, 66) rotate(26)">
+    <path d="M0 18 C-10 6 -10 -12 0 -22 C10 -12 10 6 0 18 Z" fill="url(#jadeLeaf)" stroke="#356648" stroke-width="1.4"/>
+    <path d="M0 15 L0 -18" stroke="#FCE8D1" stroke-opacity="0.6" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Ribbed paper lantern body -->
+  <ellipse cx="64" cy="56" rx="28" ry="25" fill="url(#lanternGlow)" stroke="#864B24" stroke-width="2.6"/>
+  <ellipse cx="64" cy="56" rx="18" ry="24.5" fill="none" stroke="#7A2A1A" stroke-opacity="0.45" stroke-width="1.8"/>
+  <ellipse cx="64" cy="56" rx="8.5" ry="24.8" fill="none" stroke="#7A2A1A" stroke-opacity="0.45" stroke-width="1.8"/>
+  <ellipse cx="64" cy="56" rx="27.5" ry="9" fill="none" stroke="#FCE8D1" stroke-opacity="0.18" stroke-width="1.4"/>
+  <path d="M51 39 C56 35 62 34 66 34" stroke="#FCE8D1" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+  <!-- Brass/gold top and bottom caps -->
+  <rect x="49" y="25" width="30" height="7" rx="3" fill="url(#goldCap)" stroke="#5E3316" stroke-width="1.8"/>
+  <rect x="50" y="79" width="28" height="7" rx="3" fill="url(#goldCap)" stroke="#5E3316" stroke-width="1.8"/>
+
+  <!-- Silk knot & flowing tassel -->
+  <path d="M64 86 L64 93" stroke="#A82E22" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="95" r="3.6" fill="#E6B25A" stroke="#864B24" stroke-width="1.4"/>
+  <path d="M60.5 98 L58 113 M64 98 L64 115 M67.5 98 L70 113" stroke="#C03D2E" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- 5-petal Tết blossom tucked left -->
+  <g transform="translate(31, 48)">
+    <g fill="#E57A61" stroke="#864B24" stroke-width="1.3">
+      <circle cx="0" cy="-7" r="5.2"/>
+      <circle cx="6.7" cy="-2.2" r="5.2"/>
+      <circle cx="4.1" cy="5.7" r="5.2"/>
+      <circle cx="-4.1" cy="5.7" r="5.2"/>
+      <circle cx="-6.7" cy="-2.2" r="5.2"/>
+    </g>
+    <circle cx="0" cy="0" r="3.5" fill="#F4C76E" stroke="#864B24" stroke-width="1.1"/>
+  </g>
+
+  <!-- Crisp 4-point sparkles -->
+  <path d="M98 28 L100 33 L105 35 L100 37 L98 42 L96 37 L91 35 L96 33 Z" fill="#E6B25A"/>
+  <path d="M26 84 L27.6 88 L31.6 89.6 L27.6 91.2 L26 95.2 L24.4 91.2 L20.4 89.6 L24.4 88 Z" fill="#C96E2F"/>
+  <circle cx="96" cy="94" r="2.8" fill="none" stroke="#C79872" stroke-width="1.8"/>
+</svg>

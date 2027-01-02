@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="kimi-bg" x1="14" y1="10" x2="114" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111829" />
+      <stop offset="100%" stop-color="#0B0F19" />
+    </linearGradient>
+    <linearGradient id="kimi-accent" x1="56" y1="28" x2="102" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#kimi-bg)" stroke="#26324D" stroke-width="2" />
+  <!-- Subtle bridge orbit arc -->
+  <path d="M26 88C38 102 68 106 94 90" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 5" />
+  <!-- Geometric K monogram stem -->
+  <rect x="33" y="31" width="14" height="66" rx="5" fill="#F4F7FF" />
+  <!-- Upper & lower K arms -->
+  <path d="M50 61L77 32.5C79 30.4 82.4 30.3 84.5 32.3C86.6 34.3 86.7 37.7 84.7 39.8L60.2 64.5L85.4 88.2C87.4 90.1 87.5 93.4 85.5 95.5C83.5 97.6 80.2 97.7 78.1 95.7L50 69.5V61Z" fill="url(#kimi-accent)" />
+  <!-- Spark / star accent -->
+  <path d="M93 26L95.3 32.7L102 35L95.3 37.3L93 44L90.7 37.3L84 35L90.7 32.7L93 26Z" fill="#22D3EE" />
+  <!-- Bridge nodes -->
+  <circle cx="29" cy="91" r="3.5" fill="#38BDF8" />
+  <circle cx="96" cy="88" r="3.5" fill="#F4F7FF" />
+</svg>

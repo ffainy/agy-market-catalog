@@ -1,0 +1,39 @@
+<svg width="34" height="34" viewBox="-3 -3 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
+  <title>Rust Production Suite Logo</title>
+  <defs>
+    <clipPath id="rn_r_clip">
+      <path d="M9.65 7.9L15.11 7.9C16.74 7.9 18.15 9.01 18.54 10.58C18.94 12.16 18.21 13.8 16.77 14.56L18.83 20.1L15.83 20.1L13.48 14.98L12.33 14.98L12.33 20.1L9.65 20.1ZM12.33 10.31L15.11 10.31C15.73 10.31 16.24 10.82 16.24 11.44C16.24 12.06 15.73 12.56 15.11 12.56L12.33 12.56Z" clip-rule="evenodd"/>
+    </clipPath>
+    <linearGradient id="rn_hub" x1="5" y1="5" x2="23" y2="23" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#242E5E"/>
+      <stop offset="55%" stop-color="#182042"/>
+      <stop offset="100%" stop-color="#0E1329"/>
+    </linearGradient>
+    <linearGradient id="rn_gear" x1="3" y1="2" x2="25" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E58D4F"/>
+      <stop offset="50%" stop-color="#C85322"/>
+      <stop offset="100%" stop-color="#8A3212"/>
+    </linearGradient>
+    <linearGradient id="rn_r" x1="9" y1="7.5" x2="19" y2="20.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FDE6D0"/>
+    </linearGradient>
+    <linearGradient id="rn_leg" x1="13" y1="14.5" x2="19" y2="20.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#D34516"/>
+    </linearGradient>
+    <linearGradient id="rn_sh" x1="14" y1="14.8" x2="14.5" y2="16.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1126" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0D1126" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="14" cy="14" r="9.35" fill="url(#rn_hub)"/>
+  <path d="M12.46 2.65L12.75 0.36L15.25 0.36L15.54 2.65L18.34 3.4L19.74 1.56L21.91 2.81L21.01 4.95L23.05 6.99L25.19 6.09L26.44 8.26L24.6 9.66L25.35 12.46L27.64 12.75L27.64 15.25L25.35 15.54L24.6 18.34L26.44 19.74L25.19 21.91L23.05 21.01L21.01 23.05L21.91 25.19L19.74 26.44L18.34 24.6L15.54 25.35L15.25 27.64L12.75 27.64L12.46 25.35L9.66 24.6L8.26 26.44L6.09 25.19L6.99 23.05L4.95 21.01L2.81 21.91L1.56 19.74L3.4 18.34L2.65 15.54L0.36 15.25L0.36 12.75L2.65 12.46L3.4 9.66L1.56 8.26L2.81 6.09L4.95 6.99L6.99 4.95L6.09 2.81L8.26 1.56L9.66 3.4ZM22.85 14A8.85 8.85 0 1 1 5.15 14A8.85 8.85 0 1 1 22.85 14Z" fill="url(#rn_gear)" fill-rule="evenodd"/>
+  <circle cx="14" cy="14" r="8.85" stroke="#0E1329" stroke-opacity="0.45" stroke-width="0.45"/>
+  <g clip-path="url(#rn_r_clip)">
+    <path d="M9.65 7.9L15.11 7.9C16.74 7.9 18.15 9.01 18.54 10.58C18.94 12.16 18.21 13.8 16.77 14.56L18.83 20.1L15.83 20.1L13.48 14.98L12.33 14.98L12.33 20.1L9.65 20.1ZM12.33 10.31L15.11 10.31C15.73 10.31 16.24 10.82 16.24 11.44C16.24 12.06 15.73 12.56 15.11 12.56L12.33 12.56Z" fill="url(#rn_r)" fill-rule="evenodd"/>
+    <path d="M13.33 14.86L17.02 14.38L19.08 20.25L15.68 20.25Z" fill="url(#rn_leg)"/>
+    <path d="M13.33 14.86L17.02 14.38L17.33 15.53L13.64 16.01Z" fill="url(#rn_sh)"/>
+  </g>
+</svg>

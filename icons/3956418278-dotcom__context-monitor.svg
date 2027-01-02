@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="cmGauge" x1="22" y1="96" x2="104" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="55%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="cmBolt" x1="54" y1="40" x2="74" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer 270° gauge track (safe margin >= 14px: 64 - 41 - 5 = 18px) -->
+  <circle
+    cx="64"
+    cy="64"
+    r="41"
+    stroke="#64748b"
+    stroke-opacity="0.28"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-dasharray="193.21 64.40"
+    transform="rotate(135 64 64)"
+  />
+
+  <!-- Active context gauge arc (~72% fill) -->
+  <circle
+    cx="64"
+    cy="64"
+    r="41"
+    stroke="url(#cmGauge)"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-dasharray="139.11 118.50"
+    transform="rotate(135 64 64)"
+  />
+
+  <!-- Inner cache ring -->
+  <circle
+    cx="64"
+    cy="64"
+    r="27"
+    fill="#0ea5e9"
+    fill-opacity="0.10"
+    stroke="#0ea5e9"
+    stroke-opacity="0.35"
+    stroke-width="1.75"
+  />
+
+  <!-- Active needle tip indicator -->
+  <circle cx="99.3" cy="43.1" r="4.5" fill="#10b981" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.5" />
+
+  <!-- Cache hit lightning motif -->
+  <path
+    d="M67.5 41L50.5 66H62.5L59.5 87L77.5 61H65.5L67.5 41Z"
+    fill="url(#cmBolt)"
+    stroke="#b45309"
+    stroke-opacity="0.35"
+    stroke-width="1.2"
+    stroke-linejoin="round"
+  />
+</svg>

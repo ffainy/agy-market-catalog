@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0%" stop-color="#293345"/>
+      <stop offset="48%" stop-color="#1c2331"/>
+      <stop offset="100%" stop-color="#111620"/>
+    </linearGradient>
+    <radialGradient id="mistGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e4e8f0" stop-opacity="0.34"/>
+      <stop offset="56%" stop-color="#9ca8bc" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1c2331" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff5a47" stop-opacity="0.32"/>
+      <stop offset="58%" stop-color="#e02e2a" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#e02e2a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunOrb" x1="0.25" y1="0" x2="0.75" y2="1">
+      <stop offset="0%" stop-color="#ff7a61"/>
+      <stop offset="46%" stop-color="#ec322c"/>
+      <stop offset="100%" stop-color="#bd1a21"/>
+    </linearGradient>
+    <linearGradient id="fujiBody" x1="0.25" y1="0" x2="0.75" y2="1">
+      <stop offset="0%" stop-color="#68748a"/>
+      <stop offset="44%" stop-color="#3b4557"/>
+      <stop offset="100%" stop-color="#1b212d"/>
+    </linearGradient>
+    <linearGradient id="fujiShadow" x1="0" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#161b26" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#161b26" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#fdfbf8"/>
+      <stop offset="68%" stop-color="#ede9e3"/>
+      <stop offset="100%" stop-color="#d2d8e3"/>
+    </linearGradient>
+    <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef0f4" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#ecebe7" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ecebe7" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d111a"/>
+      <stop offset="55%" stop-color="#121825"/>
+      <stop offset="100%" stop-color="#090c13"/>
+    </linearGradient>
+    <radialGradient id="waterRedGlow" cx="50%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#e8352f" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#b81e22" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#121825" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafCrimson" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ff7462"/>
+      <stop offset="48%" stop-color="#dc2a2e"/>
+      <stop offset="100%" stop-color="#8c1319"/>
+    </linearGradient>
+    <linearGradient id="sunMist" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#fff4ee" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#fff4ee" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#fff4ee" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="medallion">
+      <circle cx="64" cy="64" r="47.8"/>
+    </clipPath>
+  </defs>
+
+  <!-- Dual-contrast Japanese hanko medallion frame (~10% transparent outer margin baked in) -->
+  <circle cx="64" cy="64" r="51.2" fill="#12151d"/>
+  <circle cx="64" cy="64" r="49.4" fill="#131720" stroke="#efeae2" stroke-width="2.0"/>
+
+  <g clip-path="url(#medallion)">
+    <!-- Twilight sumi-e sky & luminous mountain mist glow -->
+    <rect x="14" y="14" width="100" height="100" fill="url(#sky)"/>
+    <circle cx="66" cy="69" r="46" fill="url(#mistGlow)"/>
+
+    <!-- Painterly vermilion sun & soft atmospheric halo -->
+    <circle cx="83" cy="39.5" r="20.5" fill="url(#sunHalo)"/>
+    <circle cx="83" cy="39.5" r="13.0" fill="url(#sunOrb)"/>
+    <!-- Delicate sumi-e mist wisp veiling upper-left of the sun -->
+    <path d="M 70.8 36.2 Q 77.2 33.4 85.2 35.0 Q 79.0 37.8 71.2 38.4 Z" fill="url(#sunMist)"/>
+
+    <!-- Distant sumi birds soaring near Mount Fuji -->
+    <g fill="none" stroke="#151a24" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+      <path d="M 70.5 54.6 Q 72.1 53.2 73.6 54.4 Q 75.0 53.3 76.6 54.7"/>
+      <path d="M 77.8 57.6 Q 78.9 56.6 80.0 57.5 Q 81.0 56.7 82.1 57.7"/>
+      <path d="M 66.5 58.2 Q 67.4 57.4 68.3 58.1 Q 69.2 57.5 70.1 58.2"/>
+    </g>
+
+    <!-- Mount Fuji sweeping concave silhouette -->
+    <path d="M 9 86 C 28 80 43.5 65 55.2 44.2 L 60.5 43.0 L 65.9 44.2 C 77.8 64.5 93 78.5 114 86 L 114 96 L 9 96 Z" fill="url(#fujiBody)"/>
+    <!-- Left flank deeper sumi shadow -->
+    <path d="M 9 86 C 28 80 43.5 65 55.2 44.2 L 59.6 43.9 C 53.2 59.5 44 74 33.5 86 Z" fill="url(#fujiShadow)"/>
+
+    <!-- Graceful multi-streamed snow cap descending Fuji's volcanic ridges -->
+    <path d="M 55.2 44.2 L 60.5 43.0 L 65.9 44.2 C 68.4 48.6 71.8 54.0 75.6 58.8 L 70.8 55.6 L 69.4 60.4 L 64.8 55.4 L 61.5 62.4 L 58.4 55.6 L 54.2 60.6 L 52.4 55.2 L 46.8 58.4 C 50.1 53.7 52.9 48.8 55.2 44.2 Z" fill="url(#snow)"/>
+    <!-- Fine ridge shadow lines across snow cap -->
+    <path d="M 59.6 44.8 L 58.1 53.8 M 62.6 44.6 L 65.1 54.4 M 56.6 46.4 L 53.3 54.6" fill="none" stroke="#929db2" stroke-width="0.72" stroke-linecap="round" opacity="0.46"/>
+
+    <!-- Soft mist band separating Mount Fuji from the foreground pagoda -->
+    <path d="M 12 72 Q 44 68 72 72 T 114 69 L 114 86.5 L 12 86.5 Z" fill="url(#mistBand)"/>
+
+    <!-- Traditional 3-tier Japanese pagoda silhouette with upturned curved eaves -->
+    <g>
+      <!-- Pine & stone headland anchoring right shore -->
+      <path d="M 70 85.8 C 73.5 82.2 77 81.6 81.5 82.2 L 96 81.2 C 100 77.2 104 75.2 110 76.2 L 115 78.2 L 115 86.8 L 69 86.8 Z" fill="#0c1018"/>
+      <!-- Slender pagoda spire (sorin) -->
+      <line x1="87.5" y1="54.2" x2="87.5" y2="62.0" stroke="#0d111a" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="87.5" cy="56.8" r="0.95" fill="#0d111a"/>
+      <!-- Tier 1 (top sweeping eave) -->
+      <path d="M 80.6 63.4 Q 84.8 63.1 87.5 60.5 Q 90.2 63.1 94.4 63.4 Q 90.8 65.0 87.5 64.7 Q 84.2 65.0 80.6 63.4 Z" fill="#0d111a"/>
+      <rect x="84.5" y="64.4" width="6.0" height="3.2" fill="#101520"/>
+      <!-- Tier 2 (middle sweeping eave) -->
+      <path d="M 78.6 69.0 Q 83.8 68.5 87.5 65.8 Q 91.2 68.5 96.4 69.0 Q 91.8 70.7 87.5 70.3 Q 83.2 70.7 78.6 69.0 Z" fill="#0c1018"/>
+      <rect x="83.6" y="70.0" width="7.8" height="3.9" fill="#101520"/>
+      <!-- Tier 3 (lower sweeping eave) -->
+      <path d="M 76.6 75.2 Q 82.8 74.6 87.5 71.8 Q 92.2 74.6 98.4 75.2 Q 92.8 77.1 87.5 76.6 Q 82.2 77.1 76.6 75.2 Z" fill="#0b0f17"/>
+      <rect x="82.4" y="76.3" width="10.2" height="5.4" fill="#0f141e"/>
+      <!-- Crisp moonlit edge highlights on curved eaves & warm shrine glow -->
+      <path d="M 81.4 63.1 Q 87.5 62.6 93.6 63.1" fill="none" stroke="#ece7de" stroke-width="0.45" opacity="0.36"/>
+      <path d="M 79.4 68.7 Q 87.5 68.1 95.6 68.7" fill="none" stroke="#ece7de" stroke-width="0.45" opacity="0.32"/>
+      <path d="M 77.5 74.9 Q 87.5 74.2 97.5 74.9" fill="none" stroke="#ece7de" stroke-width="0.45" opacity="0.28"/>
+      <rect x="86.7" y="71.2" width="1.6" height="1.5" rx="0.3" fill="#f5c68c" opacity="0.68"/>
+      <rect x="86.5" y="77.8" width="2.0" height="2.2" rx="0.3" fill="#f5c68c" opacity="0.62"/>
+    </g>
+
+    <!-- Calm reflective obsidian lake -->
+    <rect x="14" y="85.2" width="100" height="29" fill="url(#lake)"/>
+    <ellipse cx="83.5" cy="96.5" rx="16" ry="12" fill="url(#waterRedGlow)"/>
+    <line x1="15" y1="85.5" x2="113" y2="85.5" stroke="#ece8e0" stroke-width="0.6" opacity="0.28"/>
+
+    <!-- Shimmering vermilion sun reflections on the water -->
+    <g fill="#f03d34">
+      <rect x="74.2" y="88.8" width="17.6" height="1.5" rx="0.75" opacity="0.68"/>
+      <rect x="77.4" y="92.0" width="12.8" height="1.35" rx="0.68" opacity="0.58"/>
+      <rect x="75.0" y="95.2" width="15.4" height="1.25" rx="0.62" opacity="0.48"/>
+      <rect x="78.8" y="98.4" width="10.2" height="1.15" rx="0.58" opacity="0.40"/>
+      <rect x="77.2" y="101.6" width="11.6" height="1.05" rx="0.52" opacity="0.30"/>
+      <rect x="80.6" y="104.8" width="6.4" height="0.95" rx="0.48" opacity="0.22"/>
+    </g>
+
+    <!-- Delicate moonlit lake ripples across left/center water -->
+    <g stroke="#f2eee8" stroke-linecap="round">
+      <line x1="25" y1="89.8" x2="58" y2="89.8" stroke-width="0.8" opacity="0.24"/>
+      <line x1="36" y1="93.8" x2="66" y2="93.8" stroke-width="0.7" opacity="0.19"/>
+      <line x1="28" y1="98.0" x2="53" y2="98.0" stroke-width="0.65" opacity="0.16"/>
+      <line x1="42" y1="102.2" x2="67" y2="102.2" stroke-width="0.6" opacity="0.13"/>
+      <line x1="37" y1="106.4" x2="57" y2="106.4" stroke-width="0.55" opacity="0.10"/>
+    </g>
+  </g>
+
+  <!-- Subtle inner crimson lacquer hairline ring -->
+  <circle cx="64" cy="64" r="46.4" fill="none" stroke="#dc3430" stroke-width="0.75" opacity="0.54"/>
+
+  <!-- Hero 7-lobed Japanese Momiji maple leaf perched top-left (dual-contrast keyline) -->
+  <g transform="translate(31.8, 32.8) rotate(-25) scale(1.13)">
+    <path d="M 0 3.6 Q -0.5 7.6 -1.6 11.3" fill="none" stroke="#12151d" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M -0.6 3.6 C -1.91 5.88 -3.37 6.39 -5.17 7.12 C -4.05 5.61 -3.43 3.94 -2.28 3.38 C -6.17 4.13 -8.64 3.15 -11.78 2.08 C -8.57 1.5 -5.82 0.22 -3.48 0.96 C -6.88 -1.26 -8.23 -4.37 -10.19 -8.04 C -6.73 -5.81 -3.2 -4.58 -1.69 -1.88 C -2.7 -6.25 -0.34 -10.06 1.06 -14.67 C 2.11 -9.89 3.16 -6.09 1.88 -1.67 C 3.48 -4.21 7.1 -5.12 10.57 -7.08 C 8.46 -3.62 6.89 -0.8 3.45 1.2 C 5.74 0.6 8.34 2.07 11.4 2.8 C 8.31 3.64 5.87 4.34 2.15 3.44 C 3.22 4.02 3.77 5.62 4.79 7.09 C 3.1 6.33 1.72 5.81 0.6 3.6 Q 0 4.25 -0.6 3.6 Z"
+          fill="none" stroke="#12151d" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 0 3.6 Q -0.5 7.6 -1.6 11.3" fill="none" stroke="#96181d" stroke-width="0.95" stroke-linecap="round"/>
+    <path d="M -0.6 3.6 C -1.91 5.88 -3.37 6.39 -5.17 7.12 C -4.05 5.61 -3.43 3.94 -2.28 3.38 C -6.17 4.13 -8.64 3.15 -11.78 2.08 C -8.57 1.5 -5.82 0.22 -3.48 0.96 C -6.88 -1.26 -8.23 -4.37 -10.19 -8.04 C -6.73 -5.81 -3.2 -4.58 -1.69 -1.88 C -2.7 -6.25 -0.34 -10.06 1.06 -14.67 C 2.11 -9.89 3.16 -6.09 1.88 -1.67 C 3.48 -4.21 7.1 -5.12 10.57 -7.08 C 8.46 -3.62 6.89 -0.8 3.45 1.2 C 5.74 0.6 8.34 2.07 11.4 2.8 C 8.31 3.64 5.87 4.34 2.15 3.44 C 3.22 4.02 3.77 5.62 4.79 7.09 C 3.1 6.33 1.72 5.81 0.6 3.6 Q 0 4.25 -0.6 3.6 Z"
+          fill="url(#leafCrimson)"/>
+    <path d="M 0 3 Q -2.33 4.58 -3.9 5.99 M 0 3 Q -5.18 2.31 -8.84 2.19 M 0 3 Q -4.4 -2.1 -7.61 -5.38 M 0 3 Q 0.29 -4.95 0.73 -10.33 M 0 3 Q 4.54 -1.72 7.88 -4.68 M 0 3 Q 5.02 2.6 8.55 2.72 M 0 3 Q 2.16 4.57 3.62 5.97"
+          fill="none" stroke="#ffd8cc" stroke-width="0.45" stroke-linecap="round" opacity="0.40"/>
+  </g>
+
+  <!-- Tiny stray crimson petal dancing near upper-left rim -->
+  <g transform="translate(47.8, 19.6) rotate(36)">
+    <path d="M 0 -2.5 C 1.4 -1.0 1.5 1.1 0 2.6 C -1.2 1.2 -1.1 -0.9 0 -2.5 Z"
+          fill="#e83b35" stroke="#12151d" stroke-width="0.65"/>
+  </g>
+</svg>

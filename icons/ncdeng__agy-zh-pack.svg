@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>agy-zh-pack</title>
+  <!-- 方案 H（v2.0.20，2026-11-27 用户选）：四角星绕一圈轨道。本项目自己画的，没有用 Gemini 或 Antigravity 的标志 -->
+  <rect width="64" height="64" rx="15" fill="#1e1e2e"/>
+  <ellipse cx="32" cy="32" rx="25" ry="9.5" fill="none" stroke="#8ab4f8" stroke-width="3" transform="rotate(-24 32 32)"/>
+  <path fill="#e8def8" d="M32 16Q34.24 29.76 48 32Q34.24 34.24 32 48Q29.76 34.24 16 32Q29.76 29.76 32 16Z"/>
+  <circle cx="53.5" cy="22.5" r="3.6" fill="#f5c2e7"/>
+</svg>

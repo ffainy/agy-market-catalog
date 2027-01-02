@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="agy-allow">
+  <defs>
+    <linearGradient id="shieldBg" x1="18" y1="14" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="checkGrad" x1="42" y1="48" x2="88" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield silhouette with ~10% transparent outer margin -->
+  <path d="M64 14L106 28V61C106 87.5 88.2 106.4 64 114C39.8 106.4 22 87.5 22 61V28L64 14Z" fill="url(#shieldBg)"/>
+  <path d="M64 21L99 32.8V60.8C99 83.2 84.1 99.3 64 106.4C43.9 99.3 29 83.2 29 60.8V32.8L64 21Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="2.5"/>
+  <!-- Allowlist checkmark -->
+  <path d="M44 65L57.5 78.5L85 50.5" fill="none" stroke="url(#checkGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Minimalist rule-list bars accent -->
+  <path d="M45 90H83" stroke="#99F6E4" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round"/>
+</svg>

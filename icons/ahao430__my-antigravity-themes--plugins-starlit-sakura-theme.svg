@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2238"/>
+      <stop offset="100%" stop-color="#131522"/>
+    </linearGradient>
+    <linearGradient id="petalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8cad8"/>
+      <stop offset="100%" stop-color="#ee8fae"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin baked in -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#f29cb8" stroke-opacity="0.55" stroke-width="2.5"/>
+
+  <!-- Subtle crescent moon -->
+  <path d="M77 32 C61 34 50 47 50 63 C50 79 62 92 78 93 C75 94 72 95 68 95 C50 95 36 81 36 63 C36 45 50 31 68 31 C71 31 74 31.3 77 32 Z" fill="#8ec5fc"/>
+
+  <!-- Stylized five-petal sakura blossom -->
+  <g transform="translate(76, 70) rotate(-14)">
+    <g fill="url(#petalGrad)">
+      <path d="M0 -3 C-6 -10 -7 -21 -2 -23 C0 -24 0 -20 0 -19 C0 -20 0 -24 2 -23 C7 -21 6 -10 0 -3 Z"/>
+      <path d="M0 -3 C-6 -10 -7 -21 -2 -23 C0 -24 0 -20 0 -19 C0 -20 0 -24 2 -23 C7 -21 6 -10 0 -3 Z" transform="rotate(72)"/>
+      <path d="M0 -3 C-6 -10 -7 -21 -2 -23 C0 -24 0 -20 0 -19 C0 -20 0 -24 2 -23 C7 -21 6 -10 0 -3 Z" transform="rotate(144)"/>
+      <path d="M0 -3 C-6 -10 -7 -21 -2 -23 C0 -24 0 -20 0 -19 C0 -20 0 -24 2 -23 C7 -21 6 -10 0 -3 Z" transform="rotate(216)"/>
+      <path d="M0 -3 C-6 -10 -7 -21 -2 -23 C0 -24 0 -20 0 -19 C0 -20 0 -24 2 -23 C7 -21 6 -10 0 -3 Z" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="3.6" fill="#1a1d2e"/>
+    <circle cx="0" cy="0" r="1.8" fill="#f6c978"/>
+  </g>
+
+  <!-- Crisp four-point sparkles -->
+  <path d="M88 39 L90 44.5 L95.5 46.5 L90 48.5 L88 54 L86 48.5 L80.5 46.5 L86 44.5 Z" fill="#eae8f5"/>
+  <path d="M35 37 L36.3 40.2 L39.5 41.5 L36.3 42.8 L35 46 L33.7 42.8 L30.5 41.5 L33.7 40.2 Z" fill="#f6b8cc"/>
+  <circle cx="44" cy="88" r="1.8" fill="#eae8f5" opacity="0.85"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="3D Print Studio for Bambu Lab">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111820"/>
+      <stop offset="100%" stop-color="#1B2632"/>
+    </linearGradient>
+    <linearGradient id="bambuGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D455"/>
+      <stop offset="100%" stop-color="#00AE42"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% transparent outer padding (13px inset inside 128x128) with dual Light/Dark theme contrast ring -->
+  <rect x="13" y="13" width="102" height="102" rx="22" fill="url(#bgGrad)" stroke="#64748B" stroke-width="2.5"/>
+  <!-- Printer CoreXY Gantry Frame -->
+  <rect x="26" y="26" width="76" height="76" rx="9" fill="none" stroke="#47596B" stroke-width="3.5"/>
+  <!-- X-Axis Carbon Rod -->
+  <line x1="26" y1="44" x2="102" y2="44" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Toolhead & Nozzle -->
+  <rect x="53" y="33" width="22" height="20" rx="4" fill="#F1F5F9" stroke="#1B2632" stroke-width="2"/>
+  <rect x="58" y="37" width="12" height="5" rx="1.5" fill="#00AE42"/>
+  <polygon points="59,53 69,53 65,60 63,60" fill="#F59E0B"/>
+  <!-- Layered 3D Printed Part on Plate -->
+  <path d="M46 89 L82 89 L77 65 L51 65 Z" fill="url(#bambuGreen)" opacity="0.96"/>
+  <line x1="50" y1="73" x2="78" y2="73" stroke="#0B3B1E" stroke-width="2" opacity="0.45"/>
+  <line x1="48" y1="81" x2="80" y2="81" stroke="#0B3B1E" stroke-width="2" opacity="0.45"/>
+  <!-- Textured PEI Build Plate -->
+  <rect x="32" y="89" width="64" height="5.5" rx="2.75" fill="#00AE42"/>
+</svg>

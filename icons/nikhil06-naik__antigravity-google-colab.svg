@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Transparent background with ~10% padding (safe area: 14..114) -->
+  <!-- Left interlocking C (amber/gold) -->
+  <path d="M58.5 41.5A25 25 0 1 0 58.5 86.5" stroke="#F9AB00" stroke-width="14" stroke-linecap="round"/>
+  <!-- Right interlocking C (deep orange) -->
+  <path d="M69.5 86.5A25 25 0 1 0 69.5 41.5" stroke="#E8710A" stroke-width="14" stroke-linecap="round"/>
+  <!-- Overlap highlight arc for crisp contrast on light and dark themes -->
+  <path d="M56 44.5A25 25 0 0 1 65 64" stroke="#FBBC04" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+</svg>

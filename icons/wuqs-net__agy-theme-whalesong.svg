@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="dBg" cx="38%" cy="30%" r="74%">
+      <stop offset="0%" stop-color="#173054"/>
+      <stop offset="56%" stop-color="#0D1C33"/>
+      <stop offset="100%" stop-color="#08101C"/>
+    </radialGradient>
+    <linearGradient id="dGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C4"/>
+      <stop offset="50%" stop-color="#ECC974"/>
+      <stop offset="100%" stop-color="#9E762A"/>
+    </linearGradient>
+    <linearGradient id="dWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8CE6F5"/>
+      <stop offset="48%" stop-color="#52A8FF"/>
+      <stop offset="100%" stop-color="#2257B8"/>
+    </linearGradient>
+    <radialGradient id="dGlow" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#52A8FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#08101C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Minimalist deep-sea compass disc -->
+  <circle cx="128" cy="128" r="116" fill="url(#dBg)" stroke="url(#dGold)" stroke-width="3.2"/>
+  <circle cx="128" cy="128" r="102" fill="none" stroke="#6CE3E8" stroke-width="1.2" stroke-dasharray="3 7" opacity="0.50"/>
+  <circle cx="128" cy="128" r="96" fill="url(#dGlow)"/>
+
+  <!-- Abstract geometric pelagic rings & sonar horizon -->
+  <circle cx="128" cy="128" r="68" fill="none" stroke="#52A8FF" stroke-width="1.4" opacity="0.34"/>
+  <line x1="48" y1="154" x2="208" y2="154" stroke="url(#dGold)" stroke-width="1.6" opacity="0.65"/>
+
+  <!-- Pure abstract geometric breaching fluke & logarithmic wave arcs (zero eyes, zero cartoon fish) -->
+  <path d="M58,154 C74,104 114,82 146,112 C164,129 178,132 198,118" fill="none" stroke="url(#dWave)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M128,154 C128,114 104,84 74,78 C98,94 116,114 128,136 C140,114 158,94 182,78 C152,84 128,114 128,154 Z" fill="url(#dWave)"/>
+  <path d="M74,172 Q101,158 128,172 T182,172" fill="none" stroke="#8CE6F5" stroke-width="3" stroke-linecap="round" opacity="0.82"/>
+
+  <!-- Minimal geometric sonar pinpoint nodes -->
+  <circle cx="128" cy="62" r="4.5" fill="#FFF2C4"/>
+  <circle cx="112" cy="70" r="2.6" fill="#8CE6F5" opacity="0.85"/>
+  <circle cx="144" cy="70" r="2.6" fill="#8CE6F5" opacity="0.85"/>
+
+  <!-- Four cardinal geometric ticks -->
+  <line x1="128" y1="18" x2="128" y2="28" stroke="#FFF2C4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="128" y1="228" x2="128" y2="238" stroke="#FFF2C4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="128" x2="28" y2="128" stroke="#FFF2C4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="228" y1="128" x2="238" y2="128" stroke="#FFF2C4" stroke-width="2" stroke-linecap="round"/>
+</svg>

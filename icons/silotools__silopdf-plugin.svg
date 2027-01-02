@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SiloPDF logo">
+  <defs>
+    <linearGradient id="sheetBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="sheetIndigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="sheetRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F87171"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="foldHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FECACA" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back sheet: blue -->
+  <path d="M22 14 H62 L76 28 V86 C76 90.4 72.4 94 68 94 H22 C17.6 94 14 90.4 14 86 V22 C14 17.6 17.6 14 22 14 Z"
+        fill="url(#sheetBlue)" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.5"/>
+  <path d="M62 14 V24 C62 26.2 63.8 28 66 28 H76 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+
+  <!-- Middle sheet: indigo -->
+  <path d="M36 24 H76 L90 38 V96 C90 100.4 86.4 104 82 104 H36 C31.6 104 28 100.4 28 96 V32 C28 27.6 31.6 24 36 24 Z"
+        fill="url(#sheetIndigo)" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.5"/>
+  <path d="M76 24 V34 C76 36.2 77.8 38 80 38 H90 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+
+  <!-- Front sheet: coral red -->
+  <path d="M50 34 H92 L110 52 V106 C110 110.4 106.4 114 102 114 H50 C45.6 114 42 110.4 42 106 V42 C42 37.6 45.6 34 50 34 Z"
+        fill="url(#sheetRed)" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.75"/>
+  <path d="M92 34 V47 C92 49.8 94.2 52 97 52 H110 Z" fill="url(#foldHighlight)"/>
+
+  <!-- Clean geometric document bars -->
+  <rect x="55" y="64" width="38" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="55" y="77" width="42" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.72"/>
+  <rect x="55" y="89" width="28" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.72"/>
+</svg>

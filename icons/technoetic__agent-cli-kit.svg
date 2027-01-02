@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Agent CLI Kit logo">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#A5F3FC"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer high-contrast rounded shield frame with >=10% safe margin -->
+  <path d="M128 24 L214 54 V126 C214 176 177 214 128 232 C79 214 42 176 42 126 V54 Z"
+        fill="#0F172A" stroke="url(#shieldGrad)" stroke-width="10" stroke-linejoin="round"/>
+  <!-- CLI prompt chevron >_ -->
+  <path d="M78 96 L112 122 L78 148" fill="none" stroke="url(#accentGrad)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="120" y1="148" x2="150" y2="148" stroke="#38BDF8" stroke-width="13" stroke-linecap="round"/>
+  <!-- Cryptographic key emblem (ring + teeth) -->
+  <circle cx="174" cy="112" r="17" fill="none" stroke="#F8FAFC" stroke-width="9"/>
+  <line x1="174" y1="129" x2="174" y2="176" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+  <line x1="174" y1="154" x2="190" y2="154" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+  <line x1="174" y1="170" x2="186" y2="170" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+  <!-- 3-bit read-only integrity indicator dots -->
+  <circle cx="94" cy="184" r="5" fill="#22D3EE"/>
+  <circle cx="114" cy="184" r="5" fill="#38BDF8"/>
+  <circle cx="134" cy="184" r="5" fill="#818CF8"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 207 207" width="207" height="207" fill="none">
+  <title>Busy Gravity</title>
+  <defs>
+    <mask id="agMask" width="178" height="165" x="14" y="21" maskUnits="userSpaceOnUse" style="mask-type:alpha">
+      <path fill="#fff" d="M175.277 181.636c9.913 7.435 24.783 2.479 11.152-11.152-40.893-39.654-32.218-148.702-83.025-148.702-50.806 0-42.132 109.048-83.025 148.702-14.87 14.87 1.24 18.587 11.153 11.152 38.415-26.022 35.936-71.872 71.872-71.872s33.458 45.85 71.873 71.872"/>
+    </mask>
+    <radialGradient id="gBlue" cx="55%" cy="78%" r="68%">
+      <stop offset="0%" stop-color="#3186FF"/>
+      <stop offset="100%" stop-color="#3186FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gGreen" cx="10%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#00B95C"/>
+      <stop offset="100%" stop-color="#00B95C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gYellow" cx="38%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#FFE432"/>
+      <stop offset="100%" stop-color="#FBBC04" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gRed" cx="84%" cy="24%" r="58%">
+      <stop offset="0%" stop-color="#FC413D"/>
+      <stop offset="100%" stop-color="#FC413D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Antigravity Arch Silhouette with 4-color Google gradient -->
+  <g mask="url(#agMask)">
+    <rect width="207" height="207" fill="#3186FF"/>
+    <rect width="207" height="207" fill="url(#gGreen)"/>
+    <rect width="207" height="207" fill="url(#gRed)"/>
+    <rect width="207" height="207" fill="url(#gYellow)"/>
+    <rect width="207" height="207" fill="url(#gBlue)"/>
+  </g>
+  <!-- Cute expressive mascot eyes inside the arch -->
+  <rect x="82" y="61" width="13" height="22" rx="6.5" fill="#0f172a"/>
+  <rect x="112" y="61" width="13" height="22" rx="6.5" fill="#0f172a"/>
+  <circle cx="86.5" cy="67" r="3" fill="#ffffff"/>
+  <circle cx="116.5" cy="67" r="3" fill="#ffffff"/>
+  <!-- Cute smile -->
+  <path d="M97 88 Q103.5 94 110 88" stroke="#0f172a" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+  <!-- Sparkle -->
+  <path d="M168 30 L172 39 L181 43 L172 47 L168 56 L164 47 L155 43 L164 39 Z" fill="#FFE432"/>
+</svg>

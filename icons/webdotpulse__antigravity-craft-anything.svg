@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Craft Anything plugin logo">
+  <defs>
+    <linearGradient id="ca-bg" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="ca-prism" x1="72" y1="68" x2="184" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CFFAFE"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% safe margin baked in (26..230), high contrast on both light and dark themes -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#ca-bg)"/>
+  <rect x="31" y="31" width="194" height="194" rx="41" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3"/>
+  <!-- Outer hexagonal inspection ring -->
+  <polygon points="128,54 188,88 188,158 128,192 68,158 68,88" fill="#0F172A" fill-opacity="0.28" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Inner cube / build blueprint facets -->
+  <path d="M128 78 L168 101 L128 124 L88 101 Z" fill="url(#ca-prism)"/>
+  <path d="M88 101 L128 124 L128 168 L88 145 Z" fill="#E0F2FE" fill-opacity="0.72"/>
+  <path d="M168 101 L128 124 L128 168 L168 145 Z" fill="#A5F3FC" fill-opacity="0.92"/>
+  <!-- Evidence lens accent ring and handle -->
+  <circle cx="176" cy="176" r="24" fill="#0F172A" stroke="#38BDF8" stroke-width="6"/>
+  <circle cx="176" cy="176" r="9" fill="#38BDF8"/>
+  <line x1="194" y1="194" x2="212" y2="212" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+</svg>

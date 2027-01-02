@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AI Media Studio">
+  <defs>
+    <linearGradient id="studio-grad" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="52%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#studio-grad)" />
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+    <rect x="64" y="76" width="84" height="104" rx="14" />
+    <path d="M168 104v48" />
+    <path d="M188 86v84" />
+    <path d="M208 114v28" />
+  </g>
+  <polygon points="96,108 96,148 128,128" fill="#FFFFFF" />
+</svg>

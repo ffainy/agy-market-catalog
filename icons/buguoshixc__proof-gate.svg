@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Proof Gate shield with a check mark">
+  <defs>
+    <linearGradient id="shieldFill" x1="24" y1="18" x2="104" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="checkStroke" x1="40" y1="66" x2="90" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3A7"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 12 112 31v31c0 27-21 45-48 54C37 107 16 89 16 62V31Z" fill="none" stroke="#E2E8F0" stroke-width="4" stroke-linejoin="round" opacity="0.9"/>
+  <path d="M64 17 107 34v28c0 24-19 40-43 48-24-8-43-24-43-48V34Z" fill="url(#shieldFill)" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M47 82V60a17 17 0 0 1 34 0v22" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="m40 63 15 15 33-32" fill="none" stroke="url(#checkStroke)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

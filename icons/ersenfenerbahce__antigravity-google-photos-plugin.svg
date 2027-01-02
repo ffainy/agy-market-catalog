@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Google Photos Plugin">
+  <!-- 1:1 icon with ~10% transparent padding, legible on Light and Dark themes -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="#1F2937" stroke="#E5E7EB" stroke-opacity="0.2" stroke-width="2" />
+  <g transform="translate(64 64)">
+    <!-- Top petal (Red) -->
+    <path d="M 0 0 L 0 -34 A 17 17 0 0 1 17 -17 A 17 17 0 0 1 0 0 Z" fill="#EA4335" />
+    <!-- Right petal (Yellow) -->
+    <path d="M 0 0 L 34 0 A 17 17 0 0 1 17 17 A 17 17 0 0 1 0 0 Z" fill="#FBBC04" />
+    <!-- Bottom petal (Green) -->
+    <path d="M 0 0 L 0 34 A 17 17 0 0 1 -17 17 A 17 17 0 0 1 0 0 Z" fill="#34A853" />
+    <!-- Left petal (Blue) -->
+    <path d="M 0 0 L -34 0 A 17 17 0 0 1 -17 -17 A 17 17 0 0 1 0 0 Z" fill="#4285F4" />
+    <circle cx="0" cy="0" r="4" fill="#FFFFFF" />
+  </g>
+</svg>

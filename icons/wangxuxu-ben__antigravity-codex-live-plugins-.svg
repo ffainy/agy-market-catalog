@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141925"/>
+      <stop offset="100%" stop-color="#0D1119"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bg)" stroke="url(#ring)" stroke-width="4.5"/>
+  <!-- Antigravity Brain spark (top-left) -->
+  <path d="M40 31l2.8 7.2L50 41l-7.2 2.8L40 51l-2.8-7.2L30 41l7.2-2.8L40 31Z" fill="#60A5FA"/>
+  <!-- Bridge sync arrows -->
+  <path d="M56 41h34" stroke="#94A3B8" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M84 34l7 7-7 7" stroke="#60A5FA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Codex terminal chevron + lines (bottom-left) -->
+  <path d="M32 67l10 10-10 10" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 87h22" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+  <!-- Live pulse indicator (bottom-right) -->
+  <circle cx="88" cy="83" r="13" fill="#34D399" fill-opacity="0.22"/>
+  <circle cx="88" cy="83" r="7.5" fill="#34D399"/>
+</svg>

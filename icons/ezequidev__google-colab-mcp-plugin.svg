@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Google Colab">
+  <!-- Interlocking Colab-inspired infinity arcs with ~10% transparent padding -->
+  <g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left outer amber arc -->
+    <path d="M55 41.5 A27 27 0 1 0 55 86.5" stroke="#F9AB00"/>
+    <!-- Left inner bridge -->
+    <path d="M55 41.5 A27 27 0 0 1 64 64 A27 27 0 0 1 55 86.5" stroke="#E37400"/>
+    <!-- Right outer orange arc -->
+    <path d="M73 86.5 A27 27 0 1 0 73 41.5" stroke="#E37400"/>
+    <!-- Right inner highlight arc -->
+    <path d="M73 41.5 A27 27 0 0 0 64 64 A27 27 0 0 0 73 86.5" stroke="#F9AB00"/>
+  </g>
+</svg>

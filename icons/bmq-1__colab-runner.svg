@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Colab Runner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Left interlocking Colab-inspired ring -->
+  <path d="M 48 40 A 24 24 0 1 0 48 88 A 24 24 0 0 0 64 82" fill="none" stroke="url(#amber)" stroke-width="11" stroke-linecap="round"/>
+  <!-- Right interlocking ring -->
+  <path d="M 80 88 A 24 24 0 1 0 80 40 A 24 24 0 0 0 64 46" fill="none" stroke="url(#gold)" stroke-width="11" stroke-linecap="round"/>
+  <!-- Crisp play/execute glyph -->
+  <polygon points="57,51 57,77 77,64" fill="#f8fafc"/>
+</svg>

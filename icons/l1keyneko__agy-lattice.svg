@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <!-- 清透浅色基底（微冷玉白，避免在纯白页面融边） -->
+    <linearGradient id="bg-light" x1="14" y1="10" x2="114" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="58%" stop-color="#F5F8FD"/>
+      <stop offset="100%" stop-color="#ECF2FA"/>
+    </linearGradient>
+
+    <!-- 右上角纤细渐细流光渐变（两端自然渐隐透明） -->
+    <linearGradient id="rim-aurora" x1="64" y1="10" x2="118" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#48C6EF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#48C6EF" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#7B84D8" stop-opacity="0.98"/>
+      <stop offset="80%" stop-color="#DF77A6" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#E86F8C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 活跃行：纯粹饱满的 Aurora 流光渐变（无轮廓、无多余高光） -->
+    <linearGradient id="aurora-dot" x1="41" y1="49.5" x2="52" y2="60.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#48C6EF"/>
+      <stop offset="100%" stop-color="#6694E3"/>
+    </linearGradient>
+    <linearGradient id="aurora-bar" x1="58" y1="55" x2="99" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#48C6EF"/>
+      <stop offset="35%" stop-color="#6A8BE5"/>
+      <stop offset="70%" stop-color="#9E7FE0"/>
+      <stop offset="100%" stop-color="#DF77A6"/>
+    </linearGradient>
+
+    <!-- 纯白胶囊/圆点细微曲面受光渐变（增强拟物立体感） -->
+    <linearGradient id="white-3d" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#EEF2F8"/>
+    </linearGradient>
+
+    <!-- 主容器柔和外投影（浅色/深色背景均清晰立体，无硬边框感） -->
+    <filter id="card-shadow" x="-12%" y="-10%" width="124%" height="126%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="0.8" stdDeviation="1.1" flood-color="#0F172A" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="2.4" stdDeviation="2.6" flood-color="#1E3A6E" flood-opacity="0.12"/>
+    </filter>
+
+    <!-- 纯白前景双层物理拟物阴影（近层接触阴影 + 远层悬浮弥散阴影） -->
+    <filter id="pill-shadow" x="-35%" y="-60%" width="170%" height="260%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.4" stdDeviation="1.3" flood-color="#1A3362" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="4.2" stdDeviation="3.4" flood-color="#1E3A6E" flood-opacity="0.22"/>
+    </filter>
+
+    <!-- 活跃流光行双层拟物立体投影（深层物理接触阴影 + 柔和彩色悬浮光影） -->
+    <filter id="aurora-shadow" x="-35%" y="-60%" width="170%" height="260%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.3" flood-color="#243066" flood-opacity="0.24"/>
+      <feDropShadow dx="0" dy="4.4" stdDeviation="3.6" flood-color="#5A6AD4" flood-opacity="0.36"/>
+    </filter>
+
+    <!-- 活跃流光柔和光晕滤镜 -->
+    <filter id="aurora-glow" x="-35%" y="-90%" width="170%" height="280%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+
+    <!-- 圆角容器裁切 -->
+    <clipPath id="card-clip">
+      <rect x="10" y="10" width="108" height="108" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <!-- 浅色圆角容器基底（带柔和立体外投影） -->
+  <rect x="10" y="10" width="108" height="108" rx="28" fill="url(#bg-light)" filter="url(#card-shadow)"/>
+
+  <!-- 容器内部：类 Trianglify 低多边形晶面背景（左下角浓郁蓝青，向右上角渐隐透明） -->
+  <g clip-path="url(#card-clip)">
+    <g>
+      <polygon points="8,8 38,8 33,40" fill="rgb(135,188,233)" fill-opacity="0.33" stroke="rgb(135,188,233)" stroke-opacity="0.20" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="8,8 33,40 8,34" fill="rgb(108,189,232)" fill-opacity="0.33" stroke="rgb(108,189,232)" stroke-opacity="0.20" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="38,8 66,8 33,40" fill="rgb(147,184,232)" fill-opacity="0.25" stroke="rgb(147,184,232)" stroke-opacity="0.15" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="66,8 69,31 33,40" fill="rgb(138,187,233)" fill-opacity="0.17" stroke="rgb(138,187,233)" stroke-opacity="0.10" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="66,8 94,8 97,39" fill="rgb(184,202,238)" fill-opacity="0.13" stroke="rgb(184,202,238)" stroke-opacity="0.08" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="66,8 97,39 69,31" fill="rgb(156,182,232)" fill-opacity="0.12" stroke="rgb(156,182,232)" stroke-opacity="0.07" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="94,8 120,8 97,39" fill="rgb(202,216,242)" fill-opacity="0.09" stroke="rgb(202,216,242)" stroke-opacity="0.06" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="120,8 120,35 97,39" fill="rgb(186,204,239)" fill-opacity="0.03" stroke="rgb(186,204,239)" stroke-opacity="0.02" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="8,34 33,40 8,66" fill="rgb(94,176,228)" fill-opacity="0.41" stroke="rgb(94,176,228)" stroke-opacity="0.25" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="33,40 40,61 8,66" fill="rgb(107,188,232)" fill-opacity="0.47" stroke="rgb(107,188,232)" stroke-opacity="0.28" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="33,40 69,31 62,68" fill="rgb(123,191,234)" fill-opacity="0.26" stroke="rgb(123,191,234)" stroke-opacity="0.15" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="33,40 62,68 40,61" fill="rgb(119,193,234)" fill-opacity="0.39" stroke="rgb(119,193,234)" stroke-opacity="0.23" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="69,31 97,39 62,68" fill="rgb(150,184,232)" fill-opacity="0.25" stroke="rgb(150,184,232)" stroke-opacity="0.15" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="97,39 91,60 62,68" fill="rgb(137,188,233)" fill-opacity="0.18" stroke="rgb(137,188,233)" stroke-opacity="0.11" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="97,39 120,35 120,67" fill="rgb(181,200,238)" fill-opacity="0.13" stroke="rgb(181,200,238)" stroke-opacity="0.08" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="97,39 120,67 91,60" fill="rgb(152,183,232)" fill-opacity="0.12" stroke="rgb(152,183,232)" stroke-opacity="0.07" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="8,66 40,61 34,96" fill="rgb(93,175,228)" fill-opacity="0.55" stroke="rgb(93,175,228)" stroke-opacity="0.33" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="8,66 34,96 8,93" fill="rgb(70,147,216)" fill-opacity="0.57" stroke="rgb(70,147,216)" stroke-opacity="0.34" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="40,61 62,68 34,96" fill="rgb(105,186,231)" fill-opacity="0.47" stroke="rgb(105,186,231)" stroke-opacity="0.28" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="62,68 68,89 34,96" fill="rgb(94,176,228)" fill-opacity="0.40" stroke="rgb(94,176,228)" stroke-opacity="0.24" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="62,68 91,60 96,95" fill="rgb(122,192,234)" fill-opacity="0.25" stroke="rgb(122,192,234)" stroke-opacity="0.15" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="62,68 96,95 68,89" fill="rgb(121,192,234)" fill-opacity="0.39" stroke="rgb(121,192,234)" stroke-opacity="0.23" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="91,60 120,67 96,95" fill="rgb(139,187,233)" fill-opacity="0.19" stroke="rgb(139,187,233)" stroke-opacity="0.11" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="120,67 120,91 96,95" fill="rgb(150,184,232)" fill-opacity="0.26" stroke="rgb(150,184,232)" stroke-opacity="0.16" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="8,93 34,96 8,120" fill="rgb(68,142,214)" fill-opacity="0.71" stroke="rgb(68,142,214)" stroke-opacity="0.43" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="34,96 37,120 8,120" fill="rgb(63,131,207)" fill-opacity="0.65" stroke="rgb(63,131,207)" stroke-opacity="0.39" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="34,96 68,89 65,120" fill="rgb(93,175,228)" fill-opacity="0.54" stroke="rgb(93,175,228)" stroke-opacity="0.32" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="34,96 65,120 37,120" fill="rgb(70,149,217)" fill-opacity="0.57" stroke="rgb(70,149,217)" stroke-opacity="0.34" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="68,89 96,95 65,120" fill="rgb(98,179,229)" fill-opacity="0.39" stroke="rgb(98,179,229)" stroke-opacity="0.23" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="96,95 93,120 65,120" fill="rgb(107,187,232)" fill-opacity="0.45" stroke="rgb(107,187,232)" stroke-opacity="0.27" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="96,95 120,91 120,120" fill="rgb(126,191,233)" fill-opacity="0.26" stroke="rgb(126,191,233)" stroke-opacity="0.16" stroke-width="0.6" stroke-linejoin="round"/>
+      <polygon points="96,95 120,120 93,120" fill="rgb(120,192,234)" fill-opacity="0.38" stroke="rgb(120,192,234)" stroke-opacity="0.23" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 右上角纤细渐细流光条（无内晕，延伸至 64px，两端平滑收细消失） -->
+    <path d="M 64 10 L 90 10 A 28 28 0 0 1 118 38 L 118 64 C 118 54 116.2 46 116.2 38 A 26.2 26.2 0 0 0 90 11.8 C 82 11.8 74 10 64 10 Z" fill="url(#rim-aurora)"/>
+  </g>
+
+  <!-- === 极简分层序列结构（无连线，全圆形标记） === -->
+
+  <!-- Row 1：左对齐纯白圆形标记 + 较长胶囊条 -->
+  <g filter="url(#pill-shadow)">
+    <circle cx="34.5" cy="37" r="5.5" fill="url(#white-3d)"/>
+    <rect x="46" y="31.5" width="44" height="11" rx="5.5" fill="url(#white-3d)"/>
+  </g>
+
+  <!-- Row 2：缩进活跃视觉锚点（纯粹实心流光渐变，无轮廓、无高光，强立体投影） -->
+  <g>
+    <!-- 柔和极光环境色晕 -->
+    <circle cx="46.5" cy="57" r="5.5" fill="#48C6EF" opacity="0.30" filter="url(#aurora-glow)"/>
+    <rect x="58" y="51.5" width="41" height="11" rx="5.5" fill="url(#aurora-bar)" opacity="0.32" filter="url(#aurora-glow)"/>
+
+    <!-- 纯粹流光圆点与流光胶囊条（双层拟物阴影） -->
+    <g filter="url(#aurora-shadow)">
+      <circle cx="46.5" cy="55" r="5.5" fill="url(#aurora-dot)"/>
+      <rect x="58" y="49.5" width="41" height="11" rx="5.5" fill="url(#aurora-bar)"/>
+    </g>
+  </g>
+
+  <!-- Row 3：回归左对齐 + 较短胶囊条 -->
+  <g filter="url(#pill-shadow)">
+    <circle cx="34.5" cy="73" r="5.5" fill="url(#white-3d)"/>
+    <rect x="46" y="67.5" width="33" height="11" rx="5.5" fill="url(#white-3d)"/>
+  </g>
+
+  <!-- Row 4：左对齐 + 与 Row 1 呼应的胶囊条 -->
+  <g filter="url(#pill-shadow)">
+    <circle cx="34.5" cy="91" r="5.5" fill="url(#white-3d)"/>
+    <rect x="46" y="85.5" width="44" height="11" rx="5.5" fill="url(#white-3d)"/>
+  </g>
+</svg>

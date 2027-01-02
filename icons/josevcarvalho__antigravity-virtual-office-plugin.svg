@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Hard comic drop shadow -->
+  <rect x="17" y="17" width="98" height="98" rx="22" fill="#141418"/>
+  <!-- Vibrant comic yellow badge -->
+  <rect x="12" y="12" width="98" height="98" rx="22" fill="#FFE066" stroke="#141418" stroke-width="6"/>
+  <!-- Isometric room floor -->
+  <polygon points="61,95 27,76 61,57 95,76" fill="#FF9F43" stroke="#141418" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Left wall -->
+  <polygon points="27,76 27,42 61,23 61,57" fill="#FFFDF7" stroke="#141418" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Right wall -->
+  <polygon points="61,57 61,23 95,42 95,76" fill="#7EE2FF" stroke="#141418" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Minimalist whiteboard on left wall -->
+  <polygon points="34,62 34,47 54,36 54,51" fill="#FFFDF7" stroke="#141418" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Clean Scribblenauts silhouette figure -->
+  <path d="M51,83 L53,69 L69,69 L71,83 Z" fill="#2EC4B6" stroke="#141418" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="61" cy="59" r="10.5" fill="#F2C9AC" stroke="#141418" stroke-width="4"/>
+  <path d="M51,56 A10.5,10.5 0 0,1 71,56 Z" fill="#2A201D" stroke="#141418" stroke-width="3.5"/>
+  <circle cx="57.5" cy="61" r="1.7" fill="#141418"/>
+  <circle cx="64.5" cy="61" r="1.7" fill="#141418"/>
+</svg>

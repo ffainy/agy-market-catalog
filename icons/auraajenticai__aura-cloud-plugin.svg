@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Aura Ajentic AI">
+  <defs>
+    <linearGradient id="bgAura" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1b3e"/>
+      <stop offset="100%" stop-color="#060c1f"/>
+    </linearGradient>
+    <linearGradient id="cyanPulse" x1="24" y1="24" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgAura)"/>
+  <rect x="4" y="4" width="120" height="120" rx="24" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="40" stroke="url(#cyanPulse)" stroke-opacity="0.28" stroke-width="3.5" stroke-dasharray="10 7"/>
+  <path d="M64 28L92 94H78L71.8 78H56.2L50 94H36L64 28ZM64 48.5L59.4 66H68.6L64 48.5Z" fill="url(#cyanPulse)"/>
+  <path d="M96 24L99 31L106 34L99 37L96 44L93 37L86 34L93 31L96 24Z" fill="#38bdf8"/>
+</svg>

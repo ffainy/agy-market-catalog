@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a344c"/>
+      <stop offset="100%" stop-color="#0b1520"/>
+    </linearGradient>
+    <linearGradient id="hibGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd97a"/>
+      <stop offset="55%" stop-color="#ff9c7a"/>
+      <stop offset="100%" stop-color="#f26b6b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#ff9c7a" stroke-opacity="0.72" stroke-width="2.5"/>
+
+  <!-- Glowing turquoise ocean wave arcs -->
+  <path d="M26 84 C42 74 56 94 74 84 C86 77 95 82 102 86" fill="none" stroke="#74ebe5" stroke-width="3" stroke-linecap="round" opacity="0.88"/>
+  <path d="M32 95 C46 87 60 102 78 94 C88 90 94 92 98 94" fill="none" stroke="#74ebe5" stroke-width="2" stroke-linecap="round" opacity="0.52"/>
+
+  <!-- Stylized blooming tropical hibiscus flower -->
+  <g transform="translate(64, 54)">
+    <g fill="url(#hibGrad)">
+      <ellipse cx="0" cy="-16" rx="10" ry="13"/>
+      <ellipse cx="0" cy="-16" rx="10" ry="13" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-16" rx="10" ry="13" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-16" rx="10" ry="13" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-16" rx="10" ry="13" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="5" fill="#132333"/>
+    <circle cx="0" cy="0" r="2.6" fill="#ffd97a"/>
+  </g>
+
+  <!-- Evening tropical stars -->
+  <path d="M36 33 L37.3 36.4 L40.7 37.7 L37.3 39 L36 42.4 L34.7 39 L31.3 37.7 L34.7 36.4 Z" fill="#ffd97a"/>
+  <circle cx="94" cy="36" r="2" fill="#74ebe5" opacity="0.9"/>
+</svg>

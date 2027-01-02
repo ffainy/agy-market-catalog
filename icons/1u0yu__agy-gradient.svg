@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ag-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="ag-glass" x1="14" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.56"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#ag-bg)"/>
+  <rect x="11" y="11" width="42" height="42" rx="12" fill="url(#ag-glass)" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.5"/>
+  <path d="M22 39L32 19L42 39H36.6L32 29.4L27.4 39H22Z" fill="#0F172A" fill-opacity="0.82"/>
+  <circle cx="32" cy="41.5" r="2.6" fill="#0F172A" fill-opacity="0.82"/>
+</svg>

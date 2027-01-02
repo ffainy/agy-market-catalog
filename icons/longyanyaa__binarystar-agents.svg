@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" role="img" aria-label="双星系统 BinaryStar">
+  <style>
+    .s { stroke: #E2E8F0; }
+    .f { fill: #E2E8F0; }
+    @media (prefers-color-scheme: light) {
+      .s { stroke: #1E293B; }
+      .f { fill: #1E293B; }
+    }
+  </style>
+  <!-- Pure single-orbit binary star icon aligned with Antigravity native monochrome stroke icons -->
+  <ellipse cx="12" cy="12" rx="9.4" ry="4.5" transform="rotate(-35 12 12)" class="s" stroke-width="1.65" stroke-linecap="round"/>
+  <!-- Primary star on upper-left apoapsis -->
+  <circle cx="6.8" cy="8.2" r="2.65" class="f"/>
+  <!-- Companion star on lower-right periapsis -->
+  <circle cx="17.4" cy="15.8" r="1.9" class="f"/>
+</svg>

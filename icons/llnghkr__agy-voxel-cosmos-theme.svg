@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgBadge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191233"/>
+      <stop offset="100%" stop-color="#0d091a"/>
+    </linearGradient>
+    <linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5ccff"/>
+      <stop offset="100%" stop-color="#be94ff"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e6dff"/>
+      <stop offset="100%" stop-color="#6b3fd6"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d35b8"/>
+      <stop offset="100%" stop-color="#361c75"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#be94ff" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#7c4dff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7c4dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded cosmic badge with ~10% outer margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgBadge)" stroke="#c7a3ff" stroke-opacity="0.45" stroke-width="2.5"/>
+  <circle cx="64" cy="62" r="44" fill="url(#coreGlow)"/>
+
+  <!-- Background cosmic pixel stars -->
+  <rect x="28" y="30" width="5" height="5" fill="#ffd28a"/>
+  <rect x="94" y="29" width="4" height="4" fill="#8fd3ff"/>
+  <rect x="92" y="88" width="5" height="5" fill="#e5ccff"/>
+  <rect x="31" y="86" width="4" height="4" fill="#ff96cc"/>
+
+  <!-- Small floating satellite voxel (top-left) -->
+  <g transform="translate(34, 42)">
+    <polygon points="8,0 16,4.5 8,9 0,4.5" fill="#8fd3ff"/>
+    <polygon points="0,4.5 8,9 8,17.5 0,13" fill="#4f94d4"/>
+    <polygon points="16,4.5 8,9 8,17.5 16,13" fill="#31619c"/>
+  </g>
+
+  <!-- Small floating satellite voxel (bottom-right) -->
+  <g transform="translate(79, 68)">
+    <polygon points="8,0 16,4.5 8,9 0,4.5" fill="#ffe0a8"/>
+    <polygon points="0,4.5 8,9 8,17.5 0,13" fill="#e8a75d"/>
+    <polygon points="16,4.5 8,9 8,17.5 16,13" fill="#b37136"/>
+  </g>
+
+  <!-- Center hero isometric amethyst voxel -->
+  <g transform="translate(64, 64)">
+    <polygon points="0,-27 25,-13.5 0,0 -25,-13.5" fill="url(#topFace)"/>
+    <polygon points="-25,-13.5 0,0 0,27 -25,13.5" fill="url(#leftFace)"/>
+    <polygon points="25,-13.5 0,0 0,27 25,13.5" fill="url(#rightFace)"/>
+    <!-- Crisp inner highlight ridges -->
+    <polyline points="-25,-13.5 0,0 25,-13.5" fill="none" stroke="#f5ecff" stroke-opacity="0.7" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="27" stroke="#e2c6ff" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+
+  <!-- Voxel 4-point sparkle star above hero cube -->
+  <g fill="#ffe6b5">
+    <rect x="78" y="25" width="4" height="12"/>
+    <rect x="74" y="29" width="12" height="4"/>
+    <rect x="78" y="29" width="4" height="4" fill="#ffffff"/>
+  </g>
+</svg>

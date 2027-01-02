@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E6FB8"/>
+      <stop offset="56%" stop-color="#76C4F0"/>
+      <stop offset="100%" stop-color="#F6F9FC"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#D7DEE6"/>
+      <stop offset="100%" stop-color="#8C97A4"/>
+    </linearGradient>
+    <clipPath id="badgeClip">
+      <rect x="26" y="26" width="204" height="204" rx="44"/>
+    </clipPath>
+  </defs>
+  <!-- Outer badge with ~10% transparent margin and high-contrast border -->
+  <g clip-path="url(#badgeClip)">
+    <rect x="26" y="26" width="204" height="204" fill="url(#skyG)"/>
+    <!-- Rising Sun -->
+    <circle cx="168" cy="84" r="28" fill="#E63946" opacity="0.92"/>
+    <!-- Stylized Mt. Fuji -->
+    <path d="M26 168 L104 82 L124 82 L202 168 Z" fill="#23374D"/>
+    <path d="M104 82 L124 82 L144 106 L128 101 L118 111 L107 100 L91 108 Z" fill="#FFFFFF"/>
+    <!-- Dark Carbon Lower Motorsport Deck -->
+    <path d="M26 154 L230 154 L230 230 L26 230 Z" fill="#141920"/>
+    <!-- AMG Panamericana Vertical Slats Grille Motif -->
+    <path d="M58 164 Q128 156 198 164 L188 198 Q128 204 68 198 Z" fill="#0B0E12" stroke="#D7DEE6" stroke-width="2.5"/>
+    <g stroke="url(#chrome)" stroke-width="3.2" stroke-linecap="round">
+      <line x1="76"  y1="166" x2="79"  y2="195"/>
+      <line x1="89"  y1="164" x2="91"  y2="196"/>
+      <line x1="102" y1="163" x2="103" y2="197"/>
+      <line x1="115" y1="162" x2="115" y2="198"/>
+      <line x1="141" y1="162" x2="141" y2="198"/>
+      <line x1="154" y1="163" x2="153" y2="197"/>
+      <line x1="167" y1="164" x2="165" y2="196"/>
+      <line x1="180" y1="166" x2="177" y2="195"/>
+    </g>
+    <!-- Central Three-Pointed Star Ring Emblem (abstract motorsport compass) -->
+    <circle cx="128" cy="180" r="14" fill="#141920" stroke="#F4F7FA" stroke-width="2.8"/>
+    <path d="M128 168 L130 179 L139 187 L128 182 L117 187 L126 179 Z" fill="#F4F7FA"/>
+    <!-- 4-Season Chromatic Racing Kerb Stripe (Spring / Summer / Autumn / Winter) -->
+    <rect x="26"    y="214" width="51" height="16" fill="#D9385A"/>
+    <rect x="77"    y="214" width="51" height="16" fill="#0F82BE"/>
+    <rect x="128"   y="214" width="51" height="16" fill="#D4951A"/>
+    <rect x="179"   y="214" width="51" height="16" fill="#199B57"/>
+  </g>
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="none" stroke="#18212B" stroke-opacity="0.32" stroke-width="3"/>
+</svg>

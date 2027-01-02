@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#382542"/>
+      <stop offset="100%" stop-color="#120d16"/>
+    </linearGradient>
+  </defs>
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#ff8fb8" stroke-opacity="0.72" stroke-width="2.5"/>
+  <g transform="translate(64,64)" fill="#ff8fb8">
+            <path d="M0,-4 C-6,-12 -7,-24 -2,-26 C0,-27 0,-22 0,-21 C0,-22 0,-27 2,-26 C7,-24 6,-12 0,-4 Z"/>
+            <path d="M0,-4 C-6,-12 -7,-24 -2,-26 C0,-27 0,-22 0,-21 C0,-22 0,-27 2,-26 C7,-24 6,-12 0,-4 Z" transform="rotate(72)"/>
+            <path d="M0,-4 C-6,-12 -7,-24 -2,-26 C0,-27 0,-22 0,-21 C0,-22 0,-27 2,-26 C7,-24 6,-12 0,-4 Z" transform="rotate(144)"/>
+            <path d="M0,-4 C-6,-12 -7,-24 -2,-26 C0,-27 0,-22 0,-21 C0,-22 0,-27 2,-26 C7,-24 6,-12 0,-4 Z" transform="rotate(216)"/>
+            <path d="M0,-4 C-6,-12 -7,-24 -2,-26 C0,-27 0,-22 0,-21 C0,-22 0,-27 2,-26 C7,-24 6,-12 0,-4 Z" transform="rotate(288)"/>
+            <circle cx="0" cy="0" r="5" fill="#ffd17a"/>
+          </g>
+</svg>

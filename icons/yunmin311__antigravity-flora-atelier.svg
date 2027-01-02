@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <!-- Clean architectural obsidian-slate base (zero gaudy gradient) -->
+    <linearGradient id="squircleRim" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#e8fbff" stop-opacity="0.36"/>
+      <stop offset="35%" stop-color="#8de2ea" stop-opacity="0.14"/>
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#c4f3f7" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Soft ambient optical caustics cast by the glass flower onto the obsidian slate -->
+    <radialGradient id="caustic" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#7ce4ec" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#3aa8b8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0c1419" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Translucent crystal-glass petal fills (3 subtle harmonious glass tints) -->
+    <linearGradient id="petalIce" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="48%" stop-color="#bceef2" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#65cdd8" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="petalAqua" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#e6fbfc" stop-opacity="0.54"/>
+      <stop offset="50%" stop-color="#7ad9e4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2c8d9e" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="petalBlush" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fff7f0" stop-opacity="0.58"/>
+      <stop offset="52%" stop-color="#d8eef0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#74cdd6" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Crisp Fresnel specular glass rim highlight on each petal -->
+    <linearGradient id="petalRim" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#c8f6fa" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7ad9e4" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Luminous warm champagne-pearl refractive center glow -->
+    <radialGradient id="prismCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#f2c879" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#7ce4ec" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sculpted asymmetric glass-lens petal path -->
+    <path id="glassPetalShape" d="M 1,-4.5 C 14,-8.5 24,-22 16,-34 C 9,-42 -8,-37 -10.5,-21.5 C -12,-11.5 -5.5,-4.5 1,-4.5 Z"/>
+  </defs>
+
+  <!-- Solid matte obsidian squircle with whisper-fine glass bevel rim -->
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="#0c151b"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#caustic)"/>
+  <rect x="12.75" y="12.75" width="102.5" height="102.5" rx="25.25" fill="none" stroke="url(#squircleRim)" stroke-width="1.4"/>
+
+  <!-- Sculptural 5-fold overlapping translucent glass-lens blossom -->
+  <g transform="translate(64 64.5)">
+    <g transform="rotate(0)">
+      <use href="#glassPetalShape" fill="url(#petalIce)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(72)">
+      <use href="#glassPetalShape" fill="url(#petalAqua)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(144)">
+      <use href="#glassPetalShape" fill="url(#petalBlush)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(216)">
+      <use href="#glassPetalShape" fill="url(#petalAqua)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(288)">
+      <use href="#glassPetalShape" fill="url(#petalIce)" stroke="url(#petalRim)" stroke-width="1.1"/>
+    </g>
+
+    <!-- Refractive optical glass prism aperture at center -->
+    <circle cx="0" cy="0" r="12.5" fill="url(#prismCore)"/>
+    <circle cx="0" cy="0" r="3.4" fill="#fff7e2" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.90" stroke-width="0.9"/>
+  </g>
+</svg>

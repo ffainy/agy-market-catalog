@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Context Meter">
+  <style>
+    .cm-track { stroke: #1F1F1F; stroke-opacity: 0.12; }
+    .cm-spark { fill: #1F1F1F; }
+    @media (prefers-color-scheme: dark) {
+      .cm-track { stroke: #FFFFFF; stroke-opacity: 0.16; }
+      .cm-spark { fill: #F8FAFC; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="cm-grad" x1="28" y1="96" x2="104" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="52%" stop-color="#5E8BFF"/>
+      <stop offset="100%" stop-color="#7C5CFC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Adaptive circular context track -->
+  <circle class="cm-track" cx="64" cy="64" r="44" stroke-width="10"/>
+
+  <!-- Open 250° precision progress arc (135° to 385°) -->
+  <path d="M 32.89 95.11 A 44 44 0 1 1 103.88 82.60" stroke="url(#cm-grad)" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Crisp 4-point Antigravity/Gemini spark -->
+  <path class="cm-spark" d="M 64 46 C 65.8 57.5 70.5 62.2 82 64 C 70.5 65.8 65.8 70.5 64 82 C 62.2 70.5 57.5 65.8 46 64 C 57.5 62.2 62.2 57.5 64 46 Z"/>
+</svg>

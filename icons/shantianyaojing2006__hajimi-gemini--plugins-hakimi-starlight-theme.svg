@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#252B52"/>
+      <stop offset="100%" stop-color="#101324"/>
+    </radialGradient>
+    <linearGradient id="star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="50%" stop-color="#C09BFF"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+    <linearGradient id="ears" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bg)" stroke="#C09BFF" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M31 53 L38 27 L55 43 Z" fill="url(#ears)" opacity="0.88"/>
+  <path d="M97 53 L90 27 L73 43 Z" fill="url(#ears)" opacity="0.88"/>
+  <ellipse cx="64" cy="68" rx="34" ry="13" fill="none" stroke="#82CFFF" stroke-opacity="0.45" stroke-width="2" transform="rotate(-18 64 68)"/>
+  <path d="M64 36 C67 54 74 61 92 64 C74 67 67 74 64 92 C61 74 54 67 36 64 C54 61 61 54 64 36 Z" fill="url(#star)"/>
+  <circle cx="53" cy="64" r="2.6" fill="#FF749A"/>
+  <circle cx="75" cy="64" r="2.6" fill="#FCD34D"/>
+  <circle cx="91" cy="40" r="2" fill="#FCD34D" opacity="0.9"/>
+  <circle cx="38" cy="88" r="1.6" fill="#93C5FD" opacity="0.85"/>
+</svg>

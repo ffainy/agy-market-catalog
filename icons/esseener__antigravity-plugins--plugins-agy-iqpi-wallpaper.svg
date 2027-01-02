@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2028"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="26" y1="26" x2="102" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="36" y1="34" x2="92" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E19C"/>
+      <stop offset="50%" stop-color="#D7A74F"/>
+      <stop offset="100%" stop-color="#9A6B22"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="24" y="24" width="80" height="80" rx="16" fill="url(#glass)" stroke="url(#gold)" stroke-width="2.2"/>
+  <path d="M36 86 L54 62 L68 76 L80 56 L94 86 Z" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="48" cy="46" r="7" fill="url(#gold)"/>
+  <path d="M64 31 L67.5 39.5 L76 43 L67.5 46.5 L64 55 L60.5 46.5 L52 43 L60.5 39.5 Z" fill="url(#gold)"/>
+</svg>

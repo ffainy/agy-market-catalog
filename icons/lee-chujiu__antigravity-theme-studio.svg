@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="logo-halo" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#060914" stop-opacity="0.96"/>
+      <stop offset="46%" stop-color="#060914" stop-opacity="0.96"/>
+      <stop offset="60%" stop-color="#2FD4F0" stop-opacity="0.9"/>
+      <stop offset="76%" stop-color="#A855F7" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo-disk" x1="0%" y1="65%" x2="100%" y2="35%">
+      <stop offset="0%" stop-color="#2FD4F0" stop-opacity="0.1"/>
+      <stop offset="26%" stop-color="#2FD4F0" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#FDE68A" stop-opacity="1"/>
+      <stop offset="76%" stop-color="#B48CFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#B48CFF" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="logo-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2FD4F0"/>
+      <stop offset="55%" stop-color="#7C8BFF"/>
+      <stop offset="100%" stop-color="#F5C26B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Dyson ring with >=10% baked margin -->
+  <circle cx="128" cy="128" r="98" fill="url(#logo-halo)"/>
+  <circle cx="128" cy="128" r="92" fill="none" stroke="url(#logo-ring)" stroke-width="5" stroke-dasharray="96 22 24 22" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="76" fill="none" stroke="#2FD4F0" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Singularity core + tilted accretion disk -->
+  <g transform="rotate(-22 128 128)">
+    <ellipse cx="128" cy="128" rx="92" ry="20" fill="none" stroke="url(#logo-disk)" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="128" cy="128" r="40" fill="#060A15" stroke="#F5C26B" stroke-width="3.2"/>
+    <path d="M 38 128 A 90 20 0 0 0 218 128" fill="none" stroke="url(#logo-disk)" stroke-width="7.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Corner sparkle -->
+  <path d="M196 52 Q196 66 210 66 Q196 66 196 80 Q196 66 182 66 Q196 66 196 52 Z" fill="#FDE68A"/>
+  <circle cx="66" cy="186" r="5" fill="#2FD4F0"/>
+</svg>

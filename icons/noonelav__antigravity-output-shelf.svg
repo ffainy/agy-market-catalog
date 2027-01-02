@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#E0E7FF" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded icon tile with ~10% outer margin -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)"/>
+  <!-- Document card floating above tray -->
+  <rect x="38" y="26" width="44" height="50" rx="7" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="46" y="38" width="24" height="4.5" rx="2.25" fill="#2563EB"/>
+  <rect x="46" y="47" width="28" height="4" rx="2" fill="#94A3B8"/>
+  <rect x="46" y="55" width="20" height="4" rx="2" fill="#94A3B8"/>
+  <!-- Outward drag arrow badge -->
+  <circle cx="88" cy="40" r="14" fill="#10B981" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M83 45 L93 35 M86 35 L93 35 L93 42" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom output tray -->
+  <path d="M28 68 H44 C46 76 54 81 64 81 C74 81 82 76 84 68 H100 V90 C100 97 94 102 87 102 H41 C34 102 28 97 28 90 Z" fill="url(#tray)"/>
+</svg>

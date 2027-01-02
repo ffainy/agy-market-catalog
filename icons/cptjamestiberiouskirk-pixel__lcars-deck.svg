@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="badgeClip">
+      <rect x="13" y="13" width="102" height="102" rx="21"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pure jet-black LCARS rounded badge with ~10% transparent outer margin -->
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#000000" stroke="#FF9966" stroke-width="2"/>
+
+  <g clip-path="url(#badgeClip)">
+    <!-- Bold top-left sweeping LCARS elbow in warm apricot-amber -->
+    <path d="M 20,72 L 20,44 A 22,22 0 0,1 42,22 L 76,22 L 76,36 L 56,36 A 10,10 0 0,0 46,46 L 46,72 Z" fill="#FF9966"/>
+
+    <!-- Top segmented flat bar and right half-pill endcap -->
+    <rect x="79" y="22" width="17" height="14" fill="#CC99CC"/>
+    <path d="M 99,22 L 103,22 A 7,7 0 0,1 103,36 L 99,36 Z" fill="#99AEFF"/>
+
+    <!-- Left vertical stacked blocks and bottom half-pill endcap -->
+    <rect x="20" y="75" width="26" height="15" fill="#99AEFF"/>
+    <path d="M 20,93 L 46,93 L 46,100.5 A 7.5,7.5 0 0,1 38.5,108 L 27.5,108 A 7.5,7.5 0 0,1 20,100.5 Z" fill="#FFCC66"/>
+
+    <!-- Subtle interior bay flat telemetry pills and status pips -->
+    <rect x="56" y="48" width="44" height="7" rx="3.5" fill="#FFCC66" fill-opacity="0.92"/>
+    <rect x="56" y="61" width="28" height="7" rx="3.5" fill="#CC99CC" fill-opacity="0.88"/>
+    <rect x="88" y="61" width="12" height="7" rx="3.5" fill="#99AEFF" fill-opacity="0.92"/>
+    <rect x="56" y="74" width="16" height="7" rx="3.5" fill="#FF9966" fill-opacity="0.92"/>
+    <rect x="76" y="74" width="30" height="7" rx="3.5" fill="#99AEFF" fill-opacity="0.82"/>
+
+    <!-- Lower-right miniature LCARS accent bar and pips -->
+    <rect x="56" y="92" width="8" height="10" rx="2" fill="#CC99CC" fill-opacity="0.72"/>
+    <rect x="68" y="92" width="8" height="10" rx="2" fill="#FFCC66" fill-opacity="0.88"/>
+    <rect x="80" y="95" width="26" height="7" rx="3.5" fill="#FF9966" fill-opacity="0.78"/>
+  </g>
+</svg>

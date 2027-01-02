@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f30"/>
+      <stop offset="55%" stop-color="#07111b"/>
+      <stop offset="100%" stop-color="#05130a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#40a8c4"/>
+      <stop offset="52%" stop-color="#235784"/>
+      <stop offset="100%" stop-color="#00ff41"/>
+    </linearGradient>
+    <linearGradient id="swatch-rc-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4abbd8"/>
+      <stop offset="100%" stop-color="#235784"/>
+    </linearGradient>
+    <linearGradient id="swatch-rc-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3f8fb"/>
+      <stop offset="100%" stop-color="#cde7f0"/>
+    </linearGradient>
+    <linearGradient id="swatch-matrix" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00ff41"/>
+      <stop offset="100%" stop-color="#007a1f"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer square badge with ~10% safe padding -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#bg)"/>
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="none" stroke="url(#ring)" stroke-width="5"/>
+
+  <!-- Subtle internal grid accent -->
+  <g stroke="#40a8c4" stroke-opacity="0.14" stroke-width="1.5">
+    <line x1="64" y1="24" x2="64" y2="232"/>
+    <line x1="128" y1="24" x2="128" y2="232"/>
+    <line x1="192" y1="24" x2="192" y2="232"/>
+    <line x1="24" y1="88" x2="232" y2="88"/>
+    <line x1="24" y1="168" x2="232" y2="168"/>
+  </g>
+
+  <!-- Layered theme swatch cards fanned like a designer deck -->
+  <!-- Left back card: Matrix Code -->
+  <g transform="rotate(-14 128 156)">
+    <rect x="64" y="68" width="76" height="114" rx="14" fill="#050a06" stroke="#00ff41" stroke-width="3"/>
+    <rect x="76" y="84" width="10" height="54" rx="5" fill="url(#swatch-matrix)" opacity="0.9"/>
+    <rect x="93" y="96" width="10" height="62" rx="5" fill="url(#swatch-matrix)" opacity="0.65"/>
+    <rect x="110" y="80" width="10" height="44" rx="5" fill="url(#swatch-matrix)" opacity="0.45"/>
+    <circle cx="81" cy="148" r="4" fill="#00ff41" filter="url(#glow)"/>
+    <circle cx="98" cy="166" r="3.5" fill="#b8ffd0"/>
+  </g>
+
+  <!-- Right back card: Ronoaldo Consulting Light -->
+  <g transform="rotate(14 128 156)">
+    <rect x="116" y="68" width="76" height="114" rx="14" fill="url(#swatch-rc-light)" stroke="#235784" stroke-width="3"/>
+    <rect x="128" y="86" width="52" height="10" rx="5" fill="#235784"/>
+    <rect x="128" y="106" width="42" height="8" rx="4" fill="#40a8c4"/>
+    <rect x="128" y="122" width="48" height="8" rx="4" fill="#40a8c4" opacity="0.55"/>
+    <rect x="128" y="150" width="32" height="14" rx="6" fill="#235784"/>
+  </g>
+
+  <!-- Center hero card: Ronoaldo Consulting Dark -->
+  <g>
+    <rect x="86" y="62" width="84" height="126" rx="16" fill="#091724" stroke="#5ccce8" stroke-width="3.5"/>
+    <rect x="98" y="76" width="60" height="60" rx="12" fill="url(#swatch-rc-dark)"/>
+    <!-- Crisp R monogram -->
+    <path d="M115 123V89h16c8 0 13 5 13 11.5 0 5-3 8.5-7.5 10l9 12.5h-9.5l-7.5-11H123v11h-8zm8-17.5h7.5c3.5 0 5.5-1.5 5.5-4s-2-4-5.5-4H123v8z" fill="#ffffff"/>
+    <!-- Palette indicator dots -->
+    <circle cx="106" cy="162" r="7" fill="#40a8c4"/>
+    <circle cx="128" cy="162" r="7" fill="#235784" stroke="#7ce4fb" stroke-width="1.5"/>
+    <circle cx="150" cy="162" r="7" fill="#00ff41" filter="url(#glow)"/>
+  </g>
+
+  <!-- Tiny corner telemetry ticks -->
+  <g stroke="#7ce4fb" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M44 68V52h16" fill="none"/>
+    <path d="M212 188v16h-16" fill="none" stroke="#00ff41"/>
+  </g>
+</svg>

@@ -1,0 +1,5439 @@
+{
+  "schemaVersion": 1,
+  "track": "verified",
+  "generatedAt": "2027-01-02T19:00:03.569Z",
+  "catalogVersion": "2027.0102.1",
+  "plugins": [
+    {
+      "id": "a16nights__antigravity-astral-quest",
+      "canonicalName": "sweetquest",
+      "scopedName": "a16nights--sweetquest",
+      "forceScopedInstall": false,
+      "displayName": "星辉委托板",
+      "description": {
+        "zh": "星辉委托板（Beta）：零依赖 Windows 多游戏日常调度、巡航流程工坊与二游活动甘特日历管家，支持 5 大脚本引擎可视化配置、自适应卡死守护、OCR 自动跳过及个人/多 QQ 群长图日报。",
+        "en": "AstralQuest (Beta): zero-dependency Windows multi-game daily scheduler, visual workflow studio, and gacha Gantt calendar with 5-engine config editors, stall guards, WinRT OCR auto-skip, and PNG daily reports."
+      },
+      "version": "0.1.14",
+      "gitTag": "v0.1.14",
+      "commitSha": "365d0868463bf83f2c67e6a9e391e948b4db16b2",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-astral-quest",
+        "repositoryId": 1475984540,
+        "ownerId": 104626775,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-astral-quest/archive/365d0868463bf83f2c67e6a9e391e948b4db16b2.tar.gz",
+        "sha256": "a797c1adf2ccbfcc16f03e5af6d037617e2aa1b2263af110afde54982c0dfc76",
+        "sizeBytes": 316327,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-astral-quest.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "automation"
+        ],
+        "tags": [
+          "writing",
+          "automation",
+          "workspace",
+          "skills",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 230,
+        "mcpServers": [
+          "sweetquest_sq"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "updatedAt": "2026-12-14T18:43:07Z",
+      "ranking": {
+        "score": 80.42,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.826,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-azure-compass",
+      "canonicalName": "agent-presets",
+      "scopedName": "a16nights--agent-presets",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝罗盘——Agent 预设与上下文监控",
+      "description": {
+        "zh": "苍蓝罗盘：Agent 工作模式预设中心、全局 AGENTS.md 无损热同步编辑器与上下文水位监测插件，支持自动 /compact 压缩联动、外接模型防掉线强化与苍蓝侧栏总控。",
+        "en": "Azure Compass: Agent preset hub, live global AGENTS.md editor with snapshot rollback, and context-window monitor with auto /compact dispatch and external model anti-drift guards."
+      },
+      "version": "1.10.0",
+      "gitTag": "v1.10.0",
+      "commitSha": "e4046cfd615064e42fca749b9dc87b14cf3396c9",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-azure-compass",
+        "repositoryId": 1464883304,
+        "ownerId": 104626775,
+        "stars": 3,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-azure-compass/archive/e4046cfd615064e42fca749b9dc87b14cf3396c9.tar.gz",
+        "sha256": "054604ea15767f4beda664449dc52de6762b7c02015018c16d81e34d5e95e4ce",
+        "sizeBytes": 403503,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-azure-compass.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "usage-monitor",
+          "monitor",
+          "compact",
+          "cloud",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agent-presets_agent-presets-nav"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "PreToolUse",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-31T00:20:36Z",
+      "ranking": {
+        "score": 85.96,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2419,
+          "freshness": 0.9707,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 3
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-azure-corridor",
+      "canonicalName": "azure-corridor",
+      "scopedName": "a16nights--azure-corridor",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝回廊——会话与工作区管理",
+      "description": {
+        "zh": "苍蓝回廊：100% 直连 Antigravity 2.35+ 官方 ConversationService 与工作区配置，支持 FTS5 正文全文搜索、官方分组/标签/归档双向同步与跨工作区转移续聊。",
+        "en": "Azure Corridor: 100% native Antigravity 2.35+ ConversationService and workspace manager with FTS5 full-text search, two-way groups/tags/archive sync, and cross-workspace session transfer."
+      },
+      "version": "1.2.3",
+      "gitTag": "v1.2.3",
+      "commitSha": "7c10fadfaf83fcc6273db3c4489e746f6b4e6c3c",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-azure-corridor",
+        "repositoryId": 1464978800,
+        "ownerId": 104626775,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-azure-corridor/archive/7c10fadfaf83fcc6273db3c4489e746f6b4e6c3c.tar.gz",
+        "sha256": "eda60c222db99905d54dbc0503464caf787d48a9bd19165e2e1093a7ebe426d7",
+        "sizeBytes": 339771,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-azure-corridor.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity"
+        ],
+        "tags": [
+          "cloud",
+          "code",
+          "sidebar",
+          "mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "azure-corridor_azure-corridor-nav"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "status": "TAG_MUTATION_BLOCKED",
+      "updatedAt": "2026-11-27T18:50:35Z",
+      "ranking": {
+        "score": 0,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.711,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 0,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false,
+        "status": "TAG_MUTATION_BLOCKED"
+      }
+    },
+    {
+      "id": "a16nights__antigravity-azure-drop",
+      "canonicalName": "azure-drop",
+      "scopedName": "a16nights--azure-drop",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝流笺——拖拽发图与原生文件标签",
+      "description": {
+        "zh": "苍蓝流笺：零 app.asar 侵入的 Antigravity 输入体验增强插件，经本机 CDP 支持拖拽/粘贴文件直插原生青色标签、内存截图无损 PNG 落盘、高清灯箱预览与顶栏面包屑右键菜单。",
+        "en": "Azure Drop: zero-patch Antigravity input enhancer via local CDP, offering drag/paste native file chips, lossless PNG screenshot capture with lightbox preview, and breadcrumb context menus."
+      },
+      "version": "1.1.3",
+      "gitTag": "v1.1.3",
+      "commitSha": "5b906c621b711b873343e860d13de692e17e4a5d",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-azure-drop",
+        "repositoryId": 1472515396,
+        "ownerId": 104626775,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-azure-drop/archive/5b906c621b711b873343e860d13de692e17e4a5d.tar.gz",
+        "sha256": "6f69bd65ebb84178f105d30530a6b647afa49eadcef993fe72c4659fa2da8063",
+        "sizeBytes": 108290,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-azure-drop.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "developer-tools"
+        ],
+        "tags": [
+          "drag-and-drop",
+          "clipboard",
+          "lossless-png",
+          "file-path",
+          "cdp",
+          "sidecar",
+          "azure-suite"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "azure-drop_azure-drop-nav"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-14T18:43:57Z",
+      "ranking": {
+        "score": 80.42,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.826,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-azure-lens",
+      "canonicalName": "azure-lens",
+      "scopedName": "a16nights--azure-lens",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝星瞳——多账号 Gemini 网页副脑",
+      "description": {
+        "zh": "苍蓝星瞳（Beta）：零依赖多账号 Gemini 网页副脑与原生侧栏插件，独立浏览器 Profile 物理隔离，支持 Antigravity MCP 静默上传本机文件审阅与 Deep Research 深度联网调研。",
+        "en": "Azure Lens (Beta): zero-dependency multi-account Gemini web co-pilot and native sidebar plugin with isolated browser profiles, silent MCP local file review, and Deep Research dispatch."
+      },
+      "version": "1.2.0",
+      "gitTag": "v1.2.0",
+      "commitSha": "ff0c7be6fdc5d538cea2cdc56a824131e32b2e70",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-azure-lens",
+        "repositoryId": 1475044698,
+        "ownerId": 104626775,
+        "stars": 7,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-azure-lens/archive/ff0c7be6fdc5d538cea2cdc56a824131e32b2e70.tar.gz",
+        "sha256": "9162a1d4c2475a885adb53ee9a0fd208c7dd43084f5c49cd21ecab178f5a74ce",
+        "sizeBytes": 327455,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-azure-lens.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "mcp-integrations"
+        ],
+        "tags": [
+          "cloud",
+          "sidebar",
+          "mcp-app",
+          "mcp",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 1528,
+        "mcpServers": [
+          "azure-lens_azure-lens",
+          "azure-lens_azure-lens-nav"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation"
+        ],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "lastEscalation": {
+        "fromVersion": "0.1.0",
+        "toVersion": "0.2.0",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_BADGES:lifecycle-hooks",
+          "ADDED_HOOKS:PreInvocation"
+        ],
+        "escalation": {
+          "addedBadges": [
+            "lifecycle-hooks"
+          ],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "PreInvocation"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 335,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-11-30T04:03:57.724Z"
+      },
+      "updatedAt": "2026-12-31T04:28:32Z",
+      "ranking": {
+        "score": 88.56,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.3442,
+          "freshness": 0.9725,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 7
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-azure-orbit",
+      "canonicalName": "azure-orbit",
+      "scopedName": "a16nights--azure-orbit",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝星轨",
+      "description": {
+        "zh": "苍蓝星轨：将外部大模型 API（DeepSeek / OpenAI / Anthropic / OpenRouter / Ollama 等）直接挂载进 Antigravity 左下角原生模型下拉菜单作为主脑使用，支持热读取与 2.35+ 补丁管理。",
+        "en": "Azure Orbit: mount external LLM APIs (DeepSeek, OpenAI, Anthropic, OpenRouter, Ollama) directly into Antigravity native model selector with hot-reload and 2.32+ to 2.35+ patch tools."
+      },
+      "version": "1.1.8",
+      "gitTag": "v1.1.8",
+      "commitSha": "d8666d92b6f1293084558723b297497fdf279f68",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-azure-orbit",
+        "repositoryId": 1464817805,
+        "ownerId": 104626775,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-azure-orbit/releases/download/v1.1.8/antigravity-azure-orbit.tar.gz",
+        "sha256": "d93db3aba345399e24d253891a9d27ca1e37fa566ff4147a8f2657f5524597b4",
+        "sizeBytes": 5198641,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-azure-orbit.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "mcp-integrations",
+          "agents-reasoning"
+        ],
+        "tags": [
+          "custom-models",
+          "deepseek",
+          "openai",
+          "anthropic",
+          "ollama",
+          "model-selector",
+          "azure-suite"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 196,
+        "mcpServers": [
+          "azure-orbit_azure-orbit"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-11-25T21:38:31Z",
+      "ranking": {
+        "score": 80.08,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.7,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-azure-wand",
+      "canonicalName": "azure-wand",
+      "scopedName": "a16nights--azure-wand",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝魔杖——Windows 桌面与网页操控",
+      "description": {
+        "zh": "苍蓝魔杖：Windows 低打扰可视化桌面与网页操控插件，内置 26 项 UIA / OCR / 后台网页 CDP 工具、15 状态独立输入动态 AI 光标、苍蓝玻璃思考浮窗与快捷键急停。",
+        "en": "Azure Wand: low-intrusion Windows desktop and web automation plugin with 26 UIA/OCR/CDP tools, a 15-state non-intrusive dynamic AI cursor, glass thought HUDs, and instant hotkeys."
+      },
+      "version": "1.8.1",
+      "gitTag": "v1.8.1",
+      "commitSha": "0b65e6d09acbd4ef8a60203b9443ba9250fd9e64",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-azure-wand",
+        "repositoryId": 1471061740,
+        "ownerId": 104626775,
+        "stars": 5,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-azure-wand/archive/0b65e6d09acbd4ef8a60203b9443ba9250fd9e64.tar.gz",
+        "sha256": "38cda81f9cbcc3ceefae097e589d39e9ae4918825fa1854126df8faabb1ce55d",
+        "sizeBytes": 9119597,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-azure-wand.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "mcp-integrations",
+          "automation"
+        ],
+        "tags": [
+          "windows",
+          "uia",
+          "ocr",
+          "cdp",
+          "desktop-automation",
+          "live-sense",
+          "browser-extension",
+          "cursor"
+        ],
+        "platforms": [
+          "win32"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 508,
+        "mcpServers": [
+          "azure-wand_azure-wand",
+          "azure-wand_azure-wand-independent",
+          "azure-wand_azure-wand-nav",
+          "azure-wand_azure-wand-sense"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "lastEscalation": {
+        "fromVersion": "1.4.1",
+        "toVersion": "1.5.1",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_MCP:azure-wand_azure-wand-sense"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [
+            "azure-wand_azure-wand-sense"
+          ],
+          "rulesTokenDelta": 138,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-04T22:25:13.509Z"
+      },
+      "updatedAt": "2026-12-25T21:37:33Z",
+      "ranking": {
+        "score": 86.34,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.301,
+          "freshness": 0.9205,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 5
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-external-orchestrator",
+      "canonicalName": "external-orchestrator",
+      "scopedName": "a16nights--external-orchestrator",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝协奏台——外部模型调度与省流",
+      "description": {
+        "zh": "苍蓝协奏台：零依赖多渠道外部大模型协同调度插件，自动委派 DeepSeek / OpenAI / Anthropic / 本地网关等模型执行文件读写与终端任务，支持自定义角色、容灾链与断路器。",
+        "en": "External Orchestrator: zero-dependency multi-provider LLM task router for Antigravity with custom worker profiles, fallback chains, circuit breakers, and a live sidecar console."
+      },
+      "version": "1.10.3",
+      "gitTag": "v1.10.3",
+      "commitSha": "08534b4b0af912d812a19e41650b87357b655c37",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-external-orchestrator",
+        "repositoryId": 1464757548,
+        "ownerId": 104626775,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-external-orchestrator/archive/08534b4b0af912d812a19e41650b87357b655c37.tar.gz",
+        "sha256": "c8ed115ec5bfe1917d891477bc50fe5534354c2205c125c6a07f29fe95978586",
+        "sizeBytes": 797285,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-external-orchestrator.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "subagent",
+          "sidebar",
+          "mcp-app",
+          "mcp",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 1401,
+        "mcpServers": [
+          "external-orchestrator_orchestrator"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "lastEscalation": {
+        "fromVersion": "1.4.6",
+        "toVersion": "1.2.2",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_MCP:external-orchestrator_external-orchestrator"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [
+            "external-orchestrator_external-orchestrator"
+          ],
+          "rulesTokenDelta": -19,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-11-27T16:42:33.750Z"
+      },
+      "updatedAt": "2026-12-29T09:05:04Z",
+      "ranking": {
+        "score": 83.24,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.9541,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-lanxi-memory",
+      "canonicalName": "lanxi-memory",
+      "scopedName": "a16nights--lanxi-memory",
+      "forceScopedInstall": false,
+      "displayName": "蓝汐——认知图谱长期记忆",
+      "description": {
+        "zh": "蓝汐 · 潮汐认知图谱：纯本地五层 Markdown 认知记忆库与 SQLite FTS5 全文检索，结合幂律遗忘曲线、硬保护防失忆与「潮汐星海」交互星图工作台。",
+        "en": "Lanxi Memory: local-first 5-layer Markdown cognitive graph with SQLite CJK FTS5 search, tidal forgetting curves, hard-protection guards, and the Tidal Starfield visual workbench."
+      },
+      "version": "2.19.0",
+      "gitTag": "v2.19.0",
+      "commitSha": "f8b9cdcda59c0edd12685a81d51713120c118982",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-lanxi-memory",
+        "repositoryId": 1464688700,
+        "ownerId": 104626775,
+        "stars": 7,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-lanxi-memory/archive/f8b9cdcda59c0edd12685a81d51713120c118982.tar.gz",
+        "sha256": "01fbc7b8cb835aefb11188e5b329be8689da98a21aa7d211e99ff9ecff61ebaa",
+        "sizeBytes": 1246139,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-lanxi-memory.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "writing-knowledge"
+        ],
+        "tags": [
+          "knowledge",
+          "writing",
+          "code",
+          "sidebar",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 537,
+        "mcpServers": [
+          "lanxi-memory_lanxi-memory"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-31T17:34:01Z",
+      "ranking": {
+        "score": 88.68,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.3442,
+          "freshness": 0.9781,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 7
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-soul-md",
+      "canonicalName": "soul-md",
+      "scopedName": "a16nights--soul-md",
+      "forceScopedInstall": false,
+      "displayName": "苍蓝魂匣——人设卡与分层记忆",
+      "description": {
+        "zh": "苍蓝魂匣（Soul.md）：多人设卡热切换、工作区专属人设绑定与分层文件记忆（core.md + topics/*.md）插件，提供外接模型底层身份锚防掉线强化与可视化工作台。",
+        "en": "Soul.md Studio: multi-persona card switcher, per-workspace persona binding, PreInvocation anti-drift identity anchors, and layered per-persona Markdown memory (core.md + topics/*.md)."
+      },
+      "version": "2.9.4",
+      "gitTag": "v2.9.4",
+      "commitSha": "b06e636ee564404dc4dd60e4e34ad33b06accaba",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-soul-md",
+        "repositoryId": 1464688845,
+        "ownerId": 104626775,
+        "stars": 3,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-soul-md/archive/b06e636ee564404dc4dd60e4e34ad33b06accaba.tar.gz",
+        "sha256": "45ce4fbb879aa2b6e216c60280a89f5f405eeecd6f52ad4da56be52965913e72",
+        "sizeBytes": 260685,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-soul-md.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "reasoning",
+          "subagent",
+          "knowledge",
+          "writing",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 85,
+        "mcpServers": [
+          "soul-md_soul-md"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "lastEscalation": {
+        "fromVersion": "2.3.9",
+        "toVersion": "2.4.0",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_HOOKS:SessionStart"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "SessionStart"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-11-29T06:49:31.724Z"
+      },
+      "updatedAt": "2026-12-21T23:37:06Z",
+      "ranking": {
+        "score": 84.08,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2419,
+          "freshness": 0.8851,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 3
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "a16nights__antigravity-think-zh",
+      "canonicalName": "think-zh",
+      "scopedName": "a16nights--think-zh",
+      "forceScopedInstall": false,
+      "displayName": "思语 · ThinkLang——多语思考语言切换",
+      "description": {
+        "zh": "思语中文（Think-ZH）：将模型内部思考与推理语言一键锁定为简体中文（或切回默认英文），支持静态规则与外接模型智能 PreInvocation 双通道防漂移与实时预览。",
+        "en": "Think-ZH: toggle model internal reasoning language between Simplified Chinese and default English with dual-channel static rules, smart PreInvocation hooks, and live directive preview."
+      },
+      "version": "1.4.5",
+      "gitTag": "v1.4.5",
+      "commitSha": "01a13a2aa417624ca824c0b843f7b9c0bc3e4f94",
+      "repository": {
+        "url": "https://github.com/A16Nights/antigravity-think-zh",
+        "repositoryId": 1464768433,
+        "ownerId": 104626775,
+        "stars": 4,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/A16Nights/antigravity-think-zh/archive/01a13a2aa417624ca824c0b843f7b9c0bc3e4f94.tar.gz",
+        "sha256": "c99852c5b6389a54be99d313e6906c0d65916ded7966d46affe95cca558ff600",
+        "sizeBytes": 495233,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/a16nights__antigravity-think-zh.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "thinking",
+          "zh-cn",
+          "reasoning",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 38,
+        "mcpServers": [
+          "think-zh_think-zh"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-24T01:21:08Z",
+      "ranking": {
+        "score": 85.29,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2742,
+          "freshness": 0.9036,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 4
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "alwayslikehaimeng__agy-archive-manager",
+      "canonicalName": "agy-archive-manager",
+      "scopedName": "alwayslikehaimeng--agy-archive-manager",
+      "forceScopedInstall": false,
+      "displayName": "归档对话管理",
+      "description": {
+        "zh": "在 Antigravity 系统设置「本地扩展」中原生集成归档对话管理，查看已归档天数与磁盘占用，支持多选回档、彻底删除本地文件及定期自动清理。",
+        "en": "Native archive manager embedded in Antigravity Settings (Local Extensions) with archived-day tracking, disk usage, batch unarchive/delete, and scheduled auto-cleanup."
+      },
+      "version": "1.1.0",
+      "gitTag": "v1.1.0",
+      "commitSha": "d3c92e218a3f9c517d761b227cc42ba5e0c96a8c",
+      "repository": {
+        "url": "https://github.com/Alwayslikehaimeng/agy-archive-manager",
+        "repositoryId": 1478108565,
+        "ownerId": 250569620,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Alwayslikehaimeng/agy-archive-manager/releases/download/v1.1.0/agy-archive-manager.tar.gz",
+        "sha256": "7237e63ead9b40e7a735fe990df82be59a99b71dff22f1a26a0a11a96260b83b",
+        "sizeBytes": 69127,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/alwayslikehaimeng__agy-archive-manager.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "automation"
+        ],
+        "tags": [
+          "archive",
+          "cleanup",
+          "settings",
+          "conversation",
+          "storage"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-archive-manager_agy_archive_manager"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-25T11:41:43Z",
+      "ranking": {
+        "score": 82.8,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9167,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "apollyonin__astra-theme-antigravity",
+      "canonicalName": "ad-astra-studio",
+      "scopedName": "apollyonin--ad-astra-studio",
+      "forceScopedInstall": false,
+      "displayName": "Ad Astra Studio",
+      "description": {
+        "zh": "Ad Astra // LONE TRAIL（孤星）NASA-Punk 航电主题与飞控控制台 MCP App：支持四阶段视觉与昼夜日程切换、布局密度调节、自定义启动词及一键无损 app.asar 宿主界面增强。",
+        "en": "Ad Astra // LONE TRAIL NASA-Punk avionics theme & Flight Control Studio MCP App for Antigravity: four orbital phases, circadian schedules, density controls, custom epigraphs, and reversible app.asar host UI enhancement."
+      },
+      "version": "4.5.0",
+      "gitTag": "v4.5.0",
+      "commitSha": "1b9e203b8467b9e35e8bde3f9c67030b6f9c9ffa",
+      "repository": {
+        "url": "https://github.com/Apollyonin/astra-theme-antigravity",
+        "repositoryId": 1483204876,
+        "ownerId": 359833271,
+        "stars": 4,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Apollyonin/astra-theme-antigravity/releases/download/v4.5.0/ad-astra-studio.tar.gz",
+        "sha256": "a4dc69cc5847b996a8037d1d7bf0e03e523f00787ff293b3f892711c879a297c",
+        "sizeBytes": 782671,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/apollyonin__astra-theme-antigravity.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes"
+        ],
+        "tags": [
+          "theme",
+          "lone-trail",
+          "nasa-punk",
+          "mcp-app",
+          "host-enhancement",
+          "app-asar"
+        ],
+        "platforms": [
+          "win32"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "mcp-app",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "ad-astra-studio_ad-astra"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-06T11:05:22Z",
+      "ranking": {
+        "score": 84.7,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2742,
+          "freshness": 0.7659,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 4
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "apollyonin__billion-context-antigravity",
+      "canonicalName": "billion-context",
+      "scopedName": "apollyonin--billion-context",
+      "forceScopedInstall": false,
+      "displayName": "Billion Context",
+      "description": {
+        "zh": "基于 ranxianglei/billion-context 使用 AI 移植的 Antigravity 插件（官方零代理安全模式）：实时监控上下文占用与缓存，提供原生 /compact 复制助手及新增类 Fork 新会话交接功能。",
+        "en": "AI-assisted Antigravity port of ranxianglei/billion-context in Official Safe Mode: transcript-based context & cache telemetry, native /compact copy helper, and added fork-like Fresh Session Handoff."
+      },
+      "version": "1.0.1",
+      "gitTag": "v1.0.1",
+      "commitSha": "d4e8c2114d50db10c0ae6f8b0f39f9820ad6f4dc",
+      "repository": {
+        "url": "https://github.com/Apollyonin/billion-context-antigravity",
+        "repositoryId": 1467800333,
+        "ownerId": 359833271,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Apollyonin/billion-context-antigravity/releases/download/v1.0.1/billion-context.tar.gz",
+        "sha256": "0d9e2b6c917ebe4d0cd134d3c8403da004b5e244641efa8a121cdfe79257114d",
+        "sizeBytes": 293506,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/apollyonin__billion-context-antigravity.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "context-cache",
+          "monitoring-quota"
+        ],
+        "tags": [
+          "context",
+          "compact",
+          "prompt-cache",
+          "handoff",
+          "fork",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 340,
+        "mcpServers": [
+          "billion-context_billion-context"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostInvocation",
+          "PreInvocation",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-04T07:09:35Z",
+      "ranking": {
+        "score": 79.16,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7515,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "apollyonin__trajectory-lens-antigravity",
+      "canonicalName": "trajectory-lens",
+      "scopedName": "apollyonin--trajectory-lens",
+      "forceScopedInstall": false,
+      "displayName": "Trajectory Lens",
+      "description": {
+        "zh": "使用 AI 基于 DSH 官方轨迹功能重开发的 Antigravity 插件（官方零代理安全模式）：提供轮次/步骤台账、并行执行 DAG、子代理瀑布流、Token 与缓存分析、双会话对比、白话导读及离线 HTML/MD 导出。",
+        "en": "AI-assisted Antigravity plugin re-implemented from DSH official trajectory features (Official Safe Mode): turn/step ledger, parallel execution DAG, subagent waterfall, token/cache analytics, compare, and offline export."
+      },
+      "version": "1.1.0",
+      "gitTag": "v1.1.0",
+      "commitSha": "b5da6d0303b975484206a39ca2158a50bd728ba4",
+      "repository": {
+        "url": "https://github.com/Apollyonin/trajectory-lens-antigravity",
+        "repositoryId": 1467809462,
+        "ownerId": 359833271,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Apollyonin/trajectory-lens-antigravity/releases/download/v1.1.0/trajectory-lens.tar.gz",
+        "sha256": "7122ececcd3968b10a84f02798f37af140351ac8a85187d9bf4966c5cfdcd24f",
+        "sizeBytes": 296024,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/apollyonin__trajectory-lens-antigravity.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota",
+          "developer-tools"
+        ],
+        "tags": [
+          "trajectory",
+          "dag",
+          "subagent",
+          "waterfall",
+          "prompt-cache",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 336,
+        "mcpServers": [
+          "trajectory-lens_trajectory-lens"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostInvocation",
+          "PostToolUse",
+          "PreInvocation",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-04T07:13:11Z",
+      "ranking": {
+        "score": 79.16,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7515,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "asthestarsfalll__answer-card",
+      "canonicalName": "answer-card",
+      "scopedName": "asthestarsfalll--answer-card",
+      "forceScopedInstall": false,
+      "displayName": "Answer Card",
+      "description": {
+        "zh": "macOS 置顶悬浮回答卡片：当 Antigravity、DSH 或 Zed 中的 Agent 需要你批准工具调用、回答问题或回合结束时，直接在悬浮窗里一键决策、输入追问，无需切换窗口。",
+        "en": "macOS always-on-top answer card for Antigravity, DSH and Zed: approve tool calls, answer agent questions and follow up on turn completion from a floating window."
+      },
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "b5ee3e34ece59937bbc2474692b532281011e420",
+      "repository": {
+        "url": "https://github.com/Asthestarsfalll/answer-card",
+        "repositoryId": 1459695011,
+        "ownerId": 72954905,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Asthestarsfalll/answer-card/releases/download/v1.0.0/answer-card.tar.gz",
+        "sha256": "1287a679ced14ec72115764e016fc4e09940e7897f2e65b2c25fe838dc2442ed",
+        "sizeBytes": 299933,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/asthestarsfalll__answer-card.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity"
+        ],
+        "tags": [
+          "floating-window",
+          "approval",
+          "ask-question",
+          "completion-notify",
+          "mcp-app",
+          "settings-ui",
+          "macos",
+          "antigravity"
+        ],
+        "platforms": [
+          "darwin"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 292,
+        "mcpServers": [
+          "answer-card_settings"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreToolUse",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-11-27T07:51:09Z",
+      "ranking": {
+        "score": 78.21,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7083,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "azwosile__agy-market",
+      "canonicalName": "agy-market",
+      "scopedName": "azwosile--agy-market",
+      "forceScopedInstall": false,
+      "displayName": "AGY Market · 反重力插件市场",
+      "description": {
+        "zh": "Google Antigravity 社区插件市场侧边栏，支持镜像下载校验、本地冲突检查与一键安装更新。",
+        "en": "Community plugin marketplace Sidebar panel & CLI for Google Antigravity with SHA-256 archive verification, conflict checks, and one-click updates."
+      },
+      "version": "2.3.1",
+      "gitTag": "v2.3.1",
+      "commitSha": "4a37f952581b90eb1538e70c4182df541a2e4fbd",
+      "repository": {
+        "url": "https://github.com/azwosile/agy-market",
+        "repositoryId": 1468650761,
+        "ownerId": 103982769,
+        "stars": 135,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/azwosile/agy-market/releases/download/v2.3.1/agy-market.tar.gz",
+        "sha256": "2bb7ac613a7846e753fd79fe5a2a7eeacd4334aba0725a5cb17c1cec5987a7d3",
+        "sizeBytes": 534955,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/azwosile__agy-market.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "developer-tools"
+        ],
+        "tags": [
+          "marketplace",
+          "sidecar",
+          "plugin-manager",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-28T08:57:41Z",
+      "ranking": {
+        "score": 100,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.7907,
+          "freshness": 0.9442,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 135
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "azwosile__agy-wallpaper-prism",
+      "canonicalName": "agy-wallpaper-prism",
+      "scopedName": "azwosile--agy-wallpaper-prism",
+      "forceScopedInstall": false,
+      "displayName": "Wallpaper Prism",
+      "description": {
+        "zh": "Antigravity 黑曜棱镜毛玻璃皮肤与 Wallpaper Engine 工坊（支持浮岛/平铺布局、动态取色、本地视频与创意工坊壁纸）。",
+        "en": "Obsidian Prism glass skin and Wallpaper Engine studio for Antigravity with Floating Island layouts, dynamic accent tinting, and Ctrl+Alt+W controls."
+      },
+      "version": "2.6.0",
+      "gitTag": "v2.6.0",
+      "commitSha": "9de83b1297b6aad64d3b8dcdc87d30fd74ec4fa2",
+      "repository": {
+        "url": "https://github.com/azwosile/agy-wallpaper-prism",
+        "repositoryId": 1467437597,
+        "ownerId": 103982769,
+        "stars": 49,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/azwosile/agy-wallpaper-prism/releases/download/v2.6.0/agy-wallpaper-prism-v2.6.0.tar.gz",
+        "sha256": "16270a12ba33b4549d64f8f8711495325f7ff4b516f81021d4f5d5b1d1b3862a",
+        "sizeBytes": 967233,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/azwosile__agy-wallpaper-prism.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes"
+        ],
+        "tags": [
+          "wallpaper",
+          "glass-skin",
+          "theme",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-28T06:12:06Z",
+      "ranking": {
+        "score": 95.08,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.6308,
+          "freshness": 0.9431,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 49
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cccscccc__antigravity-restart-now",
+      "canonicalName": "restart-now",
+      "scopedName": "cccscccc--restart-now",
+      "forceScopedInstall": false,
+      "displayName": "Restart Now",
+      "description": {
+        "zh": "Antigravity 桌面版一键重启与关闭插件（支持 Windows 与 macOS），提供侧栏控制面板、/restart 命令与 AI 工具，支持预检、进程身份核验、优雅退出与分段回执诊断。",
+        "en": "One-click restart and close plugin for Antigravity Desktop (Windows & macOS) with Sidebar UI, /restart slash command, preflight checks, safe relaunch, and timing receipts."
+      },
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "7dba88630e12b2756ae682bc0345f50776969460",
+      "repository": {
+        "url": "https://github.com/cccscccc/antigravity-restart-now",
+        "repositoryId": 1496102688,
+        "ownerId": 115350500,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cccscccc/antigravity-restart-now/releases/download/v1.0.0/restart-now.tar.gz",
+        "sha256": "4b75caa83d23428003dad008df157a6f38d1b551460ff0a9048b732766b88e10",
+        "sizeBytes": 371441,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cccscccc__antigravity-restart-now.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "mcp-integrations"
+        ],
+        "tags": [
+          "restart",
+          "close",
+          "desktop",
+          "preflight",
+          "mcp-app",
+          "windows",
+          "macos"
+        ],
+        "platforms": [
+          "win32",
+          "darwin"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "mcp-app"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "restart-now_restart-now"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-25T19:15:11Z",
+      "ranking": {
+        "score": 82.86,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9196,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__agy-ctx-guard",
+      "canonicalName": "agy-ctx-guard",
+      "scopedName": "cishengfu--agy-ctx-guard",
+      "forceScopedInstall": false,
+      "displayName": "哈基哨兵 · AGY Sentinel",
+      "description": {
+        "zh": "哈基哨兵（AGY Sentinel）：零侵入、零常驻 Eager 工具的独立左侧栏运行时哨戒控制台（65KB 零依赖面板）。集成四档上下文水位预警、只读 SQLite 多会话与待决策收件箱、客观退出码交付回执及全家族开销审计（含全局 MCP 与面板体积提醒）。",
+        "en": "Zero-intrusion, zero-eager-tool standalone runtime sentinel (65KB zero-dep panel) for Antigravity: dual-gauge context watermark alerts, read-only SQLite multi-session & decision inbox, objective exit-code receipts, and full baseline auditing (rules, skills, global MCP, and panel size alerts)."
+      },
+      "version": "1.1.2",
+      "gitTag": "v1.1.2",
+      "commitSha": "d738906bd6e91e4f040032fff936975f3cb59cee",
+      "repository": {
+        "url": "https://github.com/cishengfu/agy-ctx-guard",
+        "repositoryId": 1475361862,
+        "ownerId": 79788644,
+        "stars": 2,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/agy-ctx-guard/releases/download/v1.1.2/agy-ctx-guard.tar.gz",
+        "sha256": "835b0bd3a2877b3e26ec3c271faee79c1ff1f405b5d3265a9faf63f090deebb9",
+        "sizeBytes": 264811,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__agy-ctx-guard.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "context-cache",
+          "monitoring-quota"
+        ],
+        "tags": [
+          "antigravity",
+          "sentinel",
+          "context-guard",
+          "kv-cache",
+          "token-budget",
+          "audit",
+          "receipt",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-ctx-guard_agy-ctx-guard"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-31T10:36:26Z",
+      "ranking": {
+        "score": 85.05,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2015,
+          "freshness": 0.9751,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 2
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__agy-memory",
+      "canonicalName": "agy-memory",
+      "scopedName": "cishengfu--agy-memory",
+      "forceScopedInstall": false,
+      "displayName": "哈基秘书 · AGY Memory",
+      "description": {
+        "zh": "哈基秘书（AGY Memory）：KV-Cache 友好的跨工作区轻量长期记忆插件。支持 8 位短 ID 限流路标、压缩防失忆、跨区主题 [[双链]]、L3 works 超 7 天透明无损压缩与多机双向云同步、幂等凭据脱敏、借机零外流隔离及 94KB 零依赖原生面板。",
+        "en": "KV-Cache-friendly cross-workspace long-term memory for Antigravity with compact short-ID roadmaps, compact recovery, [[wiki-linked]] topics, automatic >7d L3 works lossless compression & multi-device sync, idempotent redaction, guest isolation, and a 94KB zero-dep dashboard."
+      },
+      "version": "0.10.3",
+      "gitTag": "v0.10.3",
+      "commitSha": "4e8d0957368902a722c91017c10f0725ae518ba5",
+      "repository": {
+        "url": "https://github.com/cishengfu/agy-memory",
+        "repositoryId": 1474428368,
+        "ownerId": 79788644,
+        "stars": 2,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/agy-memory/releases/download/v0.10.3/agy-memory.tar.gz",
+        "sha256": "116bb03a4cbe43038b6034faf368ed827a9705e4bcbb9528ac82b3beef9036d6",
+        "sizeBytes": 380156,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__agy-memory.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "writing-knowledge",
+          "context-cache"
+        ],
+        "tags": [
+          "antigravity",
+          "memory",
+          "knowledge-graph",
+          "wiki-links",
+          "kv-cache",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 327,
+        "mcpServers": [
+          "agy-memory_agy-memory"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-31T10:35:56Z",
+      "ranking": {
+        "score": 85.05,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2015,
+          "freshness": 0.9751,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 2
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__agy-pocket",
+      "canonicalName": "agy-pocket",
+      "scopedName": "cishengfu--agy-pocket",
+      "forceScopedInstall": false,
+      "displayName": "随身哈基米 · AGY Pocket",
+      "description": {
+        "zh": "随身哈基米（AGY Pocket）：零依赖 U 盘离线自给随身转生与借机清痕套件（78KB 零依赖面板）。支持 AES-256-GCM 加密保险箱、永久换机脱盘运行、客户端偏好白名单、近期 L3 随行、借机零落盘云拉取、默认纳管哈基搬运工账本与一键清痕还原。",
+        "en": "Zero-dependency USB offline-capable Antigravity migration and guest-mode cleanup suite (78KB zero-dep panel) with AES-256-GCM vault encryption, disk-free migration, client preference sync, recent L3 carry, diskless cloud pull, agy-porter ledger sync, and delta merge-back."
+      },
+      "version": "0.5.3",
+      "gitTag": "v0.5.3",
+      "commitSha": "d9b365297a20c0556b3c48c906da289f96578cdf",
+      "repository": {
+        "url": "https://github.com/cishengfu/agy-pocket",
+        "repositoryId": 1475789692,
+        "ownerId": 79788644,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/agy-pocket/releases/download/v0.5.3/agy-pocket.tar.gz",
+        "sha256": "ff1e0760610d5f2f063257c13a66e2c7ee06fd42dde3654c232e2be76c0b9621",
+        "sizeBytes": 273339,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__agy-pocket.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "security"
+        ],
+        "tags": [
+          "antigravity",
+          "portable",
+          "backup",
+          "aes-256-gcm",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "mcp-app"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-pocket_agy-pocket"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-31T10:35:45Z",
+      "ranking": {
+        "score": 81.64,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9751,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__agy-porter",
+      "canonicalName": "agy-porter",
+      "scopedName": "cishengfu--agy-porter",
+      "forceScopedInstall": false,
+      "displayName": "哈基搬运工 · AGY Porter",
+      "description": {
+        "zh": "哈基搬运工（AGY Porter）：与哈基信使双层解耦的本地素材自动搬运、多盘只读存量认领防重下与个人图书馆规范入库中枢（45KB 零依赖面板 + 可脱壳无头 Worker），支持 B 站最高画质无硬上限拉取（BBDown/yt-dlp）与跨盘原子落盘。",
+        "en": "Decoupled local media porter, multi-drive read-only archive adopter, and personal library ingest hub for Antigravity (45KB zero-dep panel + standalone headless worker) with uncapped max-quality Bilibili fetching (BBDown/yt-dlp) and atomic cross-drive archiving."
+      },
+      "version": "0.3.2",
+      "gitTag": "v0.3.2",
+      "commitSha": "cca7de8dcc13b92dac8c473beb5b932c8df61553",
+      "repository": {
+        "url": "https://github.com/cishengfu/agy-porter",
+        "repositoryId": 1499007558,
+        "ownerId": 79788644,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/agy-porter/releases/download/v0.3.2/agy-porter.tar.gz",
+        "sha256": "feae212a77e61ea061bf69e6b6a666667e7b58c644fc5e16400b19e07c459ce9",
+        "sizeBytes": 228726,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__agy-porter.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "automation",
+          "productivity"
+        ],
+        "tags": [
+          "antigravity",
+          "porter",
+          "bilibili",
+          "downloader",
+          "archiver",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app"
+        ],
+        "rulesEstimatedTokens": 287,
+        "mcpServers": [
+          "agy-porter_agy-porter"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2027-01-01T22:54:46Z",
+      "ranking": {
+        "score": 81.99,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.991,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__agy-pulse",
+      "canonicalName": "agy-pulse",
+      "scopedName": "cishengfu--agy-pulse",
+      "forceScopedInstall": false,
+      "displayName": "哈基信使 · AGY Pulse",
+      "description": {
+        "zh": "哈基信使（AGY Pulse）：零 Token 多源主动情报巡检（GitHub/RSS/零 Cookie B 站收藏夹·合集·视频列表/本地 Git/Gmail 受控入箱）、109KB 零依赖永久侧边栏消息流与按月冷归档，支持双模对话、一键送学、转存随笔/记忆及与哈基搬运工双向联动。",
+        "en": "Zero-token multi-source intelligence poller (GitHub, RSS, cookie-free Bilibili favorites/seasons/series, local Git, Gmail ingest) with a 109KB zero-dep sidebar feed, monthly cold archive, dual-mode chat, learning triage, and agy-porter two-way linkage."
+      },
+      "version": "0.6.1",
+      "gitTag": "v0.6.1",
+      "commitSha": "f10c496de396bc8a46c6ebce29239b6a466d8836",
+      "repository": {
+        "url": "https://github.com/cishengfu/agy-pulse",
+        "repositoryId": 1476244490,
+        "ownerId": 79788644,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/agy-pulse/releases/download/v0.6.1/agy-pulse.tar.gz",
+        "sha256": "5964c93e86938c92f09edf506569a1baff8d7dfde742c03ab5c18a7ee10a9323",
+        "sizeBytes": 341724,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__agy-pulse.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "automation",
+          "productivity"
+        ],
+        "tags": [
+          "antigravity",
+          "pulse",
+          "notifier",
+          "github",
+          "rss",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 275,
+        "mcpServers": [
+          "agy-pulse_agy-pulse"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2027-01-01T22:54:40Z",
+      "ranking": {
+        "score": 81.99,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.991,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__agy-scratchpad",
+      "canonicalName": "agy-scratchpad",
+      "scopedName": "cishengfu--agy-scratchpad",
+      "forceScopedInstall": false,
+      "displayName": "哈基随笔 · AGY Scratchpad",
+      "description": {
+        "zh": "哈基随笔（AGY Scratchpad）：零 Hook 侧边栏双栏 Markdown 灵感与延后待办暂存本，61KB 零依赖轻量面板、无锁指纹短路轮询、归档分页、影子置顶常驻折叠小抄（对 AI 隐身）及与 agy-memory 的可选零耦合联动。",
+        "en": "Zero-hook dual-pane Markdown scratchpad sidebar for Antigravity featuring a 61KB zero-dep panel, lock-free fingerprint polling, paginated archive, hidden shadow-pinned cheat sheets, and optional decoupled sync with agy-memory."
+      },
+      "version": "0.2.6",
+      "gitTag": "v0.2.6",
+      "commitSha": "ba686c47a6da8edfba5679ddba61c4a605f6dc2d",
+      "repository": {
+        "url": "https://github.com/cishengfu/agy-scratchpad",
+        "repositoryId": 1476174558,
+        "ownerId": 79788644,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/agy-scratchpad/releases/download/v0.2.6/agy-scratchpad.tar.gz",
+        "sha256": "340e719f5e4ddef84a4b9623cd6372e18727728e6133ab206dc17258b8b33e64",
+        "sizeBytes": 217813,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__agy-scratchpad.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "writing-knowledge",
+          "productivity"
+        ],
+        "tags": [
+          "antigravity",
+          "scratchpad",
+          "markdown",
+          "notes",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app"
+        ],
+        "rulesEstimatedTokens": 195,
+        "mcpServers": [
+          "agy-scratchpad_agy-scratchpad"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-31T10:36:05Z",
+      "ranking": {
+        "score": 83.7,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.9751,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cishengfu__farsight",
+      "canonicalName": "farsight",
+      "scopedName": "cishengfu--farsight",
+      "forceScopedInstall": false,
+      "displayName": "哈基的远视主义 · AGY Farsight",
+      "description": {
+        "zh": "哈基的远视主义（AGY Farsight）：精炼克制的 Google Antigravity 架构前瞻规则插件（常驻仅 492 字）。引导 Agent 先看终局再切稳妥最小步、低成本留扩展位、标明暂缓项、复核旧上限，排障或改约束必溯源全链路并警惕过度设计。",
+        "en": "Concise architectural foresight rules for Google Antigravity (only 492 chars baseline): align on end-state before slicing the smallest step, leave low-cost extension doors, state explicit deferrals, re-verify legacy limits, trace full causal chains, and guard against YAGNI."
+      },
+      "version": "0.1.5",
+      "gitTag": "v0.1.5",
+      "commitSha": "7ee40980b5f20e92ce5cf80f7f938204fd562bb8",
+      "repository": {
+        "url": "https://github.com/cishengfu/farsight",
+        "repositoryId": 1474428538,
+        "ownerId": 79788644,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/cishengfu/farsight/releases/download/v0.1.5/farsight.tar.gz",
+        "sha256": "9505d8f4ad32f5b051849ea8814ba3c73666cc0c10e86e18cac214bc74f04bdf",
+        "sizeBytes": 132730,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cishengfu__farsight.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "skills-workflows"
+        ],
+        "tags": [
+          "antigravity",
+          "farsight",
+          "architecture",
+          "yagni",
+          "rules"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules"
+        ],
+        "rulesEstimatedTokens": 329,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-31T10:36:36Z",
+      "ranking": {
+        "score": 79.81,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9751,
+          "completeness": 0.8293,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "clearloveuzi7__agy-agency-agents",
+      "canonicalName": "agy-agency-agents",
+      "scopedName": "clearloveuzi7--agy-agency-agents",
+      "forceScopedInstall": false,
+      "displayName": "专家智能体工作台 (Agency Agents)",
+      "description": {
+        "zh": "专家智能体工作台：内置 442 名中英文领域专家与 22 个专业部门，支持专家团协同（parallel/review/relay）、自带 API Key 的外部模型运行器（OpenAI/Anthropic/Gemini），以及快选与后台双视图 Sidebar 工作台。",
+        "en": "Agency Agents workbench: 442 curated domain experts across 22 divisions with parallel/review/relay team orchestration, bring-your-own-key external model runners (OpenAI/Anthropic/Gemini), and a fast-pick plus full Sidebar workbench."
+      },
+      "version": "1.8.9",
+      "gitTag": "v1.8.9",
+      "commitSha": "079e59c5786eaf39a8a4d60230f6576f6d9d31ed",
+      "repository": {
+        "url": "https://github.com/ClearloveUzi7/agy-agency-agents",
+        "repositoryId": 1485998574,
+        "ownerId": 197564374,
+        "stars": 3,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ClearloveUzi7/agy-agency-agents/archive/079e59c5786eaf39a8a4d60230f6576f6d9d31ed.tar.gz",
+        "sha256": "6e5b939c07004803a9b17f52165a898962eb0d70c1a83c7985f7cecb3f6b21d8",
+        "sizeBytes": 11150665,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/clearloveuzi7__agy-agency-agents.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning",
+          "skills-workflows",
+          "security",
+          "creative-media",
+          "writing-knowledge"
+        ],
+        "tags": [
+          "experts",
+          "multi-agent",
+          "expert-team",
+          "subagent",
+          "sidecar",
+          "mcp",
+          "workflow",
+          "code-review"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-agency-agents_agy-agency-agents"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-13T11:01:29Z",
+      "ranking": {
+        "score": 82.56,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2419,
+          "freshness": 0.8159,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 3
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "clearloveuzi7__antigravity-auto-continue",
+      "canonicalName": "auto-continue",
+      "scopedName": "clearloveuzi7--auto-continue",
+      "forceScopedInstall": false,
+      "displayName": "AGY-Auto-Continue",
+      "description": {
+        "zh": "会话因临时错误、输出截断或光想不答而中断时，自动替你发送“继续”续跑；带控制台面板、自主循环、退避与防死循环护栏，中英文界面。",
+        "en": "Auto-resumes stalled Antigravity sessions after transient errors, truncated output, or thought-only turns. Dashboard, autonomous loop, backoff and loop guards, bilingual UI."
+      },
+      "version": "0.10.0",
+      "gitTag": "v0.10.0",
+      "commitSha": "55e63eda4a2e9f04f9ffdf11eaa07bf45b9b5a10",
+      "repository": {
+        "url": "https://github.com/ClearloveUzi7/antigravity-auto-continue",
+        "repositoryId": 1482433095,
+        "ownerId": 197564374,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ClearloveUzi7/antigravity-auto-continue/archive/55e63eda4a2e9f04f9ffdf11eaa07bf45b9b5a10.tar.gz",
+        "sha256": "9888070deadcd3458f88c0d0b187b4600cdc08d150d9d92a72262c156ea50fa2",
+        "sizeBytes": 218910,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": null,
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "automation"
+        ],
+        "tags": [
+          "writing",
+          "sidebar",
+          "mcp-app",
+          "mcp",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "auto-continue_auto-continue"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostInvocation",
+          "PreInvocation",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-13T00:13:18Z",
+      "ranking": {
+        "score": 75.55,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.8125,
+          "completeness": 0.7195,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "clearloveuzi7__hagemi-crew",
+      "canonicalName": "hagemi-crew",
+      "scopedName": "clearloveuzi7--hagemi-crew",
+      "forceScopedInstall": false,
+      "displayName": "哈基米工程队 (HaGemi Crew)",
+      "description": {
+        "zh": "哈基米工程队：面向 Google Antigravity 的全链路多模型协作与省流工作台，集四档协作强度、442 位智囊、四生态 Skills 市场与项目插件池、宿主 5h 额度卡片、提示词优化、实况看板、预算硬熔断与断点续跑于一体。",
+        "en": "HaGemi Crew — All-in-one multi-model orchestration & token-saving studio for Google Antigravity with 4-tier collaboration, 442 experts, 4-ecosystem Skills market & project skill pool, host 5h quota card, prompt optimizer, live board, budget guard, and auto-continue."
+      },
+      "version": "2.4.1",
+      "gitTag": "v2.4.1",
+      "commitSha": "bea4f8af00af0c3733d9e355e66556d2cf4ae49e",
+      "repository": {
+        "url": "https://github.com/ClearloveUzi7/hagemi-crew",
+        "repositoryId": 1497949504,
+        "ownerId": 197564374,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ClearloveUzi7/hagemi-crew/releases/download/v2.4.1/hagemi-crew.tar.gz",
+        "sha256": "fdde50a4e31a91dc17fe06027627bb9ee2102548a2e678b44fa1f6ead3772142",
+        "sizeBytes": 19126051,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "vendor/auto-continue/config.json",
+          "vendor/external-orchestrator/data/**",
+          "vendor/azure-orbit/data/**",
+          "runtime.json"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/clearloveuzi7__hagemi-crew.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "quota",
+          "context-guard",
+          "swarm",
+          "reasoning",
+          "skills"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostInvocation",
+          "PostToolUse",
+          "PreInvocation",
+          "PreToolUse",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ]
+      },
+      "status": "PRIVILEGE_REVIEW",
+      "lastEscalation": {
+        "fromVersion": "2.4.1",
+        "toVersion": "2.4.2",
+        "severity": "CRITICAL",
+        "reasons": [
+          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
+        ],
+        "escalation": {
+          "addedBadges": [
+            "mcp-stdio",
+            "sidecar-ui"
+          ],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [
+            "hagemi-crew_hagemi-crew"
+          ],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-22T03:48:34.022Z"
+      },
+      "updatedAt": "2026-12-22T00:14:55Z",
+      "ranking": {
+        "score": 52.2,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.8854,
+          "completeness": 0.7561,
+          "native": 1,
+          "hygiene": 0.65,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 0.7,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false,
+        "status": "PRIVILEGE_REVIEW"
+      }
+    },
+    {
+      "id": "curelove__agy-anchor-wheel",
+      "canonicalName": "agy-anchor-wheel",
+      "scopedName": "curelove--agy-anchor-wheel",
+      "forceScopedInstall": false,
+      "displayName": "锚点轮盘 · AnchorWheel",
+      "description": {
+        "zh": "Google Antigravity 零侵入右侧栏导航增强插件：中键双侧分类轮盘、Tab 竖向层级树、0.25s 悬停快览、双向反链与自动防乱码。",
+        "en": "Non-overwriting Antigravity side-pane enhancer with hold-release Bilateral Category Wheel, Tab vertical-ancestor tree, 0.25s fast previews, Obsidian backlinks, and auto-encoding repair."
+      },
+      "version": "0.20.0",
+      "gitTag": "v0.20.0",
+      "commitSha": "6e28ab025d0cf18f554cbe49f90136dcc94812ab",
+      "repository": {
+        "url": "https://github.com/Curelove/agy-anchor-wheel",
+        "repositoryId": 1469249518,
+        "ownerId": 174407298,
+        "stars": 11,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Curelove/agy-anchor-wheel/releases/download/v0.20.0/agy-anchor-wheel-v0.20.0.tar.gz",
+        "sha256": "5664646f6e738975392fffe61adb6cf899497dbffda095b45a9178b5c1e78dc8",
+        "sizeBytes": 6793177,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "data/**",
+          "sidecars/anchor_wheel/data/**"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/curelove__agy-anchor-wheel.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "writing-knowledge"
+        ],
+        "tags": [
+          "sidecar",
+          "image-board",
+          "video-preview",
+          "video-review",
+          "adobe-preview",
+          "pptx-preview",
+          "docx-preview",
+          "office-preview"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-14T14:56:47Z",
+      "ranking": {
+        "score": 86.86,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.4062,
+          "freshness": 0.8248,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 11
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cxyy5688__agy-aurora-dock",
+      "canonicalName": "agy-aurora-dock",
+      "scopedName": "cxyy5688--agy-aurora-dock",
+      "forceScopedInstall": false,
+      "displayName": "极光磁吸 · Aurora Dock",
+      "description": {
+        "zh": "Zero-Enable Ephemeral CDP 驱动的 120fps 磁吸侧边栏滑块、4 套光学流光主题、3D 棱镜停止球与运行中对话星轨+SQLite 模型角标，可与壁纸皮肤共存。",
+        "en": "Zero-Enable Ephemeral CDP UI enhancement featuring a 120fps magnetic sidebar dock, 4 optical aura themes, 3D prism stop orb, and running star-orbit + live SQLite model badge."
+      },
+      "version": "0.3.1",
+      "gitTag": "v0.3.1",
+      "commitSha": "1af0a4595e86b959e7c3f12d5a82ab10d059e8c5",
+      "repository": {
+        "url": "https://github.com/CXYY5688/agy-aurora-dock",
+        "repositoryId": 1478788813,
+        "ownerId": 327295056,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/CXYY5688/agy-aurora-dock/archive/1af0a4595e86b959e7c3f12d5a82ab10d059e8c5.tar.gz",
+        "sha256": "c1c0363d19076305e333a5f5944db1c6c3a75f09aab3e53149e7bcc57e00f2e6",
+        "sizeBytes": 49182,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cxyy5688__agy-aurora-dock.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes",
+          "productivity"
+        ],
+        "tags": [
+          "aurora",
+          "magnetic-dock",
+          "cdp",
+          "sidebar",
+          "prism",
+          "ui-enhancement"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-02T01:23:09Z",
+      "ranking": {
+        "score": 76.41,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7371,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "cxyy5688__agy-vcp-cards",
+      "canonicalName": "agy-vcp-cards",
+      "scopedName": "cxyy5688--agy-vcp-cards",
+      "forceScopedInstall": false,
+      "displayName": "VCP 视觉卡片",
+      "description": {
+        "zh": "9 种物理卡片轮廓、16 套美学风格与 OKLCH 色彩引擎的 VCP 视觉卡片 MCP App，支持本地书法字体、离线 KaTeX/Mermaid、纸角暗纹与 2x PNG/手账合订本导出。",
+        "en": "Tactile VCP visual cards MCP App with 9 physical silhouettes, 16 styles, OKLCH palette engine, local calligraphy fonts, offline KaTeX/Mermaid, paper ornaments, and 2x PNG/anthology export."
+      },
+      "version": "0.4.1",
+      "gitTag": "v0.4.1",
+      "commitSha": "a10c684dacdc3b2b177294659660af49e38afe8c",
+      "repository": {
+        "url": "https://github.com/CXYY5688/agy-vcp-cards",
+        "repositoryId": 1476180421,
+        "ownerId": 327295056,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/CXYY5688/agy-vcp-cards/archive/a10c684dacdc3b2b177294659660af49e38afe8c.tar.gz",
+        "sha256": "ac1f5b2ceaf952ce166e9825ed8c188f8238b42d843936f72f260541897a25a8",
+        "sizeBytes": 1504876,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "assets/fonts/**"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/cxyy5688__agy-vcp-cards.png",
+        "screenshots": [
+          "docs/showcase/01-receipt-plan.png",
+          "docs/showcase/02-vinyl-aurora.png",
+          "docs/showcase/03-ticket-porcelain.png",
+          "docs/showcase/04-botanical-letter.png"
+        ]
+      },
+      "taxonomy": {
+        "categories": [
+          "creative-media",
+          "ui-themes",
+          "writing-knowledge"
+        ],
+        "tags": [
+          "mcp-app",
+          "visual-cards",
+          "katex",
+          "mermaid",
+          "oklch",
+          "vcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 737,
+        "mcpServers": [
+          "agy-vcp-cards_vcp"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-11-30T09:26:17Z",
+      "ranking": {
+        "score": 75.79,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.7267,
+          "completeness": 0.8049,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "eosglyph__agy-claude-studio",
+      "canonicalName": "agy-claude-studio",
+      "scopedName": "eosglyph--agy-claude-studio",
+      "forceScopedInstall": false,
+      "displayName": "Claude Studio",
+      "description": {
+        "zh": "一眼惊艳，处处顺手，把 Antigravity 打磨成你的理想工作台：Claude 原生美学与多语种全局汉化；会陪你干活的像素小螃蟹、用量热力图与丝滑动效；更有独立三栏常驻侧栏、元素周期表选模、思考滑块与任务推送，零改客户端无风险启用。",
+        "en": "Stunning at first glance, effortless everywhere—turn Antigravity into your ideal workspace: Claude aesthetics & multi-lang i18n, pixel crab, usage heatmaps & smooth motion, plus a persistent 3-column dock, periodic model picker, effort slider & alerts, zero client patches."
+      },
+      "version": "2.8.1",
+      "gitTag": "v2.8.1",
+      "commitSha": "e80237f568d3bc50ec75c486881f97a97dd52ba4",
+      "repository": {
+        "url": "https://github.com/eosglyph/agy-claude-studio",
+        "repositoryId": 1467620165,
+        "ownerId": 72841530,
+        "stars": 86,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/eosglyph/agy-claude-studio/archive/e80237f568d3bc50ec75c486881f97a97dd52ba4.tar.gz",
+        "sha256": "e4ab46ceb44222803bbad0cda4638b3dc6dcb7343b92afee824ed7e5f0de62ae",
+        "sizeBytes": 7058629,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/eosglyph__agy-claude-studio.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes"
+        ],
+        "tags": [
+          "monitor",
+          "wallpaper",
+          "i18n",
+          "theme",
+          "swarm"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-claude-studio_agy-claude-studio-host"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "Stop"
+        ],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-27T09:58:24Z",
+      "ranking": {
+        "score": 97.11,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.7192,
+          "freshness": 0.9349,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 86
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "ffainy__hakiaura",
+      "canonicalName": "hakiaura",
+      "scopedName": "ffainy--hakiaura",
+      "forceScopedInstall": false,
+      "displayName": "Hakiaura",
+      "description": {
+        "zh": "Hakiaura：Antigravity 桌面端苔藓深林暗色 UI/UX 套件，含毛玻璃边缘抽屉、分区域中英混排引擎、被动双胶囊配额 HUD、元素周期表选模、69×66 真像素/Q 版双皮肤哈基米小宠及 WebGL2 互动首页。",
+        "en": "Mossy deep-forest dark UI/UX suite for Antigravity desktop with frosted edge drawer, zoned CJK/Latin typography engine, zero-polling quota HUD, periodic-table model picker, pixel/chibi Hakimi mascot, and WebGL2 interactive home stage."
+      },
+      "version": "2.8.0",
+      "gitTag": "v2.8.0",
+      "commitSha": "ca8247577561880f5dba92f96eb3c43530c7e776",
+      "repository": {
+        "url": "https://github.com/ffainy/Hakiaura",
+        "repositoryId": 1485700317,
+        "ownerId": 146551891,
+        "stars": 4,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ffainy/Hakiaura/releases/download/v2.8.0/hakiaura.tar.gz",
+        "sha256": "57d0308c3b188ede6864704358a10083781df4477cc0b7fa859b213b615a3c04",
+        "sizeBytes": 3106823,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/ffainy__hakiaura.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes"
+        ],
+        "tags": [
+          "theme",
+          "dark-theme",
+          "light-theme",
+          "typography",
+          "hud",
+          "periodic-table",
+          "mascot",
+          "hakimi"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2027-01-02T14:27:55Z",
+      "ranking": {
+        "score": 89.81,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2742,
+          "freshness": 0.998,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 4
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "ffainy__hakimem",
+      "canonicalName": "hakimem",
+      "scopedName": "ffainy--hakimem",
+      "forceScopedInstall": false,
+      "displayName": "Hakimem",
+      "description": {
+        "zh": "Hakimem：基于 Node.js 25 内置 node:sqlite 的零依赖跨工作区长期记忆插件，支持全局/工作区双层隔离、七层记忆模型、首轮快照与关键词召回、自动反思提醒、长静默时间感知及 /dream 三轮整理。",
+        "en": "Zero-dependency cross-workspace long-term memory plugin for Antigravity built on Node.js 25 native node:sqlite, featuring global/workspace dual-DB isolation, 7-layer memory, keyword recall, deferred reflection, idle time sense, and /dream consolidation."
+      },
+      "version": "0.3.0",
+      "gitTag": "v0.3.0",
+      "commitSha": "031c310103748bd6b488f54261149ca5e13a1ca9",
+      "repository": {
+        "url": "https://github.com/ffainy/Hakimem",
+        "repositoryId": 1484773552,
+        "ownerId": 146551891,
+        "stars": 4,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ffainy/Hakimem/archive/031c310103748bd6b488f54261149ca5e13a1ca9.tar.gz",
+        "sha256": "eec69c6bb68a795a4f08236e135e8bf3e5da481f58f8360b7b619e5b4f9521b2",
+        "sizeBytes": 98706,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/ffainy__hakimem.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "writing-knowledge"
+        ],
+        "tags": [
+          "knowledge",
+          "writing",
+          "code",
+          "mcp",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 1230,
+        "mcpServers": [
+          "hakimem_memory"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostToolUse",
+          "PreInvocation",
+          "PreToolUse",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-24T00:41:55Z",
+      "ranking": {
+        "score": 85.29,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2742,
+          "freshness": 0.9033,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 4
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "helloworldgithub114__agy-cdp-keeper",
+      "canonicalName": "agy-cdp-keeper",
+      "scopedName": "helloworldgithub114--agy-cdp-keeper",
+      "forceScopedInstall": false,
+      "displayName": "AGY CDP Keeper · 自动注入调试端口",
+      "description": {
+        "zh": "自动保持 Antigravity 本机 CDP 调试端口常开（写入 app.asar 主进程入口，任意启动方式通用），带活跃对话避让、单版本防循环保护与一键还原原版。",
+        "en": "Automatically keeps Antigravity's local CDP debugging port enabled across updates via app.asar main-entry injection (works with any launcher), with active-conversation deferral, single-version fuse, and one-click restore."
+      },
+      "version": "1.1.0",
+      "gitTag": "v1.1.0",
+      "commitSha": "13cecbec089870809b16ba1a1346751f6c3141a8",
+      "repository": {
+        "url": "https://github.com/HelloWorldGitHub114/agy-cdp-keeper",
+        "repositoryId": 1483346292,
+        "ownerId": 132419494,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/HelloWorldGitHub114/agy-cdp-keeper/releases/download/v1.1.0/agy-cdp-keeper-v1.1.0.tar.gz",
+        "sha256": "646a63619c4f5b0b018ee42f1312c245d513c050b312051106d08b7384215ed6",
+        "sizeBytes": 23145,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "data"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/helloworldgithub114__agy-cdp-keeper.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "developer-tools"
+        ],
+        "tags": [
+          "code",
+          "workspace",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-25T06:13:22Z",
+      "ranking": {
+        "score": 82.75,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9146,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "helloworldgithub114__agy-inline-translate",
+      "canonicalName": "agy-inline-translate",
+      "scopedName": "helloworldgithub114--agy-inline-translate",
+      "forceScopedInstall": false,
+      "displayName": "AGY 原地实时翻译 · 思考与过程",
+      "description": {
+        "zh": "在桌面端原地实时翻译 AI 思考过程、步骤计划、实时状态、新对话标题与蜂群看板；零上下文 Token 占用，支持思考折叠后台预翻译、1:1 原生字号同步，以及免 Key 翻译接口与大模型全五模块独立分流。",
+        "en": "Inline real-time translator for Google Antigravity Desktop thinking traces, step plans, live focus status, new conversation titles, and Swarm boards — zero context tokens, zero app.asar patching, background thinking pre-translation, and per-module routing across keyless Bing/Google, DeepL/DeepLX, LibreTranslate, OpenAI-compatible, Gemini, and Anthropic APIs."
+      },
+      "version": "1.0.3",
+      "gitTag": "v1.0.3",
+      "commitSha": "5d47695febdc5946843a1c2e0d0437033cfaaa2b",
+      "repository": {
+        "url": "https://github.com/HelloWorldGitHub114/agy-inline-translate",
+        "repositoryId": 1489844185,
+        "ownerId": 132419494,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/HelloWorldGitHub114/agy-inline-translate/releases/download/v1.0.3/agy-inline-translate.tar.gz",
+        "sha256": "4df50d723841fb51f8b172d204f1e92e3d455910be26192894cabf8a67a3aaee",
+        "sizeBytes": 71360,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/helloworldgithub114__agy-inline-translate.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes",
+          "agents-reasoning"
+        ],
+        "tags": [
+          "translate",
+          "inline-translate",
+          "thinking",
+          "steps",
+          "focus",
+          "swarm",
+          "title",
+          "chinese"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-25T06:27:21Z",
+      "ranking": {
+        "score": 82.75,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9147,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "helloworldgithub114__agy-smart-title",
+      "canonicalName": "agy-smart-title",
+      "scopedName": "helloworldgithub114--agy-smart-title",
+      "forceScopedInstall": false,
+      "displayName": "Smart Title · 会话智能标题",
+      "description": {
+        "zh": "为 Antigravity 提供自动、多语言友好的会话标题生成与跟随更新，支持随主模型 MCP 零 Key 更新、Gemini API 与 OpenAI 兼容 API。",
+        "en": "Automatic, multilingual conversation title generation and follow-up updates for Antigravity via Main-Model MCP, Gemini API, or OpenAI-compatible APIs."
+      },
+      "version": "0.3.4",
+      "gitTag": "v0.3.4",
+      "commitSha": "cee0b05976e99aaa0504172f8568205ee324e705",
+      "repository": {
+        "url": "https://github.com/HelloWorldGitHub114/agy-smart-title",
+        "repositoryId": 1483772569,
+        "ownerId": 132419494,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/HelloWorldGitHub114/agy-smart-title/releases/download/v0.3.4/agy-smart-title.tar.gz",
+        "sha256": "b4594d176039aeb0d9dd85e98b8326cf03394106167ecb1332d02ed56dab654f",
+        "sizeBytes": 77591,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/helloworldgithub114__agy-smart-title.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "automation"
+        ],
+        "tags": [
+          "smart-title",
+          "conversation-title",
+          "multilingual",
+          "chinese",
+          "mcp",
+          "hooks",
+          "sidecar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-smart-title_smart-title"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-15T12:15:48Z",
+      "ranking": {
+        "score": 82.98,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.8317,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "helloworldgithub114__antigravity-dashboard",
+      "canonicalName": "antigravity-dashboard",
+      "scopedName": "helloworldgithub114--antigravity-dashboard",
+      "forceScopedInstall": false,
+      "displayName": "AGY Dashboard Plus · 全能用量看板",
+      "description": {
+        "zh": "零主动轮询的 Antigravity 增强版全栈用量与配额看板：支持 5h/周配额进度、本地缓存剩余额度折线与耗尽预测、TPS/TTFT/缓存命中率、上下文窗口与多模型占比、子代理树与轮次时间线、逐请求日志与 API 美元估算、客户端来源分布、只读本地安全审查与 MCP 交互页；覆盖桌面端、IDE、CLI 与中英切换。",
+        "en": "Zero-polling enhanced full-stack Antigravity usage & quota dashboard: 5h/weekly quota tracking with local-cache trend chart & exhaustion forecast, live TPS/TTFT/cache hit rate, context window & model mix, subagent tree & timeline, per-request logs & API USD estimates, client source breakdown, read-only local safety audit, and MCP UI across Desktop, IDE, and CLI (EN/ZH)."
+      },
+      "version": "1.0.4",
+      "gitTag": "v1.0.4",
+      "commitSha": "dcc648ec8c157d1cc1192c25e9cb57c2af8a2c42",
+      "repository": {
+        "url": "https://github.com/HelloWorldGitHub114/antigravity-dashboard",
+        "repositoryId": 1466465493,
+        "ownerId": 132419494,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/HelloWorldGitHub114/antigravity-dashboard/archive/dcc648ec8c157d1cc1192c25e9cb57c2af8a2c42.tar.gz",
+        "sha256": "ccf7acc67581153b652c9f74e3f2398bc3d92c45a74e32878268940855b4cb86",
+        "sizeBytes": 4103819,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/helloworldgithub114__antigravity-dashboard.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota"
+        ],
+        "tags": [
+          "usage-monitor",
+          "telemetry",
+          "quota",
+          "monitor",
+          "context-guard"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "antigravity-dashboard_antigravity-dashboard"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-27T07:04:56Z",
+      "ranking": {
+        "score": 82.79,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.9338,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "hfzl4444__agy-bili",
+      "canonicalName": "agy-bili",
+      "scopedName": "hfzl4444--agy-bili",
+      "forceScopedInstall": false,
+      "displayName": "AGY Bili Reader",
+      "description": {
+        "zh": "100% 只读、字幕优先的 B 站 AI 阅读插件与 MCP 服务：本地扫码自动续期、直连防 -352 风控、官方 AI 摘要与分页字幕、热评与最新评论避坑雷达、观看历史/收藏夹直读，以及按需 FFmpeg 6 宫格故事板与音轨提取。",
+        "en": "100% read-only, transcript-first Bilibili plugin & MCP server for Antigravity: persistent QR login with auto-refresh, direct-first proxy resilience, official AI summary & paged subtitles, hot/latest comment radar, history/favorites feeds, and on-demand FFmpeg storyboards & audio."
+      },
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "717226df5347c5c4caa3b011817901ceb1263e0a",
+      "repository": {
+        "url": "https://github.com/HFZL4444/agy-bili",
+        "repositoryId": 1513175253,
+        "ownerId": 364318220,
+        "stars": 110,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/HFZL4444/agy-bili/archive/717226df5347c5c4caa3b011817901ceb1263e0a.tar.gz",
+        "sha256": "1789b7891ebd429006a73a5f171dca43ae0605549f56f1fb6046bdd1a9445c35",
+        "sizeBytes": 728009,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/hfzl4444__agy-bili.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "creative-media"
+        ],
+        "tags": [
+          "design",
+          "connector",
+          "sidebar",
+          "mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 92,
+        "mcpServers": [
+          "agy-bili_agy-bili"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-31T11:33:21Z",
+      "ranking": {
+        "score": 98.98,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.7582,
+          "freshness": 0.9755,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 110
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "hzltt9178__antigravity-quickdoc",
+      "canonicalName": "antigravity-quickdoc",
+      "scopedName": "hzltt9178--antigravity-quickdoc",
+      "forceScopedInstall": false,
+      "displayName": "QuickDoc",
+      "description": {
+        "zh": "面向 Antigravity 2.0 的纯离线、零补丁跨项目文档侧边栏：全面覆盖 Word、PPT、Excel、PDF、Markdown/KaTeX、代码与音视频预览，双击即可无损原位编辑并自动备份热刷新；内置隐藏大纲/缩略图抽屉、全格式 Ctrl+H 查找替换与 Ctrl+Click 智能跳转，划词叠加多段引用可一键直发当前对话，也支持一键唤起本机默认软件。",
+        "en": "Offline, zero-patch cross-project document sidecar for Antigravity 2.0 (Word, PPT, Excel, PDF, Markdown/KaTeX, code & media). Double-click for lossless editing with auto-backup and live reload, plus outline drawers, Ctrl+H replace, Ctrl+Click jump, multi-quote chat send, and native open."
+      },
+      "version": "1.3.1",
+      "gitTag": "v1.3.1",
+      "commitSha": "4086d68e927219641e494771c18853c59feff433",
+      "repository": {
+        "url": "https://github.com/hzltt9178/antigravity-quickdoc",
+        "repositoryId": 1489593902,
+        "ownerId": 346995886,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/hzltt9178/antigravity-quickdoc/releases/download/v1.3.1/antigravity-quickdoc.tar.gz",
+        "sha256": "c096db5762118657c93bb211aa0781ef3a9409fa93827ccdc9c409f6433aaaf9",
+        "sizeBytes": 15531707,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/hzltt9178__antigravity-quickdoc.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "writing-knowledge",
+          "developer-tools",
+          "creative-media"
+        ],
+        "tags": [
+          "document-viewer",
+          "office-editor",
+          "docx",
+          "pptx",
+          "xlsx",
+          "pdf",
+          "markdown",
+          "sidecar-ui"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui"
+        ],
+        "rulesEstimatedTokens": 117,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-21T15:48:16Z",
+      "ranking": {
+        "score": 84.1,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.8823,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "iilloo__antigravity-ssh-vault",
+      "canonicalName": "ssh-vault",
+      "scopedName": "iilloo--ssh-vault",
+      "forceScopedInstall": false,
+      "displayName": "SSH Vault",
+      "description": {
+        "zh": "跨平台（Windows / macOS / Linux）SSH 主机凭据保险箱与自动登录插件。AES-256-GCM 加密保存主机名、别名、IP、端口、账号、密码/私钥与跳板机，内置侧边栏可视化管理面板、MCP 服务与 CLI。",
+        "en": "Cross-platform (Windows / macOS / Linux) AES-256-GCM encrypted SSH host vault, MCP server, CLI, and Sidebar UI plugin for automatic SSH/SFTP login without repeating credentials."
+      },
+      "version": "1.1.0",
+      "gitTag": "v1.1.0",
+      "commitSha": "a2fe3dc1dec73283f9da7422edcbf7a289df90bb",
+      "repository": {
+        "url": "https://github.com/iilloo/antigravity-ssh-vault",
+        "repositoryId": 1507197850,
+        "ownerId": 80674308,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/iilloo/antigravity-ssh-vault/releases/download/v1.1.0/antigravity-ssh-vault.tar.gz",
+        "sha256": "bf0de8d1dc42b1e04e2f444d22751b59afc903869d855c7c8e13f9f6f49ccf8b",
+        "sizeBytes": 385415,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/iilloo__antigravity-ssh-vault.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "cloud-devops",
+          "developer-tools"
+        ],
+        "tags": [
+          "ssh",
+          "sftp",
+          "vault",
+          "encryption",
+          "mcp",
+          "sidebar",
+          "cross-platform"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 175,
+        "mcpServers": [
+          "ssh-vault_ssh-vault"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-24T15:53:08Z",
+      "ranking": {
+        "score": 82.63,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.9091,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "julietpersia-lmo__antigravity-file-menu",
+      "canonicalName": "agy-file-menu",
+      "scopedName": "julietpersia-lmo--agy-file-menu",
+      "forceScopedInstall": false,
+      "displayName": "Codex 右键菜单 (File & Link Menu)",
+      "description": {
+        "zh": "在 Antigravity 聊天与工作流中还原 Codex 桌面端右键菜单体验：支持首选编辑器行号直达、打开方式二级子菜单、在此目录打开终端、另存为、复制路径、在文件资源管理器中显示及外部网页链接右键操作。",
+        "en": "Codex-style right-click context menu for Google Antigravity on Windows: jump to line in preferred editor, Open With submenu, open terminal in directory, Save As, copy path, reveal in File Explorer, and external web link actions."
+      },
+      "version": "2.0.1",
+      "gitTag": "v2.0.1",
+      "commitSha": "9d3c946b06a64cb88d06fdc62066169cc20cf2f8",
+      "repository": {
+        "url": "https://github.com/julietpersia-lmo/antigravity-file-menu",
+        "repositoryId": 1488212519,
+        "ownerId": 366417830,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/julietpersia-lmo/antigravity-file-menu/archive/9d3c946b06a64cb88d06fdc62066169cc20cf2f8.tar.gz",
+        "sha256": "cda2672fd8f5bf055b421695c7a0163fa0b438175d76cd254ac8fead4300a54e",
+        "sizeBytes": 31568,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/julietpersia-lmo__antigravity-file-menu.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity"
+        ],
+        "tags": [
+          "productivity",
+          "skills",
+          "mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-file-menu_agy-file-menu-daemon"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-14T08:24:58Z",
+      "ranking": {
+        "score": 75.47,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.8227,
+          "completeness": 0.7073,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "koikoyuki__agy-gemini-companion",
+      "canonicalName": "agy-gemini-companion",
+      "scopedName": "koikoyuki--agy-gemini-companion",
+      "forceScopedInstall": false,
+      "displayName": "Claude studio猫猫美化",
+      "description": {
+        "zh": "给 Claude Studio 插件加上了超有仪式感的入场动画，还带来了一只可爱的 Gemini 猫猫陪你！鼠标移到右上角会弹出「跳过动画」，移右下角还能让猫猫帮你切回 Antigravity 默认界面~",
+        "en": "Brings a charming startup intro animation to Claude Studio, plus an adorable Gemini Cat to keep you company! Hover top-right to skip, or slide to bottom-right to play a cute animation and hop back to the default Antigravity UI~"
+      },
+      "version": "1.1.1",
+      "gitTag": "v1.1.1",
+      "commitSha": "8f5a5b6ec1cc62d29932887d58c5b45734e5afbf",
+      "repository": {
+        "url": "https://github.com/Koikoyuki/agy-gemini-companion",
+        "repositoryId": 1486830656,
+        "ownerId": 358771205,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Koikoyuki/agy-gemini-companion/archive/8f5a5b6ec1cc62d29932887d58c5b45734e5afbf.tar.gz",
+        "sha256": "68cec3ca59a56e97d4020820d7a028e804971a76e3c3670e16fbca42f2906c2e",
+        "sizeBytes": 82094,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "config.json"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/koikoyuki__agy-gemini-companion.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes"
+        ],
+        "tags": [
+          "gemini",
+          "cat",
+          "mascot",
+          "animation",
+          "claude-studio"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-gemini-companion_agy-gemini-companion-host"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-09T06:20:37Z",
+      "ranking": {
+        "score": 77.47,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7852,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "luistheabysswalker__agy-computer-use",
+      "canonicalName": "agy-computer-use",
+      "scopedName": "luistheabysswalker--agy-computer-use",
+      "forceScopedInstall": false,
+      "displayName": "AGY Computer Use",
+      "description": {
+        "zh": "基于 cua-driver 的桌面操控旗舰插件：内置仿 Codex 60fps 原生悬浮 PiP（不抢焦点、自动弹出、智能捞回、静息半透明、1080p MP4 录屏、虚拟光标）、虚拟屏与 X-Ray 控件拾取，及可省 38%–71% Token 的精简 MCP 代理。",
+        "en": "Desktop Computer Use plugin built on cua-driver: Codex-style 60fps native Floating PiP (auto-pop, zero focus hijack, Smart Rescue, ghost opacity, 1080p MP4 recording, virtual cursor), virtual displays, X-Ray AX Picker, host-themed Settings & lean MCP proxy (-38%–71% tokens)."
+      },
+      "version": "0.3.27",
+      "gitTag": "v0.3.27",
+      "commitSha": "989e9e419860869f0b680a1286ba1d46ae6fc25b",
+      "repository": {
+        "url": "https://github.com/LuisTheAbysswalker/agy-computer-use",
+        "repositoryId": 1482136935,
+        "ownerId": 10058234,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/LuisTheAbysswalker/agy-computer-use/archive/989e9e419860869f0b680a1286ba1d46ae6fc25b.tar.gz",
+        "sha256": "aadd53d8cebad7a60cc0b1c07435c866fd038328ac8b605c1aec532d2bfa91be",
+        "sizeBytes": 3471156,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/luistheabysswalker__agy-computer-use.png",
+        "screenshots": [
+          "assets/screenshots/pip-zh.png",
+          "assets/screenshots/auxpane-zh.png",
+          "assets/screenshots/settings-zh.png",
+          "assets/screenshots/mcp-tools-zh.png"
+        ]
+      },
+      "taxonomy": {
+        "categories": [
+          "automation",
+          "mcp-integrations"
+        ],
+        "tags": [
+          "computer-use",
+          "floating-pip",
+          "screen-recording",
+          "virtual-display",
+          "x-ray",
+          "cua-driver",
+          "desktop-automation",
+          "sidecar"
+        ],
+        "platforms": [
+          "darwin",
+          "win32",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-computer-use_desktop"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ]
+      },
+      "status": "PRIVILEGE_REVIEW",
+      "lastEscalation": {
+        "fromVersion": "0.3.27",
+        "toVersion": "0.3.26",
+        "severity": "CRITICAL",
+        "reasons": [
+          "HIGH_RISK_SHELL_PATTERN:powershell_encoded_or_iex"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": [
+            {
+              "file": "src/mcp/proxy.mjs",
+              "pattern": "powershell_encoded_or_iex"
+            }
+          ]
+        },
+        "detectedAt": "2026-12-05T21:26:18.984Z"
+      },
+      "updatedAt": "2026-12-04T15:02:58Z",
+      "ranking": {
+        "score": 51.29,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7537,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 0.65,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 0.7,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false,
+        "status": "PRIVILEGE_REVIEW"
+      }
+    },
+    {
+      "id": "nizhiai2003__antigravity-gtasks",
+      "canonicalName": "gtasks",
+      "scopedName": "nizhiai2003--gtasks",
+      "forceScopedInstall": false,
+      "displayName": "Google Tasks · 谷歌任务",
+      "description": {
+        "zh": "零依赖 Google Tasks 插件（纯 Python 标准库 MCP + CLI + Skill）：1–2 秒一键并发批量创建、去重导入、批量修改与打勾原生 Google Tasks，直接同步显示为 Google 日历可勾选任务。",
+        "en": "Zero-dependency Google Tasks plugin (pure Python stdlib MCP + CLI + Skill) for Antigravity — batch-create, deduplicate, bulk-update, and check off native Google Tasks synced directly into Google Calendar in seconds."
+      },
+      "version": "0.1.1",
+      "gitTag": "v0.1.1",
+      "commitSha": "eefbe9ae1dc965652fefe6797b5b43abb4b46d57",
+      "repository": {
+        "url": "https://github.com/nizhiai2003/antigravity-gtasks",
+        "repositoryId": 1487889278,
+        "ownerId": 287991183,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/nizhiai2003/antigravity-gtasks/releases/download/v0.1.1/gtasks.tar.gz",
+        "sha256": "87cfc024b27f0c3e2fb4230835c6e8f3152b67a60c57a3accbff5b8c3ec69ed1",
+        "sizeBytes": 24396,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/nizhiai2003__antigravity-gtasks.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "mcp-integrations"
+        ],
+        "tags": [
+          "google-tasks",
+          "google-calendar",
+          "tasks",
+          "todo",
+          "batch",
+          "mcp"
+        ],
+        "platforms": [
+          "darwin",
+          "linux",
+          "win32"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "gtasks_gtasks"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-08T03:19:15Z",
+      "ranking": {
+        "score": 79.73,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7774,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "rein1t__agy-agent-team",
+      "canonicalName": "agent-team",
+      "scopedName": "rein1t--agent-team",
+      "forceScopedInstall": false,
+      "displayName": "Agent Team",
+      "description": {
+        "zh": "在 Google Antigravity 里组建一支 AI 开发团队。把编码、测试和复核分给不同成员，在同一块看板上查看任务进度、依赖关系和代码改动。支持原生成员，也可接入第三方模型。",
+        "en": "Build an AI development team in Google Antigravity. Assign coding, testing, and review tasks to native agents or optional third-party models. A shared board shows who’s working on what, which tasks are blocked, and what changed in the code."
+      },
+      "version": "1.4.2",
+      "gitTag": "v1.4.2",
+      "commitSha": "b68a8b79cc1bb93935b492bc7d12bb1ba20b396d",
+      "repository": {
+        "url": "https://github.com/rein1t/agy-agent-team",
+        "repositoryId": 1499291197,
+        "ownerId": 369872505,
+        "stars": 9,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/rein1t/agy-agent-team/releases/download/v1.4.2/agent-team.tar.gz",
+        "sha256": "46635d1b96241832f8f829bf8c51c5b48008e696f12e0339e7a7b9a05234811d",
+        "sizeBytes": 6028037,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          ".agent-team"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/rein1t__agy-agent-team.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "developer-tools"
+        ],
+        "tags": [
+          "agent-team",
+          "multi-agent",
+          "task-board",
+          "mcp-app",
+          "sidecar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agent-team_task-board"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostToolUse",
+          "PreInvocation",
+          "PreToolUse",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-30T11:40:01Z",
+      "ranking": {
+        "score": 89.25,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.3782,
+          "freshness": 0.9653,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 9
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "rimesekai__antigravity-file-preview",
+      "canonicalName": "file-preview",
+      "scopedName": "rimesekai--file-preview",
+      "forceScopedInstall": false,
+      "displayName": "File Preview",
+      "description": {
+        "zh": "Antigravity 侧边栏高保真本地文件预览器，支持 PPTX、Word、Excel/CSV、>20MB 流式 PDF 与音视频（MP4/WebM/MP3/FLAC）、全格式图片及 HTML 沙箱预览。",
+        "en": "High-fidelity Antigravity sidebar preview for PPTX, Word, Excel/CSV, >20MB HTTP Range streaming PDF & audio/video (MP4/WebM/MP3/FLAC), all image formats, and HTML."
+      },
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "f41c1e1f930c3ac7f740666a4290b3e12e51b537",
+      "repository": {
+        "url": "https://github.com/rimesekai/antigravity-file-preview",
+        "repositoryId": 1456881930,
+        "ownerId": 353441533,
+        "stars": 3,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/rimesekai/antigravity-file-preview/releases/download/v1.0.0/file-preview.tar.gz",
+        "sha256": "65db44ce98d1a755876335e8a3333776a57dcca64bf968c22654554a58332cd4",
+        "sizeBytes": 1525185,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/rimesekai__antigravity-file-preview.svg",
+        "screenshots": [
+          "assets/screenshots/welcome-light.png",
+          "assets/screenshots/welcome-dark.png",
+          "assets/screenshots/preview-ppt-light.png",
+          "assets/screenshots/preview-ppt-dark.png"
+        ]
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "creative-media"
+        ],
+        "tags": [
+          "file-preview",
+          "sidebar",
+          "pptx",
+          "docx",
+          "xlsx",
+          "pdf",
+          "video",
+          "audio"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui"
+        ],
+        "rulesEstimatedTokens": 138,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-26T06:08:01Z",
+      "ranking": {
+        "score": 87.37,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2419,
+          "freshness": 0.9239,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 3
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "scourgestorm1__codex-hub",
+      "canonicalName": "codex-hub",
+      "scopedName": "scourgestorm1--codex-hub",
+      "forceScopedInstall": false,
+      "displayName": "Codex Hub · 原生会话调度台",
+      "description": {
+        "zh": "以 LLM + Harness 理念让 Antigravity 自主判断何时、如何协同本机无头 OpenAI codex-cli：按价值与 Token ROI 主动分工（异构去锚定审查、并行工作树开发、热缓存续聊与原地分叉），配 OS 级 SQLite 写锁与三栏可视化监工台。",
+        "en": "LLM + Harness plugin letting Antigravity autonomously decide when and how to collaborate with local headless OpenAI codex-cli by Token ROI — anti-anchoring code review, parallel worktrees, warm-cache resumes/forks, OS SQLite locks, and a live sidecar monitor."
+      },
+      "version": "0.2.2",
+      "gitTag": "v0.2.2",
+      "commitSha": "eba892bc60c0a54757d35d3b152321280c184dc6",
+      "repository": {
+        "url": "https://github.com/ScourgeStorm1/codex-hub",
+        "repositoryId": 1485900511,
+        "ownerId": 244206125,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ScourgeStorm1/codex-hub/archive/eba892bc60c0a54757d35d3b152321280c184dc6.tar.gz",
+        "sha256": "4a0ff07b3aeef909a7021f62bb5e376a88fdafa7cd3f4169e695d1db272b1ed1",
+        "sizeBytes": 681674,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/scourgestorm1__codex-hub.svg",
+        "screenshots": [
+          "assets/dashboard-preview.png",
+          "assets/dashboard-split-agy.png",
+          "assets/dashboard-diff.png"
+        ]
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning",
+          "developer-tools"
+        ],
+        "tags": [
+          "codex",
+          "codex-cli",
+          "openai",
+          "mcp",
+          "sidecar",
+          "code-review",
+          "multi-agent",
+          "worktree"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 539,
+        "mcpServers": [
+          "codex-hub_codex_hub"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-12-07T15:26:35Z",
+      "ranking": {
+        "score": 79.27,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.7739,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "sparkbubble__agy-soul",
+      "canonicalName": "agy-soul",
+      "scopedName": "sparkbubble--agy-soul",
+      "forceScopedInstall": false,
+      "displayName": "Soul Studio · 灵魂人格",
+      "description": {
+        "zh": "Antigravity 原生灵魂人格插件：零依赖纯 Markdown 角色/用户卡、零 Token Soul Studio 侧栏面板、表里分层代码护盾与三层灵魂记忆手账。",
+        "en": "Native Antigravity persona & soul memory plugin: zero-dependency pure Markdown cards, zero-token Soul Studio sidebar, artifact purity shield, and 3-layer soul journal."
+      },
+      "version": "1.0.3",
+      "gitTag": "v1.0.3",
+      "commitSha": "d3652e24c85a53e587ce7bf15e8cbbed8b492528",
+      "repository": {
+        "url": "https://github.com/SparkBubble/agy-soul",
+        "repositoryId": 1476394183,
+        "ownerId": 166036780,
+        "stars": 103,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/SparkBubble/agy-soul/releases/download/v1.0.3/agy-soul-v1.0.3.tar.gz",
+        "sha256": "40a189dbeb175fd2ce9725b841db728df2d310d6af6e2b1fecbee0a5ddec7159",
+        "sizeBytes": 343419,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/sparkbubble__agy-soul.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "subagent",
+          "writing",
+          "sidebar",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "Stop"
+        ],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-23T10:20:13Z",
+      "ranking": {
+        "score": 99.45,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.7477,
+          "freshness": 0.8979,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 103
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "vort3x-k__agy-stickers",
+      "canonicalName": "agy-stickers",
+      "scopedName": "vort3x-k--agy-stickers",
+      "forceScopedInstall": false,
+      "displayName": "AGY Stickers",
+      "description": {
+        "zh": "纯本地中英双向斗图与个人表情包 MCP App：AI 按语境 0 图片 Token/0 工具卡自动回复并防复读轮换，支持 Alt+E 弹窗与中英打字语义联想发原速 GIF；支持文件夹直拖、合集大图切图（鼠标拖切线）、四级像素去重、快速/精准双档 16 合 1 免 Key 识图、可选零改包 Sidecar+CDP / 可逆 ASAR、doctor 自愈与 127 项 5 路 CI 测试。",
+        "en": "Local-first bilingual meme & GIF chat MCP App (EN/ZH): 0-token/0-tool-card AI replies with anti-repeat rotation and per-sticker frequency controls; full-speed GIFs via Alt+E or EN/ZH semantic type-to-suggest. Folder drag-drop, sticker-sheet splitter with draggable cuts, marquee multi-select, 4-stage dedup, Fast/Precision 16-in-1 no-key tagging, zero-patch Sidecar+CDP / reversible ASAR, doctor repair, 127 tests."
+      },
+      "version": "1.4.0",
+      "gitTag": "v1.4.0",
+      "commitSha": "4b1dc8eb141f998063d91f7b4e3d80befc42bea0",
+      "repository": {
+        "url": "https://github.com/Vort3x-k/agy-stickers",
+        "repositoryId": 1499930626,
+        "ownerId": 268293924,
+        "stars": 4,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Vort3x-k/agy-stickers/releases/download/v1.4.0/agy-stickers.tar.gz",
+        "sha256": "07bee89132e774936a6a90b11b53615f07bdb02f4d6234751a87a6fc99a14563",
+        "sizeBytes": 1370247,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "sidecars"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/vort3x-k__agy-stickers.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "creative-media",
+          "ui-themes"
+        ],
+        "tags": [
+          "meme",
+          "sticker",
+          "gif",
+          "meme-picker",
+          "sticker-picker",
+          "mcp-app",
+          "vision",
+          "local-first"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 542,
+        "mcpServers": [
+          "agy-stickers_agy_stickers"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "SessionStart"
+        ],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-29T17:17:54Z",
+      "ranking": {
+        "score": 86.48,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2742,
+          "freshness": 0.9576,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 4
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "wain1911__agy-notify",
+      "canonicalName": "agy-notify",
+      "scopedName": "wain1911--agy-notify",
+      "forceScopedInstall": false,
+      "displayName": "Notify Me · 消息提醒",
+      "description": {
+        "zh": "Antigravity 桌面消息提醒、原生提示音与 Discord/Bark/Gotify/Webhook 通知转发插件。",
+        "en": "Desktop alerts with Antigravity default sound, anti-disturb quiet rules, focus auto-dismiss, and Discord/Bark/Gotify/Webhook forwarding."
+      },
+      "version": "1.1.2",
+      "gitTag": "v1.1.2",
+      "commitSha": "890890108f02e46d1c84a100f6b0f2eca52a08f6",
+      "repository": {
+        "url": "https://github.com/wain1911/agy-notify",
+        "repositoryId": 1475338061,
+        "ownerId": 351514321,
+        "stars": 4,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/wain1911/agy-notify/releases/download/v1.1.2/agy-notify.tar.gz",
+        "sha256": "78b212974b099c1407d56290e2bf14dd8598767c9f4c97c39177587f3281af64",
+        "sizeBytes": 478543,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/wain1911__agy-notify.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity",
+          "developer-tools"
+        ],
+        "tags": [
+          "notification",
+          "sound",
+          "desktop-alert",
+          "antigravity"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "agy-notify_notify"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostToolUse",
+          "PreToolUse",
+          "Stop"
+        ],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-21T05:24:16Z",
+      "ranking": {
+        "score": 87.18,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.2742,
+          "freshness": 0.8786,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 4
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "weiplwei__ai-agent-studio",
+      "canonicalName": "antigravity-studio",
+      "scopedName": "weiplwei--antigravity-studio",
+      "forceScopedInstall": false,
+      "displayName": "AI Agent Studio · 反重力 Q版虚拟工作室",
+      "description": {
+        "zh": "AI Agent Studio 反重力 Q版虚拟工作室：四层星光娃娃屋 2.5D 等距视角多智能体虚拟公司与原生侧栏面板，支持任务自动展开侧栏、CrossPet 角色立绘、真实会话/Hook 数据驱动、纪念品与摸鱼统计持久化、零私有推理泄露与零额外模型消耗。",
+        "en": "AI Agent Studio (Antigravity Edition): a 4-floor Starlight Dollhouse 2.5D isometric Q-version multi-agent virtual studio and native Sidecar panel with auto-opening side pane, full CrossPet sprites, real transcript/hook tracking, persistent souvenirs & lounge stats, zero thinking leakage, and zero extra model token cost."
+      },
+      "version": "1.2.0",
+      "gitTag": "v1.2.0",
+      "commitSha": "9e6a52e1c82913dd3c4c5190ac59a9485b09ed55",
+      "repository": {
+        "url": "https://github.com/weiplwei/ai-agent-studio",
+        "repositoryId": 1499716193,
+        "ownerId": 41713858,
+        "stars": 1,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/weiplwei/ai-agent-studio/releases/download/v1.2.0/antigravity-studio.tar.gz",
+        "sha256": "09e273398e04e4dcf58326f7602b30d348dca53ac0b149c336efed425fc379b5",
+        "sizeBytes": 129354383,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "data/**"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/weiplwei__ai-agent-studio.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning",
+          "monitoring-quota"
+        ],
+        "tags": [
+          "studio",
+          "25d",
+          "multi-agent",
+          "sidecar",
+          "crosspet",
+          "visualization"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 56,
+        "mcpServers": [
+          "antigravity-studio_antigravity_studio"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostInvocation",
+          "PostToolUse",
+          "PreInvocation",
+          "PreToolUse",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-12-31T01:00:31Z",
+      "ranking": {
+        "score": 84.55,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.1474,
+          "freshness": 0.971,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 0.85,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 1
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "xiaolan152__slash-translator",
+      "canonicalName": "slash-translator",
+      "scopedName": "xiaolan152--slash-translator",
+      "forceScopedInstall": false,
+      "displayName": "命令提示翻译",
+      "description": {
+        "zh": "将 Antigravity中/斜杠命令的用途提示统一翻译，支持面板置顶瞬切、菜单精简短标签、智能总结、无损备份与一键还原。",
+        "en": "Automatically translates Antigravity / slash command descriptions across plugins, skills, workflows, and built-in skills into multiple languages with a top-bar switcher, compact/summary modes, and byte-exact rollback."
+      },
+      "version": "0.1.0",
+      "gitTag": "v0.1.0",
+      "commitSha": "34f130268681d2f5bf7b7d80955404a1b27a6e70",
+      "repository": {
+        "url": "https://github.com/xiaolan152/slash-translator",
+        "repositoryId": 1478021479,
+        "ownerId": 178008908,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/xiaolan152/slash-translator/releases/download/v0.1.0/slash-translator.tar.gz",
+        "sha256": "631b53486ec210237fa28a883560bd7dca4967cb4f84449ad10b892687d72a6b",
+        "sizeBytes": 502291,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/xiaolan152__slash-translator.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes",
+          "productivity"
+        ],
+        "tags": [
+          "i18n",
+          "translate",
+          "slash-commands",
+          "localization",
+          "mcp-app"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "mcp-app",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "slash-translator_st"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "SessionStart"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "updatedAt": "2026-11-30T15:11:11Z",
+      "ranking": {
+        "score": 78.65,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7282,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "yuezhu114__agy-novel-forge",
+      "canonicalName": "novel-forge",
+      "scopedName": "yuezhu114--novel-forge",
+      "forceScopedInstall": false,
+      "displayName": "小说锻炉",
+      "description": {
+        "zh": "Antigravity 中文长篇写作工程插件（移植自 dsh-novel-forge）：24 个 novel_* 硬门禁/账本/审计 MCP 工具 + Sidecar 侧栏工作台 + /novel 写作技能。",
+        "en": "Engineering guardrails for long-form Chinese fiction in Antigravity (ported from dsh-novel-forge), featuring 24 novel_* MCP tools, hard gates, ledgers, /novel skill, and a Sidecar workbench."
+      },
+      "version": "1.11.1",
+      "gitTag": "1.11.1",
+      "commitSha": "4ff6171c7fdb3cbbe23f34e3ccf4adfe4ccfc721",
+      "repository": {
+        "url": "https://github.com/yuezhu114/agy-novel-forge",
+        "repositoryId": 1474754773,
+        "ownerId": 299222958,
+        "stars": 0,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/yuezhu114/agy-novel-forge/archive/4ff6171c7fdb3cbbe23f34e3ccf4adfe4ccfc721.tar.gz",
+        "sha256": "64ace5cfb3a713980c1aeb0c1e1fc95f7fcc552787dd9c9be3499548cd9b11d2",
+        "sizeBytes": 4264693,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yuezhu114__agy-novel-forge.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "writing-knowledge"
+        ],
+        "tags": [
+          "writing",
+          "security",
+          "sidebar",
+          "mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "novel-forge_novel-forge"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "updatedAt": "2026-11-27T18:44:30Z",
+      "ranking": {
+        "score": 73.39,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.0652,
+          "freshness": 0.7109,
+          "completeness": 0.8049,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 0
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "yuhuan-dev__antigravity-usage-monitor",
+      "canonicalName": "usage-monitor",
+      "scopedName": "yuhuan-dev--usage-monitor",
+      "forceScopedInstall": false,
+      "displayName": "Usage & Speed Monitor",
+      "description": {
+        "zh": "Antigravity 全客户端用量监控：实时 TPS/TTFT/费用、10 类上下文构成、四池额度追踪与租约预占、子代理/Swarm 隔离、历史趋势热力图与项目归因排行、调用明细异常筛选、xlsx 报表导出、跨端会话迁移、按模型上下文限制。覆盖 Desktop 顶栏胶囊与侧栏、IDE 胶囊、CLI statusLine 及独立 Web，不修改 app.asar，无 npm 依赖。",
+        "en": "Full-stack Antigravity monitor: live TPS/TTFT/cost, 10-category context, four-pool quota with lease reservation, subagent/Swarm isolation, trend heatmaps, project rankings, anomaly filters, xlsx export, session migration and per-model context limits. Desktop/IDE capsule, CLI statusLine and web."
+      },
+      "version": "1.6.4",
+      "gitTag": "v1.6.4",
+      "commitSha": "56927ebde57d808c32089c213372ea243d1ff85c",
+      "repository": {
+        "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
+        "repositoryId": 1417850082,
+        "ownerId": 355444809,
+        "stars": 1227,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/yuhuan-dev/antigravity-usage-monitor/archive/56927ebde57d808c32089c213372ea243d1ff85c.tar.gz",
+        "sha256": "766b5cc5a20921d01374043a406271db0676d4308ed21b35af751fb3ac48286c",
+        "sizeBytes": 9664934,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yuhuan-dev__antigravity-usage-monitor.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota"
+        ],
+        "tags": [
+          "usage-monitor",
+          "speed",
+          "quota",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "usage-monitor_host"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ]
+      },
+      "status": "PRIVILEGE_REVIEW",
+      "lastEscalation": {
+        "fromVersion": "1.6.4",
+        "toVersion": "1.6.5",
+        "severity": "CRITICAL",
+        "reasons": [
+          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [
+            "app-asar"
+          ],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-18T13:13:51.726Z"
+      },
+      "updatedAt": "2026-12-14T07:05:31Z",
+      "ranking": {
+        "score": 68.71,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 1,
+          "freshness": 0.8223,
+          "completeness": 0.9024,
+          "native": 1,
+          "hygiene": 0.65,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 0.7,
+          "effectiveStars": 1227
+        },
+        "archived": false,
+        "stale": false,
+        "status": "PRIVILEGE_REVIEW"
+      }
+    },
+    {
+      "id": "yukikaguraa__agy-archive-manager",
+      "canonicalName": "archive-manager",
+      "scopedName": "yukikaguraa--archive-manager",
+      "forceScopedInstall": false,
+      "displayName": "会话管理 (Session Manager)",
+      "description": {
+        "zh": "Google Antigravity 原生会话与归档管理插件：支持分类检索、完整记录免恢复预览、超长自动折叠、原地归档/恢复撤回与导出 Markdown。",
+        "en": "Native session & archive manager for Google Antigravity with full-text search, full-transcript preview, auto-collapse, instant archive/restore with undo, and Markdown export."
+      },
+      "version": "2.6.1",
+      "gitTag": "v2.6.1",
+      "commitSha": "8742f1789d9d41b2096bb757d9a9590033d33018",
+      "repository": {
+        "url": "https://github.com/YukiKaguraA/agy-archive-manager",
+        "repositoryId": 1472969969,
+        "ownerId": 299237637,
+        "stars": 7,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/YukiKaguraA/agy-archive-manager/releases/download/v2.6.1/archive-manager.tar.gz",
+        "sha256": "1ac411bfe91bd75c4d87d3edba9367052fc86ba23ef2d66fe00263040b729eef",
+        "sizeBytes": 3479977,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yukikaguraa__agy-archive-manager.svg",
+        "screenshots": [
+          "docs/screenshots/hero-light.png",
+          "docs/screenshots/hero-dark.png",
+          "docs/screenshots/demo.webp",
+          "docs/screenshots/preview-stats.png",
+          "docs/screenshots/preview-main.png",
+          "docs/screenshots/preview-archived.png",
+          "docs/screenshots/preview-settings.png"
+        ]
+      },
+      "taxonomy": {
+        "categories": [
+          "productivity"
+        ],
+        "tags": [
+          "session-manager",
+          "archive",
+          "conversation",
+          "markdown-export",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
+          "lifecycle-hooks",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "archive-manager_history"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PreInvocation",
+          "Stop"
+        ],
+        "hostEnhancementKind": [
+          "cdp"
+        ],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "lastEscalation": {
+        "fromVersion": "2.4.1",
+        "toVersion": "2.5.0",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_BADGES:mcp-stdio,lifecycle-hooks",
+          "ADDED_HOOKS:PreInvocation,Stop",
+          "ADDED_MCP:archive-manager_history"
+        ],
+        "escalation": {
+          "addedBadges": [
+            "lifecycle-hooks",
+            "mcp-stdio"
+          ],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "PreInvocation",
+            "Stop"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [
+            "archive-manager_history"
+          ],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-09T01:18:02.437Z"
+      },
+      "updatedAt": "2026-12-20T12:16:44Z",
+      "ranking": {
+        "score": 88.8,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.3442,
+          "freshness": 0.8725,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 1,
+          "effectiveStars": 7
+        },
+        "archived": false,
+        "stale": false
+      }
+    },
+    {
+      "id": "yunjuanyunshu114-byte__antigravity-observer",
+      "canonicalName": "gemini-neko-cockpit",
+      "scopedName": "yunjuanyunshu114-byte--gemini-neko-cockpit",
+      "forceScopedInstall": false,
+      "displayName": "Gemini 猫娘观察台 · Antigravity Observer",
+      "description": {
+        "zh": "Google Antigravity 2.0 应用内右下角 Gemini 猫娘桌面挂件与上下文 Token / 缓存命中率 / 模型额度实时观察台。",
+        "en": "In-app Gemini Neko companion widget and live context window, prompt-cache hit rate, and model quota observer cockpit for Antigravity 2.0."
+      },
+      "version": "1.4.0",
+      "gitTag": "v1.4.0",
+      "commitSha": "1b83ffc155d8b5e80fe73159795dabcd678eeac0",
+      "repository": {
+        "url": "https://github.com/yunjuanyunshu114-byte/antigravity-observer",
+        "repositoryId": 1459531455,
+        "ownerId": 346653287,
+        "stars": 127,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/yunjuanyunshu114-byte/antigravity-observer/archive/1b83ffc155d8b5e80fe73159795dabcd678eeac0.tar.gz",
+        "sha256": "40b48b27c1935649c286d6fb9b3ec4f13bf8aa1cbd71f0e75843fddd797eee3b",
+        "sizeBytes": 2299533,
+        "npmMirrorPkg": null,
+        "preservePaths": [
+          "hud_prefs.json",
+          "daily_tokens_cache.json",
+          "runtime_server.json",
+          "assets/custom/**"
+        ]
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yunjuanyunshu114-byte__antigravity-observer.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota",
+          "ui-themes"
+        ],
+        "tags": [
+          "telemetry",
+          "quota",
+          "companion-widget",
+          "context"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar"
+        ]
+      },
+      "status": "TAG_MUTATION_BLOCKED",
+      "updatedAt": "2026-11-27T16:41:55Z",
+      "ranking": {
+        "score": 0,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.781,
+          "freshness": 0.7104,
+          "completeness": 0.8049,
+          "native": 1,
+          "hygiene": 1,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 0,
+          "effectiveStars": 127
+        },
+        "archived": false,
+        "stale": false,
+        "status": "TAG_MUTATION_BLOCKED"
+      }
+    },
+    {
+      "id": "zou172866__agy-dart",
+      "canonicalName": "agy-dart",
+      "scopedName": "zou172866--agy-dart",
+      "forceScopedInstall": false,
+      "displayName": "agy-dart",
+      "description": {
+        "zh": "Antigravity 全合一低延迟加速、KV-Cache 保护、上下文窗口守卫与 Sidecar 卡死看门狗面板插件。",
+        "en": "All-in-one Antigravity latency accelerator, KV-cache protector, SQLite FTS5 context-window guard, and live Sidecar dashboard."
+      },
+      "version": "1.20.2",
+      "gitTag": "v1.20.2",
+      "commitSha": "cce2f12421e82a8bc8172b8e2af9c52d2a97af9c",
+      "repository": {
+        "url": "https://github.com/zou172866/Antigravity-agy-dart",
+        "repositoryId": 1465415390,
+        "ownerId": 295114258,
+        "stars": 343,
+        "pluginRoot": "."
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/zou172866/Antigravity-agy-dart/releases/download/v1.20.2/agy-dart-1.20.2.tgz",
+        "sha256": "54ddaf1950d014154a89bd3347768da9be26b81e719afa867e0417e4579621c1",
+        "sizeBytes": 1292492,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/zou172866__agy-dart.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "context-cache",
+          "developer-tools"
+        ],
+        "tags": [
+          "kv-cache",
+          "context-guard",
+          "latency",
+          "mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ]
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 396,
+        "mcpServers": [
+          "agy-dart_context",
+          "agy-dart_fast"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "PostToolUse",
+          "PreInvocation",
+          "PreToolUse",
+          "SessionStart",
+          "Stop"
+        ],
+        "hostEnhancementKind": []
+      },
+      "status": "PRIVILEGE_REVIEW",
+      "lastEscalation": {
+        "fromVersion": "1.20.2",
+        "toVersion": "1.20.3",
+        "severity": "CRITICAL",
+        "reasons": [
+          "HIGH_RISK_SHELL_PATTERN:curl_pipe_shell,powershell_encoded_or_iex"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": [
+            {
+              "file": "scripts/gen-review-brief.mjs",
+              "pattern": "curl_pipe_shell"
+            },
+            {
+              "file": "scripts/gen-review-brief.mjs",
+              "pattern": "powershell_encoded_or_iex"
+            }
+          ]
+        },
+        "detectedAt": "2026-12-06T11:38:21.735Z"
+      },
+      "updatedAt": "2026-12-06T03:41:05Z",
+      "ranking": {
+        "score": 68.46,
+        "compatTier": "native",
+        "breakdown": {
+          "popularity": 0.9396,
+          "freshness": 0.7638,
+          "completeness": 1,
+          "native": 1,
+          "hygiene": 0.65,
+          "nativeGate": 1,
+          "trackBonus": 8,
+          "penaltyMultiplier": 0.7,
+          "effectiveStars": 343
+        },
+        "archived": false,
+        "stale": false,
+        "status": "PRIVILEGE_REVIEW"
+      }
+    }
+  ]
+}

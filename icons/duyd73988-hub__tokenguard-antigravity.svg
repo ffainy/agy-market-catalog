@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="tgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <!-- 12% safe margin around shield -->
+  <path d="M128 28 L212 62 V124 C212 178 176 214 128 230 C80 214 44 178 44 124 V62 Z"
+        fill="url(#tgGrad)" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" />
+  <!-- Continuity circular arrow arc -->
+  <path d="M92 128 A36 36 0 1 1 154 153"
+        fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.35" />
+  <!-- High-contrast lightning bolt -->
+  <path d="M138 74 L98 134 H128 L118 184 L160 122 H130 Z"
+        fill="#ffffff" />
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Art Director Studio logo">
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="#0F172A"/>
+  <rect x="52" y="52" width="152" height="152" rx="18" fill="none" stroke="#F8FAFC" stroke-width="10"/>
+  <path d="M128 74 L176 176 H154 L143 152 H113 L102 176 H80 L128 74 Z M128 108 L119 133 H137 L128 108 Z" fill="#F8FAFC"/>
+  <circle cx="176" cy="78" r="14" fill="#3B82F6"/>
+</svg>

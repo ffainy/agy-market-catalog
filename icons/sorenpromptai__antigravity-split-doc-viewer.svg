@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect x="12" y="16" width="104" height="96" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="5"/>
+  <line x1="64" y1="18" x2="64" y2="110" stroke="#60a5fa" stroke-width="4"/>
+  <!-- Left pane: Markdown lines -->
+  <rect x="24" y="32" width="28" height="7" rx="3.5" fill="#93c5fd"/>
+  <rect x="24" y="47" width="30" height="5" rx="2.5" fill="#cbd5e1"/>
+  <rect x="24" y="59" width="24" height="5" rx="2.5" fill="#cbd5e1"/>
+  <rect x="24" y="71" width="29" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="24" y="83" width="20" height="5" rx="2.5" fill="#94a3b8"/>
+  <!-- Right pane: Document / Media card -->
+  <rect x="74" y="32" width="30" height="24" rx="4" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="83" cy="40" r="3" fill="#0f172a"/>
+  <path d="M76 54 L85 45 L91 51 L96 47 L102 54 Z" fill="#0f172a" opacity="0.6"/>
+  <rect x="74" y="65" width="30" height="5" rx="2.5" fill="#cbd5e1"/>
+  <rect x="74" y="77" width="24" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="74" y="89" width="27" height="5" rx="2.5" fill="#94a3b8"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="irisGrad" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8E9FF5"/>
+      <stop offset="55%" stop-color="#6BC5F8"/>
+      <stop offset="100%" stop-color="#C59BBF"/>
+    </linearGradient>
+    <linearGradient id="irisCore" x1="40" y1="36" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C3B1F7"/>
+      <stop offset="100%" stop-color="#E07A8E"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="#131722" stroke="url(#irisGrad)" stroke-width="3.5"/>
+  <path d="M64 26 C70 46 82 58 102 64 C82 70 70 82 64 102 C58 82 46 70 26 64 C46 58 58 46 64 26 Z" fill="url(#irisGrad)" fill-opacity="0.22" stroke="url(#irisGrad)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 42 C68 53 75 60 86 64 C75 68 68 75 64 86 C60 75 53 68 42 64 C53 60 60 53 64 42 Z" fill="url(#irisCore)"/>
+  <circle cx="64" cy="64" r="5" fill="#F6F7FB"/>
+</svg>

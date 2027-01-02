@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173240"/>
+      <stop offset="100%" stop-color="#0d1920"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74ede3"/>
+      <stop offset="55%" stop-color="#39c5bb"/>
+      <stop offset="100%" stop-color="#1e948e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin baked in -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#39c5bb" stroke-opacity="0.7" stroke-width="2.5"/>
+
+  <!-- Flowing stylized twin-tail ribbons -->
+  <path d="M40 50 C25 56 22 76 28 95 C32 82 36 69 44 62 Z" fill="url(#hairGrad)" opacity="0.95"/>
+  <path d="M88 50 C103 56 106 76 100 95 C96 82 92 69 84 62 Z" fill="url(#hairGrad)" opacity="0.95"/>
+  <path d="M43 57 C32 68 32 82 39 94 C41 82 43 72 48 64 Z" fill="#6edcf5" opacity="0.55"/>
+  <path d="M85 57 C96 68 96 82 89 94 C87 82 85 72 80 64 Z" fill="#6edcf5" opacity="0.55"/>
+
+  <!-- Stylized futuristic headset headband arc -->
+  <path d="M39 58 C39 36 89 36 89 58" fill="none" stroke="#eaf6f7" stroke-width="4" stroke-linecap="round" opacity="0.92"/>
+  <path d="M44 54 C44 40 84 40 84 54" fill="none" stroke="#39c5bb" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Headset earcups -->
+  <rect x="33" y="54" width="10" height="22" rx="4" fill="#0d1920" stroke="#39c5bb" stroke-width="2"/>
+  <rect x="85" y="54" width="10" height="22" rx="4" fill="#0d1920" stroke="#39c5bb" stroke-width="2"/>
+  <rect x="36" y="60" width="4" height="10" rx="1.5" fill="#ff78ad"/>
+  <rect x="88" y="60" width="4" height="10" rx="1.5" fill="#ff78ad"/>
+
+  <!-- Signature hollow square hair-tie accents (magenta-pink) -->
+  <rect x="32" y="42" width="10" height="10" rx="2" transform="rotate(-18 37 47)" fill="#11222c" stroke="#ff78ad" stroke-width="2.4"/>
+  <rect x="86" y="42" width="10" height="10" rx="2" transform="rotate(18 91 47)" fill="#11222c" stroke="#ff78ad" stroke-width="2.4"/>
+
+  <!-- Minimal soundwave pulse in center -->
+  <g fill="#74ede3" opacity="0.95">
+    <rect x="52" y="65" width="3" height="10" rx="1.5"/>
+    <rect x="58" y="59" width="3" height="22" rx="1.5" fill="#39c5bb"/>
+    <rect x="64" y="54" width="3" height="32" rx="1.5"/>
+    <rect x="70" y="61" width="3" height="18" rx="1.5" fill="#39c5bb"/>
+    <rect x="76" y="66" width="3" height="8" rx="1.5" fill="#ff78ad"/>
+  </g>
+
+  <!-- Crisp star sparkles -->
+  <path d="M64 26 L65.5 29.8 L69.3 31.3 L65.5 32.8 L64 36.6 L62.5 32.8 L58.7 31.3 L62.5 29.8 Z" fill="#eaf6f7"/>
+  <circle cx="96" cy="31" r="1.9" fill="#74ede3" opacity="0.9"/>
+  <circle cx="32" cy="31" r="1.6" fill="#ff78ad" opacity="0.85"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="lensGrad" x1="18%" y1="14%" x2="86%" y2="86%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <!-- Background badge with ~10% outer margin -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="#111827" stroke="url(#lensGrad)" stroke-width="4"/>
+  <!-- Obscure dense lines (left / Codex raw side) -->
+  <g stroke="#64748B" stroke-width="4" stroke-linecap="round" opacity="0.85">
+    <line x1="28" y1="42" x2="49" y2="42"/>
+    <line x1="28" y1="54" x2="44" y2="54"/>
+    <line x1="28" y1="66" x2="47" y2="66"/>
+    <line x1="28" y1="78" x2="43" y2="78"/>
+  </g>
+  <!-- Magnifying lens / clarity prism -->
+  <circle cx="67" cy="60" r="24" fill="#1E293B" stroke="url(#lensGrad)" stroke-width="5.5"/>
+  <line x1="84.5" y1="77.5" x2="99" y2="92" stroke="url(#lensGrad)" stroke-width="7.5" stroke-linecap="round"/>
+  <!-- Crisp human-readable lines inside lens -->
+  <g stroke="#F8FAFC" stroke-width="4" stroke-linecap="round">
+    <line x1="55" y1="53" x2="77" y2="53"/>
+    <line x1="55" y1="64" x2="71" y2="64"/>
+  </g>
+  <!-- Gemini clarity star -->
+  <path d="M92 26 L94.8 33.2 L102 36 L94.8 38.8 L92 46 L89.2 38.8 L82 36 L89.2 33.2 Z" fill="url(#sparkGrad)"/>
+</svg>

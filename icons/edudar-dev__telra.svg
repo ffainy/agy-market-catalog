@@ -1,0 +1,31 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 128 128"
+  width="128"
+  height="128"
+  fill="none"
+>
+  <!-- edudar.dev H 95deg (Olive) tokens:
+       Tile   oklch(25% 0.045 95) -> #282105
+       Mark   oklch(94% 0.012 95) -> #edebe2
+       Accent oklch(74% 0.095 95) -> #bdaa62 -->
+
+  <!-- Straight-cornered tile -->
+  <rect width="128" height="128" fill="#282105" />
+
+  <!-- Telra links with uniform negative-space gaps -->
+  <g stroke="#edebe2" stroke-width="4.2" stroke-linecap="butt">
+    <line x1="50.67" y1="75.59" x2="35" y2="58.06" />
+    <line x1="64" y1="70.5" x2="64" y2="44.5" />
+    <line x1="77.33" y1="75.59" x2="93" y2="58.06" />
+    <line x1="38.32" y1="42.49" x2="51.68" y2="36.51" />
+  </g>
+
+  <!-- Sub-agent satellite nodes -->
+  <circle cx="26" cy="48" r="9.5" fill="#edebe2" />
+  <circle cx="64" cy="31" r="9.5" fill="#edebe2" />
+  <circle cx="102" cy="48" r="9.5" fill="#edebe2" />
+
+  <!-- Main session anchor hub -->
+  <circle cx="64" cy="90.5" r="16" fill="#bdaa62" />
+</svg>

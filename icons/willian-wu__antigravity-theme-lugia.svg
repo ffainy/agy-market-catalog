@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Subtle dual-theme contrast ambient ring kept strictly inside [26..230] -->
+    <radialGradient id="ambientHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="84%" stop-color="#e8b84b" stop-opacity="0"/>
+      <stop offset="94%" stop-color="#e8b84b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#e8b84b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brushed collector gold bezel synced to Pokémon Atelier #e8b84b -->
+    <linearGradient id="goldBezel" x1="14%" y1="10%" x2="86%" y2="90%">
+      <stop offset="0%" stop-color="#fae4a2"/>
+      <stop offset="28%" stop-color="#e8b84b"/>
+      <stop offset="56%" stop-color="#bf892a"/>
+      <stop offset="82%" stop-color="#f0cb72"/>
+      <stop offset="100%" stop-color="#805417"/>
+    </linearGradient>
+
+    <linearGradient id="goldInner" x1="85%" y1="12%" x2="15%" y2="88%">
+      <stop offset="0%" stop-color="#764d15"/>
+      <stop offset="35%" stop-color="#d8a53f"/>
+      <stop offset="70%" stop-color="#fae4a2"/>
+      <stop offset="100%" stop-color="#96651d"/>
+    </linearGradient>
+
+    <!-- Deep lacquer crimson upper hemisphere synced to #c43040 - #9e1f2e -->
+    <radialGradient id="crimsonShell" cx="34%" cy="24%" r="76%" fx="32%" fy="20%">
+      <stop offset="0%" stop-color="#e8495a"/>
+      <stop offset="28%" stop-color="#c43040"/>
+      <stop offset="68%" stop-color="#9e1f2e"/>
+      <stop offset="100%" stop-color="#560d19"/>
+    </radialGradient>
+
+    <!-- Tight glossy enamel specular crescent -->
+    <linearGradient id="crimsonSpec" x1="20%" y1="0%" x2="62%" y2="100%">
+      <stop offset="0%" stop-color="#fff6ee" stop-opacity="0.48"/>
+      <stop offset="48%" stop-color="#ffd0c6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm porcelain-silver lower hemisphere synced to #f7f4ec - #dce1ea -->
+    <radialGradient id="porcelainShell" cx="38%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="36%" stop-color="#f7f4ec"/>
+      <stop offset="72%" stop-color="#dce1ea"/>
+      <stop offset="100%" stop-color="#a2a9ba"/>
+    </radialGradient>
+
+    <!-- Lower sculpted shading & subtle warm rim bounce -->
+    <linearGradient id="porcelainRim" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#181d29" stop-opacity="0.26"/>
+      <stop offset="24%" stop-color="#181d29" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#faf8f3" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fff2d6" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <!-- Deep ink metallic bezel & equatorial band synced to #181d29 -->
+    <linearGradient id="obsidianMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c354a"/>
+      <stop offset="48%" stop-color="#181d29"/>
+      <stop offset="100%" stop-color="#0c0f18"/>
+    </linearGradient>
+
+    <!-- Luminous electric-gold central core aura -->
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9db" stop-opacity="0.96"/>
+      <stop offset="42%" stop-color="#f5c63d" stop-opacity="0.68"/>
+      <stop offset="78%" stop-color="#e8b84b" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#e8b84b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Tactile electric-gold button pearl -->
+    <radialGradient id="buttonPearl" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fffef5"/>
+      <stop offset="42%" stop-color="#fbe196"/>
+      <stop offset="80%" stop-color="#e8b84b"/>
+      <stop offset="100%" stop-color="#966416"/>
+    </radialGradient>
+
+    <!-- Clip interior of sphere (r=88.5) -->
+    <clipPath id="sphereClip">
+      <circle cx="128" cy="128" r="88.5"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .core-aura {
+      transform-origin: 128px 128px;
+      animation: coreBreathe 6.5s ease-in-out infinite;
+    }
+    .glint-star {
+      transform-origin: 128px 128px;
+      animation: starTwinkle 6.5s ease-in-out infinite;
+    }
+    @keyframes coreBreathe {
+      0%, 100% { opacity: 0.50; transform: scale(0.95); }
+      50% { opacity: 0.96; transform: scale(1.07); }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.68; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .core-aura, .glint-star {
+        animation: none;
+        opacity: 0.80;
+        transform: none;
+      }
+    }
+  </style>
+
+  <!-- Outer soft golden contrast aura strictly within [26..230] (r=101.5) -->
+  <circle cx="128" cy="128" r="101.5" fill="url(#ambientHalo)"/>
+
+  <!-- Crisp deep ink outer rim (r=98 -> [30..226]) for razor legibility on light & dark cards -->
+  <circle cx="128" cy="128" r="98" fill="url(#obsidianMetal)"/>
+
+  <!-- Precision brushed-gold collector bezel -->
+  <circle cx="128" cy="128" r="94" fill="none" stroke="url(#goldBezel)" stroke-width="4.6"/>
+  <circle cx="128" cy="128" r="90.4" fill="none" stroke="url(#goldInner)" stroke-width="1.2" opacity="0.88"/>
+
+  <!-- Interior Pokéball hemispheres clipped cleanly to r=88.5 -->
+  <g clip-path="url(#sphereClip)">
+    <!-- Lower warm porcelain-silver hemisphere -->
+    <rect x="38" y="128" width="180" height="92" fill="url(#porcelainShell)"/>
+    <rect x="38" y="128" width="180" height="92" fill="url(#porcelainRim)"/>
+
+    <!-- Upper deep lacquer crimson hemisphere -->
+    <rect x="38" y="38" width="180" height="90" fill="url(#crimsonShell)"/>
+
+    <!-- Subtle engraved luxury astrolabe meridian arcs in upper crimson -->
+    <path d="M 62 114 A 68 68 0 0 1 194 114" fill="none" stroke="#fae4a2" stroke-width="1" opacity="0.30"/>
+    <path d="M 52 116 A 77 77 0 0 1 204 116" fill="none" stroke="#fff4d6" stroke-width="0.7" stroke-dasharray="2 5" opacity="0.28"/>
+
+    <!-- Sculptural upper-left glass enamel specular crescent -->
+    <path d="M 59 101 C 63 69, 93 49, 131 50 C 101 56, 77 73, 69 101 Z" fill="url(#crimsonSpec)"/>
+    <!-- Crisp micro highlight pill -->
+    <ellipse cx="95" cy="64" rx="13" ry="5.2" transform="rotate(-24 95 64)" fill="#ffffff" opacity="0.32"/>
+
+    <!-- Delicate lower-hemisphere engraved meridian hairline -->
+    <path d="M 64 143 A 66 66 0 0 0 192 143" fill="none" stroke="#8f7240" stroke-width="0.95" opacity="0.34"/>
+
+    <!-- Equatorial deep-ink metallic band -->
+    <rect x="36" y="118.2" width="184" height="19.6" fill="url(#obsidianMetal)"/>
+    <!-- Upper & lower precision brushed-gold pinstripes on equatorial band -->
+    <line x1="36" y1="118.5" x2="220" y2="118.5" stroke="url(#goldBezel)" stroke-width="1.4"/>
+    <line x1="36" y1="137.5" x2="220" y2="137.5" stroke="url(#goldBezel)" stroke-width="1.4"/>
+
+    <!-- Inner spherical depth vignette -->
+    <circle cx="128" cy="128" r="88.5" fill="none" stroke="#0c0f18" stroke-width="5.5" opacity="0.30"/>
+  </g>
+
+  <!-- Four cardinal precision watchmaker bezel ticks on outer gold bezel -->
+  <g stroke="#fff3c8" stroke-width="1.5" stroke-linecap="round" opacity="0.88">
+    <line x1="128" y1="32.2" x2="128" y2="37.2"/>
+    <line x1="128" y1="218.8" x2="128" y2="223.8"/>
+    <line x1="32.2" y1="128" x2="37.2" y2="128"/>
+    <line x1="218.8" y1="128" x2="223.8" y2="128"/>
+  </g>
+
+  <!-- Central recessed button housing -->
+  <circle cx="128" cy="128" r="33" fill="url(#obsidianMetal)"/>
+  <!-- Outer golden ring on button collar -->
+  <circle cx="128" cy="128" r="33" fill="none" stroke="url(#goldBezel)" stroke-width="2.4"/>
+
+  <!-- Luminous breathing electric-gold core aura -->
+  <circle cx="128" cy="128" r="29" fill="url(#coreGlow)" class="core-aura"/>
+
+  <!-- Inner metallic champagne-gold button ring -->
+  <circle cx="128" cy="128" r="23.5" fill="none" stroke="url(#goldInner)" stroke-width="3.2"/>
+  <circle cx="128" cy="128" r="19.4" fill="#141926"/>
+
+  <!-- Central tactile electric-gold button dome -->
+  <circle cx="128" cy="128" r="16.2" fill="url(#buttonPearl)"/>
+  <circle cx="128" cy="128" r="12.2" fill="none" stroke="#fff8de" stroke-width="1.05" opacity="0.80"/>
+
+  <!-- Subtle specular & four-point atelier star glint at center -->
+  <ellipse cx="123.5" cy="122.5" rx="5.0" ry="3.0" transform="rotate(-28 123.5 122.5)" fill="#ffffff" opacity="0.74"/>
+  <path class="glint-star" d="M 128 117.5 L 129.8 126.2 L 138.5 128 L 129.8 129.8 L 128 138.5 L 126.2 129.8 L 117.5 128 L 126.2 126.2 Z" fill="#fffdf2"/>
+</svg>

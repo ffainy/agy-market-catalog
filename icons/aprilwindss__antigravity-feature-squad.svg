@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="fs-frame" x1="32" y1="28" x2="224" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="fs-core" x1="92" y1="92" x2="164" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge with >=10% safe margin baked in (26px padding on 256px canvas) -->
+  <rect x="26" y="26" width="204" height="204" rx="48" fill="#0F172A" stroke="url(#fs-frame)" stroke-width="8"/>
+
+  <!-- Orchestration links from Commander center to 4 specialist nodes -->
+  <g stroke="#64748B" stroke-width="6" stroke-linecap="round" opacity="0.85">
+    <line x1="128" y1="128" x2="80" y2="80"/>
+    <line x1="128" y1="128" x2="176" y2="80"/>
+    <line x1="128" y1="128" x2="80" y2="176"/>
+    <line x1="128" y1="128" x2="176" y2="176"/>
+  </g>
+
+  <!-- Subtle outer squad ring -->
+  <rect x="80" y="80" width="96" height="96" rx="18" stroke="#334155" stroke-width="4" stroke-dasharray="10 8"/>
+
+  <!-- Top-Left: Architect (Indigo) -->
+  <circle cx="80" cy="80" r="22" fill="#4F46E5" stroke="#E0E7FF" stroke-width="3.5"/>
+  <path d="M80 68L91 88H69L80 68Z" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="80" cy="83" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Top-Right: Developer (Sky Blue) -->
+  <circle cx="176" cy="80" r="22" fill="#0284C7" stroke="#E0F2FE" stroke-width="3.5"/>
+  <path d="M170 73L163 80L170 87M182 73L189 80L182 87" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom-Left: Code Reviewer (Amber) -->
+  <circle cx="80" cy="176" r="22" fill="#D97706" stroke="#FEF3C7" stroke-width="3.5"/>
+  <circle cx="78" cy="174" r="7.5" stroke="#FFFFFF" stroke-width="3.2"/>
+  <path d="M83.5 179.5L89.5 185.5" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Bottom-Right: QA Tester (Emerald) -->
+  <circle cx="176" cy="176" r="22" fill="#059669" stroke="#D1FAE5" stroke-width="3.5"/>
+  <path d="M167.5 176.5L173.5 182.5L185.5 170" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Center: Commander / Tech Lead Hub -->
+  <circle cx="128" cy="128" r="30" fill="url(#fs-core)" stroke="#FFFFFF" stroke-width="4.5"/>
+  <path d="M128 111L132.8 122.2L145 123.3L135.7 131.3L138.5 143.2L128 136.8L117.5 143.2L120.3 131.3L111 123.3L123.2 122.2L128 111Z" fill="#FFFFFF"/>
+</svg>

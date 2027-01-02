@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14182B"/>
+      <stop offset="100%" stop-color="#0C0E1A"/>
+    </linearGradient>
+    <linearGradient id="aura" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="cursor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="55%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded monitor frame with ~10% margin -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#bg)" stroke="url(#aura)" stroke-width="5"/>
+  <!-- Top translucent HUD pill indicator -->
+  <rect x="38" y="27" width="52" height="11" rx="5.5" fill="#1E2540" stroke="url(#aura)" stroke-width="1.8"/>
+  <circle cx="46" cy="32.5" r="2.6" fill="#60A5FA"/>
+  <rect x="53" y="30.8" width="29" height="3.4" rx="1.7" fill="#E2E8F0" opacity="0.85"/>
+  <!-- Independent AI Virtual Cursor -->
+  <path d="M 42,50 L 42,92 L 54,81 L 64,97 L 71,93 L 61,77 L 77,76 Z"
+        fill="url(#cursor)" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Four-pointed sparkle accent -->
+  <path d="M 88,48 C 88,56 93,61 101,61 C 93,61 88,66 88,74 C 88,66 83,61 75,61 C 83,61 88,56 88,48 Z"
+        fill="url(#aura)"/>
+</svg>

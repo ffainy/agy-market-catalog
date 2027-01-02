@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f5c54"/>
+      <stop offset="100%" stop-color="#197b70"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8a5b"/>
+      <stop offset="100%" stop-color="#d95d39"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin baked in -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#bg)"/>
+  <!-- Subtle flight arc -->
+  <path d="M 66 176 Q 124 88 190 122" fill="none" stroke="#ffd166" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 10"/>
+  <!-- Compass / mountain silhouette -->
+  <path d="M 60 184 L 106 124 L 136 160 L 158 136 L 196 184 Z" fill="rgba(255,255,255,0.18)"/>
+  <!-- Start dot -->
+  <circle cx="68" cy="174" r="11" fill="#ffffff" stroke="#0f5c54" stroke-width="4"/>
+  <!-- Destination pin -->
+  <path d="M 180 68 C 160 68 144 84 144 104 C 144 130 180 162 180 162 C 180 162 216 130 216 104 C 216 84 200 68 180 68 Z" fill="url(#pin)" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="180" cy="103" r="13" fill="#ffffff"/>
+</svg>

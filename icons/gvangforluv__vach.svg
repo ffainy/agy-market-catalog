@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer bulkhead shield with ~10% padding (x: 16..112, y: 12..116) -->
+  <path
+    d="M64 13L106 28V63C106 87.5 88.2 106.4 64 115C39.8 106.4 22 87.5 22 63V28L64 13Z"
+    fill="#0F172A"
+    stroke="#38BDF8"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Inner vertical bulkhead divider ("Vách") -->
+  <line
+    x1="64"
+    y1="28"
+    x2="64"
+    y2="98"
+    stroke="#38BDF8"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <!-- Left containment plate -->
+  <path
+    d="M35 41L53 35V89C43 83.2 35 73.8 35 62V41Z"
+    fill="#1E293B"
+    stroke="#E2E8F0"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <!-- Right isolated vault plate with accent check bar -->
+  <path
+    d="M93 41L75 35V89C85 83.2 93 73.8 93 62V41Z"
+    fill="#0EA5E9"
+    fill-opacity="0.28"
+    stroke="#E2E8F0"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M79 61L83 65L90 56"
+    stroke="#F8FAFC"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle containment bars on left plate -->
+  <line x1="40" y1="53" x2="49" y2="50" stroke="#94A3B8" stroke-width="3" stroke-linecap="round" />
+  <line x1="40" y1="64" x2="49" y2="62" stroke="#94A3B8" stroke-width="3" stroke-linecap="round" />
+  <line x1="40" y1="75" x2="49" y2="75" stroke="#94A3B8" stroke-width="3" stroke-linecap="round" />
+</svg>

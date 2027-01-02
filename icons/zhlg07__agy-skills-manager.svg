@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sm-back" x1="20" y1="18" x2="108" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5A4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="sm-front" x1="18" y1="34" x2="102" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <!-- Back card (~10% safe margin within 13..115) -->
+  <rect x="28" y="18" width="84" height="68" rx="14" fill="url(#sm-back)" stroke="#0F172A" stroke-opacity="0.22" stroke-width="3"/>
+  <rect x="40" y="31" width="38" height="7" rx="3.5" fill="#F8FAFC" fill-opacity="0.9"/>
+  <rect x="40" y="45" width="56" height="6" rx="3" fill="#E0F2FE" fill-opacity="0.72"/>
+  <!-- Front card -->
+  <rect x="16" y="38" width="88" height="72" rx="16" fill="url(#sm-front)" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="3.5"/>
+  <!-- Toggle / skill list lines -->
+  <rect x="30" y="57" width="40" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="78" y="55" width="14" height="12" rx="6" fill="#34D399" stroke="#064E3B" stroke-width="1.5"/>
+  <rect x="30" y="74" width="34" height="7" rx="3.5" fill="#E0E7FF" fill-opacity="0.9"/>
+  <rect x="72" y="72" width="20" height="11" rx="5.5" fill="#0F172A" fill-opacity="0.32" stroke="#E0E7FF" stroke-opacity="0.8" stroke-width="1.5"/>
+  <circle cx="78" cy="77.5" r="3" fill="#F8FAFC"/>
+  <rect x="30" y="90" width="48" height="6" rx="3" fill="#CCFBF1" fill-opacity="0.78"/>
+  <!-- Spark badge -->
+  <path d="M98 24 L101.2 31.8 L109 35 L101.2 38.2 L98 46 L94.8 38.2 L87 35 L94.8 31.8 Z" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+</svg>

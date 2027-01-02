@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="12" x2="114" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151923"/>
+      <stop offset="100%" stop-color="#0A0B0F"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="26" y1="22" x2="102" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#50A37B"/>
+      <stop offset="45%" stop-color="#669DF6"/>
+      <stop offset="82%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#F2B84B"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="64" y1="26" x2="64" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#669DF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#50A37B" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="url(#shieldStroke)" stroke-width="3.4"/>
+  <path d="M64 26L94 38V63C94 82 81 95 64 102C47 95 34 82 34 63V38L64 26Z" fill="url(#shieldFill)" stroke="url(#shieldStroke)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M51 64L60 73L78 53" fill="none" stroke="#DCEEFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

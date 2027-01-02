@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="64" x2="188" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% baked-in margin: 26..230 -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#bg)"/>
+  <!-- Rehydration loop arc -->
+  <path d="M82 114C82 86.386 104.386 64 132 64C154.2 64 173.02 78.47 179.58 98.5" stroke="url(#accent)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M185 76V102H159" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hook & pulse wave -->
+  <path d="M174 142C174 169.614 151.614 192 124 192C101.8 192 82.98 177.53 76.42 157.5" stroke="url(#accent)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M71 180V154H97" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 128H113L122 110L134 146L143 128H158" stroke="#38BDF8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

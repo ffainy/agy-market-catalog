@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191E36"/>
+      <stop offset="55%" stop-color="#29245A"/>
+      <stop offset="100%" stop-color="#1B3C59"/>
+    </linearGradient>
+    <linearGradient id="starAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4A3FF"/>
+      <stop offset="55%" stop-color="#82CFFF"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4A3FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#7FD4FF" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#bg)" stroke="url(#rim)" stroke-width="2.5"/>
+  <path d="M34 47c0-4.4 3.6-8 8-8h15l7 7h22c4.4 0 8 3.6 8 8v30c0 4.4-3.6 8-8 8H42c-4.4 0-8-3.6-8-8V47z" fill="#F3F5FF" fill-opacity="0.95"/>
+  <circle cx="84" cy="82" r="18" fill="url(#starAccent)" stroke="#191E36" stroke-width="3.5"/>
+  <path d="M77.5 88.5l12.5-12.5m0 0h-8.5m8.5 0v8.5" fill="none" stroke="#0D0A1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 28 L39.6 33.4 L45 35 L39.6 36.6 L38 42 L36.4 36.6 L31 35 L36.4 33.4 Z" fill="#FDE067"/>
+</svg>

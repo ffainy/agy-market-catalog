@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Scientific biology visualization logo">
+  <!-- High-contrast, light/dark-safe square icon with ~10% transparent margin -->
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+  <!-- Stylized double-helix / cell pathway curves (Okabe-Ito Sky + Teal) -->
+  <path d="M36 40 C52 40, 52 88, 68 88 C84 88, 84 40, 96 40" fill="none" stroke="#56B4E9" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M36 88 C52 88, 52 40, 68 40 C84 40, 84 88, 96 88" fill="none" stroke="#009E73" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Base-pair rungs -->
+  <line x1="46" y1="52" x2="46" y2="76" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+  <line x1="68" y1="48" x2="68" y2="80" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+  <line x1="88" y1="52" x2="88" y2="76" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+  <!-- Vector pen nib accent (Okabe-Ito Orange) -->
+  <path d="M84 74 L98 88 L90 98 L76 84 Z" fill="#E69F00" stroke="#F8FAFC" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="88" cy="86" r="2.2" fill="#0F172A"/>
+</svg>

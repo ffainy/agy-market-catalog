@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="BloodBag logo">
+  <defs>
+    <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <!-- Top hanger loop -->
+  <path d="M104 42 C104 30 152 30 152 42 L152 54 L104 54 Z" fill="none" stroke="#F43F5E" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Outer IV / tool pack pouch (10%+ margin baked in) -->
+  <rect x="52" y="52" width="152" height="162" rx="28" fill="#18181B" stroke="#F43F5E" stroke-width="8"/>
+  <!-- Liquid fill inside pack -->
+  <path d="M62 114 Q96 102 128 114 T194 114 L194 186 Q194 204 176 204 L80 204 Q62 204 62 186 Z" fill="url(#bagGrad)"/>
+  <!-- Glass highlight -->
+  <rect x="64" y="64" width="128" height="44" rx="16" fill="url(#shine)"/>
+  <!-- Lightning bolt (speed emblem) -->
+  <polygon points="136,78 98,142 126,142 116,192 162,124 132,124" fill="#FAFAFA" stroke="#18181B" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Bottom port nozzle -->
+  <rect x="116" y="214" width="24" height="16" rx="5" fill="#F43F5E"/>
+</svg>

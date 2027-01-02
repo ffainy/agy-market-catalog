@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Printmaker crop marks with ~12% outer breathing margin -->
+  <path d="M20 34V20H34M94 20H108V34M108 94V108H94M34 108H20V94" stroke="#8C8273" stroke-width="3.5" stroke-linecap="square"/>
+  <!-- Warm vermilion seal square off-center -->
+  <rect x="38" y="38" width="52" height="52" rx="3" fill="#C84B31"/>
+  <!-- Negative-space aperture / optical lens slit inside the seal -->
+  <circle cx="64" cy="64" r="13" stroke="#FAF7F0" stroke-width="3.5"/>
+  <path d="M64 43V47M64 81V85M43 64H47M81 64H85" stroke="#FAF7F0" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

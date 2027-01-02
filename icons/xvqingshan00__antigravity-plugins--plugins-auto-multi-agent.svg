@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="hubGrad" x1="36" y1="36" x2="92" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="nodeA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="nodeB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="nodeC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <!-- 协作连接线（双层描边确保浅色与深色背景均有高对比度） -->
+  <g stroke-linecap="round">
+    <path d="M64 64 L64 27 M64 64 L31 87 M64 64 L97 87" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="8"/>
+    <path d="M64 64 L64 27 M64 64 L31 87 M64 64 L97 87" stroke="#64748B" stroke-width="4"/>
+    <path d="M64 27 Q35 45 31 87 M64 27 Q93 45 97 87 M31 87 Q64 103 97 87" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="4 4"/>
+  </g>
+  <!-- 中心总控协调节点 -->
+  <circle cx="64" cy="64" r="21" fill="url(#hubGrad)" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M56 64 L62 70 L73 58" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 三个外围子智能体角色节点 -->
+  <circle cx="64" cy="27" r="13" fill="url(#nodeA)" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="64" cy="27" r="4.5" fill="#FFFFFF"/>
+  <circle cx="31" cy="87" r="13" fill="url(#nodeB)" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="31" cy="87" r="4.5" fill="#FFFFFF"/>
+  <circle cx="97" cy="87" r="13" fill="url(#nodeC)" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="97" cy="87" r="4.5" fill="#FFFFFF"/>
+</svg>

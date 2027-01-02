@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#381d22"/>
+      <stop offset="100%" stop-color="#140d0e"/>
+    </linearGradient>
+    <radialGradient id="ballGrad" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#ffb85c"/>
+      <stop offset="48%" stop-color="#e8583f"/>
+      <stop offset="100%" stop-color="#8c1f25"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer badge with ~10% margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#ff6b70" stroke-opacity="0.72" stroke-width="2.5"/>
+
+  <!-- White net swoosh accent arcs -->
+  <path d="M36 92 C52 80 76 80 92 92" fill="none" stroke="#f7f1f0" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M44 98 C56 88 72 88 84 98" fill="none" stroke="#f7f1f0" stroke-opacity="0.32" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Stylized glowing basketball -->
+  <circle cx="64" cy="58" r="28" fill="url(#ballGrad)" stroke="#ff9a76" stroke-opacity="0.55" stroke-width="1.8"/>
+  <!-- Basketball seams -->
+  <path d="M36 58 L92 58" fill="none" stroke="#1a1214" stroke-width="2.4"/>
+  <path d="M64 30 L64 86" fill="none" stroke="#1a1214" stroke-width="2.4"/>
+  <path d="M44 38 C52 50 52 66 44 78" fill="none" stroke="#1a1214" stroke-width="2.3"/>
+  <path d="M84 38 C76 50 76 66 84 78" fill="none" stroke="#1a1214" stroke-width="2.3"/>
+
+  <!-- Shohoku spark & sky-blue accent dot -->
+  <path d="M96 32 L97.5 36 L101.5 37.5 L97.5 39 L96 43 L94.5 39 L90.5 37.5 L94.5 36 Z" fill="#ffb85c"/>
+  <circle cx="32" cy="36" r="2.2" fill="#7ccbff" opacity="0.9"/>
+</svg>

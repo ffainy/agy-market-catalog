@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Middle-earth Ambience">
+  <defs>
+    <radialGradient id="badgeBg" cx="38%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#1f423e" />
+      <stop offset="55%" stop-color="#132628" />
+      <stop offset="100%" stop-color="#0b1216" />
+    </radialGradient>
+    <linearGradient id="goldMain" x1="20%" y1="15%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#fae09e" />
+      <stop offset="50%" stop-color="#deb05c" />
+      <stop offset="100%" stop-color="#b57f32" />
+    </linearGradient>
+    <linearGradient id="goldWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7da94" />
+      <stop offset="100%" stop-color="#cfa04e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer obsidian & forest-teal circular badge (~10% margin) -->
+  <circle cx="64" cy="64" r="52" fill="url(#badgeBg)" stroke="url(#goldMain)" stroke-width="2.75" />
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#deb05c" stroke-opacity="0.26" stroke-width="1" />
+
+  <!-- Subtle Elven starlight accent -->
+  <path d="M84 32 L85.4 35.6 L89 37 L85.4 38.4 L84 42 L82.6 38.4 L79 37 L82.6 35.6 Z" fill="#fae09e" opacity="0.85" />
+
+  <!-- Golden Elven Harp (shifted slightly left to balance sound waves) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Harp strings -->
+    <line x1="46" y1="36" x2="46" y2="86" stroke="#f8e3b0" stroke-width="1.5" stroke-opacity="0.85" />
+    <line x1="51.5" y1="37.5" x2="51.5" y2="78" stroke="#f8e3b0" stroke-width="1.5" stroke-opacity="0.85" />
+    <line x1="57" y1="40" x2="57" y2="68" stroke="#f8e3b0" stroke-width="1.5" stroke-opacity="0.85" />
+    <line x1="62" y1="42.5" x2="62" y2="56" stroke="#f8e3b0" stroke-width="1.5" stroke-opacity="0.85" />
+
+    <!-- Forepillar, curved harmonic neck, and soundbox -->
+    <path d="M40 34 C36.5 52, 38.5 74, 42 92" stroke="url(#goldMain)" stroke-width="3.8" />
+    <path d="M40 34 C48 29.5, 58 39, 66 43" stroke="url(#goldMain)" stroke-width="3.6" />
+    <path d="M66 43 C62 64, 54 80, 42 92" stroke="url(#goldMain)" stroke-width="4.4" />
+    <path d="M36 92.5 C40 91, 46 91, 50 92.5" stroke="url(#goldMain)" stroke-width="3" />
+  </g>
+
+  <!-- Gentle concentric sound-wave arcs -->
+  <g fill="none" stroke="url(#goldWave)" stroke-linecap="round">
+    <path d="M74.2 55.6 A13.5 13.5 0 0 1 74.2 72.4" stroke-width="3.2" opacity="0.95" />
+    <path d="M81.2 49.4 A22.5 22.5 0 0 1 81.2 78.6" stroke-width="3" opacity="0.78" />
+    <path d="M88.2 43.4 A31.5 31.5 0 0 1 88.2 84.6" stroke-width="2.6" opacity="0.54" />
+  </g>
+</svg>
